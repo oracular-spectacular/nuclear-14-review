@@ -1,0 +1,39 @@
+# Wasteland fish. All rolled from RareFishTable in _Goobstation fishing loot_tables.yml.
+
+- type: entity
+  id: FishThreeEyed
+  parent: BaseFishRare
+  name: three-eyed fish
+  description: Three eyes, and none of them blink. Whatever is in this water got to it first.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Objects/Specific/Fishing/three_eyed_fish.rsi
+    state: icon
+  - type: Item
+    sprite: _Misfits/Objects/Specific/Fishing/three_eyed_fish.rsi
+
+- type: entity
+  id: FishThreeEyedGoggler
+  parent: BaseFishRare
+  name: three-eyed goggler
+  description: Three big round eyes on top of its head, all of them staring at you.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Objects/Specific/Fishing/three_eyed_fish.rsi
+    state: goggler
+  - type: Item
+    sprite: _Misfits/Objects/Specific/Fishing/three_eyed_fish.rsi
+    heldPrefix: goggler
+
+- type: entity
+  id: FishThreeEyedBloomlure
+  parent: BaseFishRare
+  name: three-eyed bloomlure
+  description: Where other fish grow a light, this one grew a flower. Something in the lake still bites at it.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Objects/Specific/Fishing/three_eyed_fish.rsi
+    state: bloomlure
+  - type: Item
+    sprite: _Misfits/Objects/Specific/Fishing/three_eyed_fish.rsi
+    heldPrefix: bloomlure

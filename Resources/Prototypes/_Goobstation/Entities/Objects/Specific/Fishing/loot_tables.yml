@@ -31,6 +31,9 @@
     - !type:EntSelector { id: FishExocoetidae }  # Aero shark (plasteel)
     - !type:EntSelector { id: FishOctopus }      # Octopus (ink)
     - !type:EntSelector { id: FishTropic }       # Acid eel
+    - !type:EntSelector { id: FishThreeEyed }    # Misfits Add: three-eyed fish
+    - !type:EntSelector { id: FishThreeEyedGoggler }   # Misfits Add
+    - !type:EntSelector { id: FishThreeEyedBloomlure } # Misfits Add
 
 # Table of common fish (food and basic resources)
 - type: entityTable
