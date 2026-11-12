@@ -782,6 +782,10 @@
   - type: Speech
     speechVerb: Robotic
     speechSounds: Pai
+  # #Misfits Change - syndicate borg emote sounds
+  - type: Vocal
+    sounds:
+      Unsexed: UnisexSiliconSyndicate
   # #Misfits Change: Disabled idle/aggro auto-sounds for player-controlled robots — sounds fire uncontrollably while the player is present
   # - type: IdleSound
   # - type: SpamEmitSound
@@ -1147,6 +1151,10 @@
   - type: Speech
     speechVerb: Robotic
     speechSounds: Pai
+  # #Misfits Change - syndicate borg emote sounds
+  - type: Vocal
+    sounds:
+      Unsexed: UnisexSiliconSyndicate
   - type: MovementSpeedModifier # Robobrains are slower than most robots
     baseWalkSpeed: 1.5
     baseSprintSpeed: 3.0
