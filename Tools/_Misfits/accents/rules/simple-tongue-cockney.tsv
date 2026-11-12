@@ -1,0 +1,2912 @@
+status	tier	source	result	macros_chance	note
+on	1	won't be any	won't be no	80	
+on	G	won't	won't	100	guard: identity rule, masks the contraction
+on	G	o'clock	o'clock	100	guard: identity rule, masks the contraction
+on	G	i'll	i'll	100	guard: identity rule, masks the contraction
+on	G	i'd	i'd	100	guard: identity rule, masks the contraction
+dial	H	i don't	me not	0	proposed: Harry grammar (HARRY.MSG), off by default
+dial	H	i do not	me not	0	proposed: Harry grammar (HARRY.MSG), off by default
+dial	H	i didn't	me not	0	proposed: Harry grammar (HARRY.MSG), off by default
+dial	H	i did not	me not	0	proposed: Harry grammar (HARRY.MSG), off by default
+dial	H	i am not	me not	0	proposed: Harry grammar (HARRY.MSG), off by default
+dial	H	i'm not	me not	0	proposed: Harry grammar (HARRY.MSG), off by default
+dial	H	i'm	me	0	proposed: Harry grammar (HARRY.MSG), off by default
+dial	H	i am	me	0	proposed: Harry grammar (HARRY.MSG), off by default
+dial	H	you don't	you not	0	proposed: Harry grammar (HARRY.MSG), off by default
+dial	H	you do not	you not	0	proposed: Harry grammar (HARRY.MSG), off by default
+dial	H	you didn't	you not	0	proposed: Harry grammar (HARRY.MSG), off by default
+dial	H	you did not	you not	0	proposed: Harry grammar (HARRY.MSG), off by default
+dial	H	you are not	you not	0	proposed: Harry grammar (HARRY.MSG), off by default
+dial	H	you aren't	you not	0	proposed: Harry grammar (HARRY.MSG), off by default
+dial	H	you're not	you not	0	proposed: Harry grammar (HARRY.MSG), off by default
+dial	H	you're	you	0	proposed: Harry grammar (HARRY.MSG), off by default
+dial	H	you are	you	0	proposed: Harry grammar (HARRY.MSG), off by default
+dial	H	he doesn't	he not	0	proposed: Harry grammar (HARRY.MSG), off by default
+dial	H	he does not	he not	0	proposed: Harry grammar (HARRY.MSG), off by default
+dial	H	he didn't	he not	0	proposed: Harry grammar (HARRY.MSG), off by default
+dial	H	he did not	he not	0	proposed: Harry grammar (HARRY.MSG), off by default
+dial	H	he is not	he not	0	proposed: Harry grammar (HARRY.MSG), off by default
+dial	H	he isn't	he not	0	proposed: Harry grammar (HARRY.MSG), off by default
+dial	H	he's not	he not	0	proposed: Harry grammar (HARRY.MSG), off by default
+dial	H	he's	he	0	proposed: Harry grammar (HARRY.MSG), off by default
+dial	H	he is	he	0	proposed: Harry grammar (HARRY.MSG), off by default
+dial	H	she doesn't	she not	0	proposed: Harry grammar (HARRY.MSG), off by default
+dial	H	she does not	she not	0	proposed: Harry grammar (HARRY.MSG), off by default
+dial	H	she didn't	she not	0	proposed: Harry grammar (HARRY.MSG), off by default
+dial	H	she did not	she not	0	proposed: Harry grammar (HARRY.MSG), off by default
+dial	H	she is not	she not	0	proposed: Harry grammar (HARRY.MSG), off by default
+dial	H	she isn't	she not	0	proposed: Harry grammar (HARRY.MSG), off by default
+dial	H	she's not	she not	0	proposed: Harry grammar (HARRY.MSG), off by default
+dial	H	she's	she	0	proposed: Harry grammar (HARRY.MSG), off by default
+dial	H	she is	she	0	proposed: Harry grammar (HARRY.MSG), off by default
+dial	H	it doesn't	it not	0	proposed: Harry grammar (HARRY.MSG), off by default
+dial	H	it does not	it not	0	proposed: Harry grammar (HARRY.MSG), off by default
+dial	H	it didn't	it not	0	proposed: Harry grammar (HARRY.MSG), off by default
+dial	H	it did not	it not	0	proposed: Harry grammar (HARRY.MSG), off by default
+dial	H	it is not	it not	0	proposed: Harry grammar (HARRY.MSG), off by default
+dial	H	it isn't	it not	0	proposed: Harry grammar (HARRY.MSG), off by default
+dial	H	it's not	it not	0	proposed: Harry grammar (HARRY.MSG), off by default
+dial	H	it's	it	0	proposed: Harry grammar (HARRY.MSG), off by default
+dial	H	it is	it	0	proposed: Harry grammar (HARRY.MSG), off by default
+dial	H	we don't	we not	0	proposed: Harry grammar (HARRY.MSG), off by default
+dial	H	we do not	we not	0	proposed: Harry grammar (HARRY.MSG), off by default
+dial	H	we didn't	we not	0	proposed: Harry grammar (HARRY.MSG), off by default
+dial	H	we did not	we not	0	proposed: Harry grammar (HARRY.MSG), off by default
+dial	H	we are not	we not	0	proposed: Harry grammar (HARRY.MSG), off by default
+dial	H	we aren't	we not	0	proposed: Harry grammar (HARRY.MSG), off by default
+dial	H	we're not	we not	0	proposed: Harry grammar (HARRY.MSG), off by default
+dial	H	we're	we	0	proposed: Harry grammar (HARRY.MSG), off by default
+dial	H	we are	we	0	proposed: Harry grammar (HARRY.MSG), off by default
+dial	H	they don't	they not	0	proposed: Harry grammar (HARRY.MSG), off by default
+dial	H	they do not	they not	0	proposed: Harry grammar (HARRY.MSG), off by default
+dial	H	they didn't	they not	0	proposed: Harry grammar (HARRY.MSG), off by default
+dial	H	they did not	they not	0	proposed: Harry grammar (HARRY.MSG), off by default
+dial	H	they are not	they not	0	proposed: Harry grammar (HARRY.MSG), off by default
+dial	H	they aren't	they not	0	proposed: Harry grammar (HARRY.MSG), off by default
+dial	H	they're not	they not	0	proposed: Harry grammar (HARRY.MSG), off by default
+dial	H	they're	they	0	proposed: Harry grammar (HARRY.MSG), off by default
+dial	H	they are	they	0	proposed: Harry grammar (HARRY.MSG), off by default
+dial	H	that doesn't	that not	0	proposed: Harry grammar (HARRY.MSG), off by default
+dial	H	that does not	that not	0	proposed: Harry grammar (HARRY.MSG), off by default
+dial	H	that didn't	that not	0	proposed: Harry grammar (HARRY.MSG), off by default
+dial	H	that did not	that not	0	proposed: Harry grammar (HARRY.MSG), off by default
+dial	H	that is not	that not	0	proposed: Harry grammar (HARRY.MSG), off by default
+dial	H	that isn't	that not	0	proposed: Harry grammar (HARRY.MSG), off by default
+dial	H	that's not	that not	0	proposed: Harry grammar (HARRY.MSG), off by default
+dial	H	that's	that	0	proposed: Harry grammar (HARRY.MSG), off by default
+dial	H	that is	that	0	proposed: Harry grammar (HARRY.MSG), off by default
+dial	H	this doesn't	this not	0	proposed: Harry grammar (HARRY.MSG), off by default
+dial	H	this does not	this not	0	proposed: Harry grammar (HARRY.MSG), off by default
+dial	H	this didn't	this not	0	proposed: Harry grammar (HARRY.MSG), off by default
+dial	H	this did not	this not	0	proposed: Harry grammar (HARRY.MSG), off by default
+dial	H	this is not	this not	0	proposed: Harry grammar (HARRY.MSG), off by default
+dial	H	this isn't	this not	0	proposed: Harry grammar (HARRY.MSG), off by default
+dial	H	this is	this	0	proposed: Harry grammar (HARRY.MSG), off by default
+dial	H	thinks	think	0	proposed: Harry grammar, bare verb
+dial	H	wants	want	0	proposed: Harry grammar, bare verb
+dial	H	knows	know	0	proposed: Harry grammar, bare verb
+dial	H	likes	like	0	proposed: Harry grammar, bare verb
+dial	H	needs	need	0	proposed: Harry grammar, bare verb
+dial	H	goes	goe	0	proposed: Harry grammar, bare verb
+dial	H	comes	come	0	proposed: Harry grammar, bare verb
+dial	H	says	say	0	proposed: Harry grammar, bare verb
+dial	H	makes	make	0	proposed: Harry grammar, bare verb
+dial	H	takes	take	0	proposed: Harry grammar, bare verb
+dial	H	gives	give	0	proposed: Harry grammar, bare verb
+dial	H	gets	get	0	proposed: Harry grammar, bare verb
+dial	H	sees	see	0	proposed: Harry grammar, bare verb
+dial	H	tells	tell	0	proposed: Harry grammar, bare verb
+dial	H	asks	ask	0	proposed: Harry grammar, bare verb
+dial	H	helps	help	0	proposed: Harry grammar, bare verb
+dial	H	keeps	keep	0	proposed: Harry grammar, bare verb
+dial	H	feels	feel	0	proposed: Harry grammar, bare verb
+dial	H	hears	hear	0	proposed: Harry grammar, bare verb
+dial	H	eats	eat	0	proposed: Harry grammar, bare verb
+dial	H	sleeps	sleep	0	proposed: Harry grammar, bare verb
+dial	H	waits	wait	0	proposed: Harry grammar, bare verb
+dial	H	hurts	hurt	0	proposed: Harry grammar, bare verb
+dial	H	fights	fight	0	proposed: Harry grammar, bare verb
+dial	H	follows	follow	0	proposed: Harry grammar, bare verb
+dial	H	guards	guard	0	proposed: Harry grammar, bare verb
+dial	H	understands	understand	0	proposed: Harry grammar, bare verb
+dial	H	remembers	remember	0	proposed: Harry grammar, bare verb
+dial	H	forgets	forget	0	proposed: Harry grammar, bare verb
+on	1	what do you want to do	what do	100	
+on	1	what do you want	what wants now	100	
+on	1	what do you mean	what mean	100	
+on	1	what do you think	what fink	100	
+on	1	what do you say	what say	100	
+on	1	what do you know	what you know	100	
+on	1	what do you need	what need	100	
+on	1	what do you see	what see	100	
+on	1	what do you have	what got	100	
+on	1	what are you doing	what do	100	
+on	1	what are you saying	what say	100	
+on	1	what are you thinking	what fink	100	
+on	1	what are you talking about	what mean	100	
+on	1	what is it	what	95	
+on	1	what is that	what	95	
+on	1	what is this	what	95	
+on	1	what happened	what happen	95	
+on	1	where are you going	where go	100	
+on	1	where are you	where you	100	
+on	1	where did you go	where go	100	
+on	1	where is it	where	95	
+on	1	where is the	where	95	
+on	1	why are you here	why here	100	
+on	1	why did you do that	why do	100	
+on	1	why did you	why	85	
+on	1	who are you	who you	100	
+on	1	who is that	who	95	
+on	1	who is this	who	95	
+on	1	when will you	when you	95	
+on	1	how do you	how you	95	
+on	1	are you sure	you sure	95	
+on	1	are you okay	you ok	95	
+on	1	are you ready	you ready	95	
+on	1	are you done	you done	95	
+on	1	are you here	you here	95	
+on	1	do you understand	you get	95	
+on	1	do you know	you know	95	
+on	1	do you want	you want	95	
+on	1	do you need	you need	95	
+on	1	do you have	you got	95	
+on	1	do you see	you see	95	
+on	1	do you hear me	you hear	95	
+on	1	do you hear	you hear	90	
+on	1	do you remember	you 'member	95	
+on	1	do you like it	you like	95	
+on	1	can you help me	you help me	90	
+on	1	can you help	you help	85	
+on	1	can you do it	you do	85	
+on	1	hello there	hi-hi	100	
+on	1	hi there	hi-hi	100	
+on	1	how are you	you good	95	
+on	1	how's it going	you good	95	
+on	1	how you doing	you good	95	
+on	1	see you later	bye-bye	85	
+on	1	good morning	mornin good	85	
+on	1	good night	night-night	85	
+dial	1	birds	birbs	35	
+shadowed	1	bird	birb	35	below threshold and same source already handled by tier 1 (pretty bird, pretty bird)
+on	1	bird	pretty bird, pretty bird	90	
+on	1	good boy	good boy, good boy	85	
+on	1	good girl	good girl, good girl	85	
+on	1	nice doggy	good doggy, good doggy	85	
+on	1	big man	big man, big man	75	
+on	1	i knew it	I knew, I knew	100	
+on	1	i knew that	I knew, I knew	100	
+on	1	i told you so	I told, I told	100	
+on	1	i told you	I told, I told	100	
+on	1	i told ya	I told, I told	100	
+on	1	i saw it	I see, I see	95	
+on	1	i saw that	I see, I see	95	
+on	1	i see it	I see, I see	95	
+on	1	i see that	I see, I see	95	
+on	1	i see you	I see, Hi hi	85	
+on	1	i heard it	I hear, I hear	95	
+on	1	i heard that	I hear, I hear	95	
+on	1	i heard you	I hear, I hear	95	
+on	1	i remember it	I remember	95	
+on	1	i remember that	I remember	95	
+on	1	i remember	I remember	85	
+on	1	i did it	I do, I do	95	
+on	1	i did that	I do, I do	95	
+on	1	i found it	me find, me find	95	
+on	1	i got it	me got, me got	95	
+on	1	i want it	me want, me want	95	
+on	1	i want this	me want, me want	95	
+on	1	i want that	me want, me want	95	
+on	1	i love it	me love, me love	95	
+on	1	i love you	me love you	95	
+on	1	i like it	me like, me like	95	
+on	1	i hate it	me hate, me hate	95	
+on	1	i fear it	me scared, me scared	95	
+on	1	me too	me too, me too	85	
+on	1	i'm hungry	me hungry	95	
+on	1	i am hungry	me hungry	95	
+on	1	i'm thirsty	me thirsty	95	
+on	1	i am thirsty	me thirsty	95	
+on	1	i'm tired	me tired	95	
+on	1	i am tired	me tired	95	
+on	1	i'm bored	me bored	95	
+on	1	i'm angry	me mad	95	
+on	1	i am angry	me mad	95	
+on	1	i'm mad	me mad	95	
+on	1	i'm sad	me sad	95	
+on	1	i am sad	me sad	95	
+on	1	i'm happy	me glad	95	
+on	1	i'm scared	me scared	95	
+on	1	i am scared	me scared	95	
+on	1	i'm afraid	me scared	95	
+on	1	i'm cold	me cold	95	
+on	1	i'm hot	me hot	95	
+on	1	i'm okay	me ok	90	
+on	1	i'm fine	me ok	90	
+on	1	i'm ready	me ready	95	
+on	1	i am ready	me ready	95	
+on	1	i'm done	me done	95	
+on	1	i am done	me done	95	
+on	1	i'm here	me here	95	
+on	1	i am here	me here	95	
+on	1	i'm lost	me lost	95	
+on	1	i'm confused	me confuse	95	
+on	1	i am confused	me confuse	95	
+on	1	i'm sorry	me sorry	95	
+on	1	i am sorry	me sorry	95	
+on	1	i'm sure	me sure	95	
+on	1	i'm not sure	me no know	95	
+on	1	i'm strong	me strong	95	
+on	1	i'm big	me big	95	
+on	1	i'm boss	me boss	95	
+on	1	i am the boss	me boss	95	
+on	1	don't have any	ain't got no	80	
+on	1	doesn't have any	ain't got no	80	
+on	1	haven't got any	ain't got no	80	
+on	1	didn't do anything	dint do nuffink	85	
+on	1	didn't see anything	dint see nuffink	85	
+on	1	don't know anything	don't know nuffink	85	
+on	1	don't know anyone	don't know nobody	85	
+on	1	can't see anything	can't see nuffink	85	
+on	1	can't do anything	can't do nuffink	85	
+on	1	there isn't any	there ain't no	85	
+on	1	there aren't any	there ain't no	85	
+on	1	isn't anybody	ain't nobody	85	
+on	1	isn't anyone	ain't nobody	85	
+on	1	never anything	never nuffink	80	
+on	1	not anything	nuffink	75	
+on	1	not anyone	nobody	75	
+on	1	not anybody	nobody	75	
+on	1	not anywhere	nowhere	75	
+on	1	not ever	never	70	
+on	1	hardly any	hardly no	70	
+on	1	without any	wifout no	70	
+dial	1	he was	him woz	35	
+dial	1	she was	her woz	35	
+dial	1	they were	them woz	40	
+dial	1	we were	us woz	30	
+on	1	he and i	him an' me	75	
+on	1	she and i	her an' me	75	
+on	1	an apple	a apple	75	
+on	1	an hour	a hour	75	
+on	1	an egg	a egg	75	
+on	1	an idea	a idea	75	
+on	1	an answer	a answer	75	
+on	1	an arm	a arm	70	
+on	1	an eye	a eye	70	
+on	1	an old	a old	75	
+on	1	an open	a open	70	
+on	1	an easy	a easy	70	
+on	1	an extra	a extra	70	
+on	1	an important	a important	80	
+on	1	an interesting	a interesting	75	
+on	1	an amazing	a amazing	70	
+on	1	an awful	a awful	70	
+on	1	an accident	a accimadent	75	
+on	1	an animal	a aminal	75	
+on	1	an elephant	a elephamant	75	
+on	1	an orange	a orange	70	
+on	1	can i have	can I has	75	
+on	1	can we have	can we has	75	
+on	1	i can have	I can has	75	
+on	1	i don't want	do not want	60	
+on	1	you scared me	you do me a frighten	80	
+on	1	it scared me	it do me a frighten	80	
+on	1	that scared me	dat do me a frighten	80	
+on	1	i am	me is	85	
+on	1	i'm	me is	85	
+on	1	you are	you is	75	
+on	1	you're	you is	75	
+on	1	they are	they is	65	
+on	1	they're	they is	65	
+on	1	we are	we is	65	
+on	1	we're	we is	65	
+on	1	i have to	me musta	85	
+on	1	i have	me got	75	
+on	1	i've	me got	75	
+on	1	i had	me had	50	
+on	1	you have	you got	65	
+on	1	you've	you got	65	
+on	1	i want to	me wantsa	85	
+on	1	i going to	me fixin-to	85	
+on	1	i want	me want	85	
+on	1	i need	me need	80	
+on	1	i see	me see	80	
+on	1	want to	wantsa	85	
+on	1	got to	musta	85	
+on	1	going to	fixin-to	85	
+on	1	have to	musta	75	
+on	1	need to	musta	75	
+on	1	piece of shit	bag of crud	100	
+on	1	son of a bitch	bad guy mom-no-like	100	
+on	1	mother fucker	real bad one	100	
+on	1	motherfucker	real bad one	100	
+on	1	fuck you	fug you	100	
+on	1	fuck off	go-away	100	
+on	1	shut up	quiet now	100	
+on	1	what the fuck	whaa ta fug	100	
+on	1	what the hell	whaaaaaaa	100	
+on	1	oh my god	oh wow	100	
+on	1	holy shit	big wow	100	
+on	1	bloody hell	big bad	100	
+on	1	damn it	dem fing	100	
+dial	1	super mutant	big guy	85	judgement: setting noun (a species, faction, job, place, or the faction name in play); off for SS14
+on	1	all right	awright	75	
+on	1	used to	yoosta	70	
+on	1	supposed to	sposta	70	
+on	1	out of sight	outta site	70	
+on	1	we have	we has	55	
+on	1	they have	they has	55	
+shadowed	1	you have	you has	50	same source already handled by tier 1 (you got)
+on	1	could have	could of	80	
+on	1	would have	would of	80	
+on	1	should have	should of	80	
+on	1	must have	must of	80	
+on	1	might have	mite of	75	
+on	1	the other	t'other	55	
+dial	1	do you	d'ye	30	
+on	5.53	by accident	on accident	70	moved ahead of the single-word rule that would mask it
+on	5.7	i promise	me pinky-promise	85	moved ahead of the single-word rule that would mask it
+on	5.95	thank you	cheers	55	moved ahead of the single-word rule that would mask it
+dial	5.96	not a	no' a	30	moved ahead of the single-word rule that would mask it
+on	2	intelligent	smart	85	
+on	2	intelligence	smarts	85	
+on	2	understand	get it	80	
+on	2	comprehend	get	75	
+on	2	examine	look at	75	
+on	2	investigate	look at	75	
+on	2	interrogate	ask hard	80	
+on	2	explain	tell	70	
+on	2	describe	tell	70	
+on	2	determine	figure	75	
+on	2	decide	choose	70	
+on	2	consider	think on	65	
+on	2	complicated	hard	85	
+on	2	complex	hard	75	
+on	2	difficult	hard	75	
+on	2	challenging	hard	75	
+on	2	simple	easy	55	
+on	2	excellent	real good	85	
+on	2	magnificent	big good	85	
+on	2	extraordinary	real good	85	
+on	2	terrible	real bad	85	
+on	2	horrible	real bad	85	
+on	2	atrocious	real bad	85	
+on	2	dreadful	bad	75	
+on	2	regrettable	bad	75	
+on	2	unfortunate	bad	75	
+on	2	delicious	tasty	85	
+on	2	exquisite	fancy	85	
+on	2	elegant	fancy	85	
+on	2	sophisticated	fancy	85	
+on	2	beautiful	pretty	75	
+on	2	handsome	pretty	75	
+on	2	enormous	big	85	
+on	2	gigantic	big	85	
+on	2	massive	big	75	
+on	2	tiny	small	75	
+on	2	minuscule	small	85	
+on	2	annoying	bad	70	
+on	2	frustrating	bad	70	
+on	3	them	'em	70	
+dial	3	those	them	45	
+on	3	think	fink	85	
+on	3	thinks	finks	85	
+on	3	thinking	finkin	85	
+on	3	thought	fot	75	
+on	3	with	wif	75	
+on	3	without	wifout	75	
+on	3	something	sumfink	85	
+on	5.8	nothing's	nuffink's	80	
+on	3	nothing	nuffink	85	
+on	3	everything	everyfink	85	
+on	3	anything	anyfink	85	
+on	3	thing	fing	75	
+on	3	things	fings	75	
+on	3	mouth	mouf	75	
+on	3	north	norf	65	
+on	3	south	souf	65	
+on	3	both	bof	65	
+on	3	truth	trufe	75	
+on	3	another	nuvver	75	
+on	3	mother	muvver	75	
+on	3	brother	bruvver	75	
+on	3	father	daddy	75	
+on	3	dad	daddy	75	
+on	3	pa	daddy	50	
+on	3	thank	fank	85	
+on	3	thanks	fanks	85	
+on	4	person	guy	75	
+on	4	people	guys	75	
+on	4	individual	guy	85	
+on	4	woman	women	50	
+on	4	enemy	bad guy	85	
+on	4	enemies	bad guys	85	
+on	4	friend	good guy	65	
+on	4	friends	good guys	65	
+on	4	ally	good guy	75	
+on	4	comrade	good guy	75	
+dial	4	doctor	fix-guy	75	judgement: setting noun (a species, faction, job, place, or the faction name in play); off for SS14
+dial	4	soldier	fight-guy	75	judgement: setting noun (a species, faction, job, place, or the faction name in play); off for SS14
+dial	4	scientist	smart-guy	85	judgement: setting noun (a species, faction, job, place, or the faction name in play); off for SS14
+dial	4	merchant	trade-guy	75	judgement: setting noun (a species, faction, job, place, or the faction name in play); off for SS14
+dial	4	raider	raiding guy	65	judgement: setting noun (a species, faction, job, place, or the faction name in play); off for SS14
+dial	4	ghoul	walking-dead-guy	85	judgement: setting noun (a species, faction, job, place, or the faction name in play); off for SS14
+dial	4	super mutant	soopa mootant	85	judgement: setting noun (a species, faction, job, place, or the faction name in play); off for SS14
+dial	4	behemoth	real big guy	85	judgement: setting noun (a species, faction, job, place, or the faction name in play); off for SS14
+dial	4	robot	metal guy	75	judgement: setting noun (a species, faction, job, place, or the faction name in play); off for SS14
+on	4	knife	nife	85	
+on	4	sword	sord	85	
+on	4	food	fud	75	
+on	4	drink	drinky	55	
+on	4	alcohol	alcomahol	95	
+on	4	saxophone	saxomaphone	100	
+dial	4	medicine	heel-stuff	85	judgement: setting noun (a species, faction, job, place, or the faction name in play); off for SS14
+on	4	chems	kems	75	
+on	4	building	big house	75	
+dial	4	vault	underground-place	75	judgement: setting noun (a species, faction, job, place, or the faction name in play); off for SS14
+dial	4	bunker	safe-place	75	judgement: setting noun (a species, faction, job, place, or the faction name in play); off for SS14
+on	5	happy	glad	70	
+on	5	joyful	real glad	85	
+on	5	delighted	real glad	85	
+on	5	ecstatic	real glad	85	
+on	5	sad	unhappy	65	
+on	5	depressed	real unhappy	85	
+on	5	melancholy	unhappy	85	
+on	5	angry	mad	70	
+on	5	furious	real mad	85	
+on	5	enraged	real mad	85	
+on	5	vexed	mad	75	
+on	5	afraid	scared	75	
+on	5	terrified	real scared	85	
+on	5	anxious	scared	70	
+on	5	worried	scared	70	
+on	5	confused	mixed up	85	
+on	5	bewildered	mixed up	85	
+on	5	perplexed	mixed up	85	
+on	5	annoyed	bothered	75	
+on	5	irritated	bothered	75	
+on	5	exhausted	tired	75	
+on	5	weary	tired	75	
+on	5	fatigued	tired	85	
+on	5	starving	real hungry	85	
+on	5	famished	real hungry	85	
+on	5	parched	real thirsty	85	
+on	5.5	microphone	micromaphone	95	
+on	5.5	telephone	telemaphone	95	
+on	5.5	xylophone	xylomaphone	95	
+on	5.5	megaphone	megomaphone	95	
+on	5.5	chocolate	chocomalate	85	
+on	5.5	ambulance	ambamulance	95	
+on	5.5	elephant	elephamant	85	
+on	5.5	alligator	alligamator	95	
+on	5.5	crocodile	crocomadile	95	
+on	5.5	restaurant	restamarant	85	
+on	5.5	accident	accimadent	85	
+on	5.5	helicopter	helimacopter	95	
+on	5.5	vacation	vacamation	85	
+on	5.5	conversation	conversamation	75	
+on	5.5	television	televamision	85	
+on	5.5	microwave	micromawave	85	
+on	5.5	photograph	photomagraph	85	
+on	5.5	photo	photo-mo	50	
+on	5.5	vocabulary	vocabumalary	85	
+on	5.5	particular	particumalar	75	
+on	5.5	imagination	imagimanation	95	
+on	5.5	celebrity	celemabrity	95	
+on	5.5	birthday	birthmaday	85	
+on	5.5	holiday	holimaday	85	
+on	5.5	yesterday	yestermaday	85	
+on	5.5	temperature	temperma-ture	85	
+on	5.5	significant	signimificant	85	
+on	5.5	ridiculous	ridimaculous	95	
+on	5.5	understanding	understamanding	85	
+on	5.5	definitely	defamitely	95	
+on	5.5	absolutely	absomalutely	95	
+on	5.5	everywhere	everymawhere	85	
+on	5.5	anywhere	anymawhere	85	
+on	5.5	equator	equamator	85	
+on	5.5	escalator	escamulator	85	
+on	5.5	elevator	elemavator	85	
+on	5.5	dinosaur	dinosamore	85	
+on	5.5	specifically	specimacifically	85	
+on	5.5	corporation	corpomaration	85	
+on	5.5	ministry	minimastry	85	
+on	5.5	experience	expermience	85	
+on	5.5	nuclear	nucular	95	
+on	5.5	supposedly	supposably	95	
+on	5.5	regardless	irregardless	95	
+on	5.5	espresso	expresso	95	
+on	5.5	prescription	perscription	85	
+on	5.5	library	liberry	95	
+on	5.5	february	feb-yoo-erry	85	
+on	5.5	jewelry	joolery	85	
+on	5.5	escape	excape	85	
+on	5.5	often	off-en	75	
+on	5.5	across	acrost	85	
+on	5.5	spaghetti	pasghetti	95	
+on	5.5	aluminum	aloominim	85	
+on	5.5	comfortable	comf-tur-bul	75	
+on	5.5	mischievous	mis-cheev-ee-us	85	
+on	5.5	could've	could of	90	
+on	5.5	should've	should of	90	
+on	5.5	would've	would of	90	
+on	5.5	must've	must of	90	
+on	5.5	subtle	su-tul	75	
+on	5.5	genre	jen-ree	75	
+on	5.5	sherbet	sherbert	95	
+on	5.5	biscuit	buh-skwit	50	
+on	5.5	hyperbole	hyper-bowl	95	
+on	5.5	mustache	moose-tache	85	
+on	5.5	pepperoni	pep-roni	75	
+on	5.5	macaroni	maca-rooney	75	
+on	5.5	avocado	av-uh-CA-doh	85	
+on	5.5	lasagna	la-zon-yuh	85	
+on	5.5	veterinarian	vet-uh-nay-rin-yun	95	
+on	5.51	caterpillar	catermapillar	90	
+on	5.51	calculator	calcumalator	90	
+on	5.51	binoculars	binocumalars	90	
+on	5.51	trampoline	trampomaline	90	
+on	5.51	apostrophe	apostromaphe	90	
+on	5.51	catastrophe	catastromaphe	90	
+on	5.51	hippopotamus	hippomapotamus	90	
+on	5.51	kangaroo	kangamaroo	85	
+on	5.51	rhinoceros	rhinomaceros	85	
+on	5.51	octopus	octomapus	85	
+on	5.51	antelope	antelomape	85	
+on	5.51	envelope	envelomape	85	
+on	5.51	submarine	submamarine	85	
+on	5.51	thermometer	thermomameter	85	
+on	5.51	thermostat	thermomastat	85	
+on	5.51	refrigerator	refrigermator	85	
+on	5.51	watermelon	watermamelon	85	
+on	5.51	cauliflower	caulimaflower	85	
+on	5.51	mayonnaise	mayomanaise	85	
+on	5.51	avalanche	avalamanche	85	
+on	5.51	cinnamon	cinnamalon	85	
+on	5.51	strawberry	strawbermary	80	
+on	5.51	pineapple	pinemapple	80	
+on	5.51	motorcycle	motomacycle	85	
+on	5.51	computer	compumater	80	
+on	5.51	dictionary	dictiomanary	85	
+on	5.51	secretary	secretermary	85	
+on	5.51	cemetery	cemetemary	85	
+on	5.51	government	govermanent	85	
+on	5.51	president	presimadent	85	
+on	5.51	monument	monumament	80	
+on	5.51	experiment	experimament	85	
+on	5.51	instrument	instrumament	85	
+on	5.51	apartment	apartmament	80	
+on	5.51	celebration	celebramation	85	
+on	5.51	information	informamation	85	
+on	5.51	education	educamation	85	
+on	5.51	decoration	decoramation	80	
+on	5.51	operation	operamation	80	
+on	5.51	situation	situamation	80	
+on	5.51	graduation	graduamation	85	
+on	5.51	basketball	basketmaball	75	
+on	5.52	ask	aks	60	
+on	5.52	asks	akses	60	
+on	5.52	asked	aksed	60	
+on	5.52	asking	aksin	65	
+on	5.52	probably	probly	75	
+on	5.52	actually	akshully	80	
+on	5.52	usually	yoozhly	75	
+on	5.52	supposed	sposed	70	
+on	5.52	especially	expecially	85	
+on	5.52	animal	aminal	85	
+on	5.52	animals	aminals	85	
+on	5.52	hospital	hopsital	85	
+on	5.52	breakfast	breffest	75	
+on	5.52	pretend	pertend	75	
+on	5.52	introduce	interduce	75	
+on	5.52	asterisk	asterix	90	
+on	5.52	cavalry	calvary	85	
+on	5.52	chimney	chimley	85	
+on	5.52	sandwich	samwich	85	
+on	5.52	sandwiches	samwiches	85	
+on	5.52	vegetable	vegtible	80	
+on	5.52	vegetables	vegtibles	80	
+on	5.52	marshmallow	mashmellow	85	
+on	5.52	marshmallows	mashmellows	85	
+on	5.52	penguin	pengwin	80	
+on	5.52	orangutan	orangutang	90	
+on	5.52	picture	pitcher	75	
+on	5.52	statue	statchoo	75	
+on	5.52	family	fambly	70	
+on	5.52	jaguar	jag-wire	85	
+on	5.52	candidate	canidate	80	
+on	5.52	triathlon	triathalon	85	
+on	5.52	athlete	athalete	85	
+on	5.52	athletic	athaletic	85	
+on	5.52	realtor	realator	85	
+on	5.52	height	heighth	75	
+on	5.52	width	wift	70	
+on	5.52	drowned	drownded	85	
+on	5.52	attacked	attackted	80	
+on	5.52	twice	twicet	70	
+on	5.52	once	oncet	60	
+on	5.52	crayon	crown	60	
+on	5.52	milk	melk	50	
+on	5.53	for all intents and purposes	for all intensive purposes	95	
+on	5.53	nip it in the bud	nip it in the butt	95	
+on	5.53	chest of drawers	chester drawers	90	
+on	5.53	statute of limitations	statue of limitations	90	
+on	5.53	piqued my interest	peaked my interest	90	
+on	5.53	passed muster	passed mustard	90	
+on	5.53	fetal position	feeble position	90	
+on	5.53	biding my time	biting my time	90	
+on	5.53	one and the same	one in the same	90	
+on	5.53	moot point	mute point	90	
+on	5.53	self-esteem	self of steam	90	
+on	5.53	case in point	case and point	90	
+on	5.53	bated breath	baited breath	90	
+on	5.53	rite of passage	right of passage	85	
+on	5.53	scapegoat	escape goat	90	
+on	5.53	dog eat dog	doggy-dog	90	
+on	5.53	duct tape	duck tape	90	
+on	5.53	barbed wire	bob wire	85	
+on	5.53	beck and call	beckon call	85	
+on	5.53	deep-seated	deep-seeded	85	
+on	5.53	free rein	free reign	85	
+on	5.53	wreak havoc	wreck havoc	85	
+on	5.53	shoo-in	shoe-in	85	
+on	5.53	expatriate	ex-patriot	85	
+on	5.53	flesh it out	flush it out	85	
+on	5.53	hunger pangs	hunger pains	85	
+on	5.53	toe the line	tow the line	85	
+on	5.53	whet your appetite	wet your appetite	85	
+on	5.53	home in on	hone in on	80	
+on	5.53	make do	make due	80	
+on	5.53	all of a sudden	all of the sudden	80	
+on	5.53	peace of mind	piece of mind	80	
+on	5.53	pore over	pour over	75	
+on	5.53	couldn't care less	could care less	85	
+on	5.54	went	goed	55	
+on	5.54	ran	runned	55	
+on	5.54	came	comed	50	
+on	5.54	took	taked	50	
+on	5.54	saw	seen	50	
+on	5.54	gave	gived	55	
+on	5.54	brought	bringed	60	
+on	5.54	caught	catched	60	
+on	5.54	bought	buyed	60	
+on	5.54	taught	teached	65	
+on	5.54	knew	knowed	55	
+on	5.54	drank	drinked	60	
+on	5.54	fell	falled	50	
+on	5.54	broke	breaked	55	
+on	5.54	spoke	speaked	55	
+on	5.54	wrote	writed	55	
+on	5.54	drove	drived	55	
+on	5.54	flew	flied	55	
+on	5.54	grew	growed	55	
+on	5.54	swam	swimmed	60	
+on	5.54	rang	ringed	55	
+on	5.54	began	beginned	55	
+on	5.54	forgot	forgetted	60	
+on	5.54	understood	understanded	65	
+on	5.54	built	builded	55	
+on	5.54	slept	sleeped	55	
+on	5.54	found	finded	50	
+on	5.54	won	winned	55	
+on	5.54	stood	standed	50	
+on	5.54	held	holded	50	
+on	5.54	felt	feeled	50	
+on	5.54	kept	keeped	50	
+on	5.54	meant	meaned	50	
+on	5.54	sent	sended	50	
+dial	5.54	heard	heared	45	
+shadowed	5.54	said	sayed	40	below threshold and same source already handled by tier 6.2 (sed)
+dial	5.54	made	maked	45	
+dial	5.54	lost	losed	45	
+dial	5.54	sat	sitted	45	
+dial	5.54	left	leaved	40	
+shadowed	5.54	better	more better	40	below threshold and same source already handled by tier 5.96 (be'er)
+on	5.54	best	bestest	70	
+on	5.54	worse	worser	70	
+on	5.54	worst	worstest	65	
+dial	5.54	most	mostest	40	
+on	5.54	funniest	funnest	70	
+on	5.54	more fun	funner	75	
+on	5.54	myself	meself	75	
+on	5.54	themselves	theirselves	70	
+on	5.54	himself	hisself	60	
+on	5.54	feet	foots	50	
+on	5.54	mice	mouses	60	
+dial	5.54	children	childrens	45	
+dial	5.54	mine	mines	45	
+on	5.54	ate	eated	55	
+on	5.54	wore	weared	60	
+on	5.54	chose	choosed	60	
+on	5.54	blew	blowed	55	
+on	5.54	drew	drawed	60	
+on	5.54	rode	rided	60	
+on	5.54	woke	waked	55	
+on	5.54	shook	shaked	60	
+on	5.54	hid	hided	55	
+on	5.54	bit	bited	50	
+on	5.54	fed	feeded	55	
+on	5.54	bled	bleeded	60	
+on	5.54	sold	selled	60	
+on	5.54	swore	sweared	60	
+on	5.54	tore	teared	60	
+on	5.54	sank	sinked	60	
+on	5.54	stuck	sticked	55	
+on	5.54	struck	striked	60	
+on	5.54	swung	swinged	60	
+on	5.54	dug	digged	60	
+on	5.54	spun	spinned	60	
+on	5.54	rose	rised	50	
+on	5.54	froze	freezed	60	
+on	5.54	spent	spended	55	
+on	5.54	bent	bended	55	
+on	5.54	lent	lended	55	
+on	5.54	hung	hanged	50	
+shadowed	5.54	stole	stealed	45	below threshold and same source already handled by tier 5.95 (nicked)
+shadowed	5.54	told	telled	30	below threshold and same source already handled by tier 6.5 (towd)
+shadowed	5.54	hurt	hurted	35	below threshold and same source already handled by tier 5.9 ('urt)
+dial	5.54	cut	cutted	30	
+on	5.54	men	mans	50	
+shadowed	5.54	women	womans	40	below threshold and same source already handled by tier 6.2 (wimmin)
+on	5.54	geese	gooses	75	
+on	5.54	sheep	sheeps	55	
+shadowed	5.54	fish	fishes	35	below threshold and same source already handled by tier 5.7 (fishy)
+on	5.54	knives	knifes	70	
+on	5.54	leaves	leafs	65	
+on	5.54	wolves	wolfs	70	
+on	5.54	lives	lifes	50	
+on	5.54	shelves	shelfs	70	
+on	5.54	deer	deers	60	
+on	5.54	bigger	more bigger	55	
+on	5.54	smaller	more smaller	55	
+on	5.54	faster	more faster	55	
+on	5.54	slower	more slower	55	
+on	5.54	stronger	more stronger	55	
+on	5.54	taller	more taller	60	
+on	5.54	shorter	more shorter	55	
+on	5.54	older	more older	55	
+on	5.54	younger	more younger	60	
+on	5.54	easier	more easier	60	
+on	5.54	prettier	more prettier	70	
+on	5.54	nicer	more nicer	60	
+on	5.54	biggest	most biggest	60	
+on	5.54	tallest	most tallest	60	
+on	5.54	fastest	most fastest	60	
+on	5.54	strongest	most strongest	60	
+on	5.54	prettiest	most prettiest	65	
+on	5.54	oldest	most oldest	55	
+on	5.54	smallest	most smallest	55	
+dial	5.54	he is	he	40	
+dial	5.54	she is	she	40	
+dial	5.54	he's	he	40	
+dial	5.54	she's	she	40	
+dial	5.54	it's	it	25	
+dial	5.54	that's	that	30	
+on	5.54	whose	who's	60	
+on	5.6	human	hooman	90	
+on	5.6	humans	hoomans	90	
+on	5.6	weak	puny	70	
+on	5.6	feeble	puny	85	
+on	5.6	frail	puny	85	
+on	5.6	pitiful	puny	75	
+on	5.6	pathetic	patetic	85	
+on	5.6	powerful	real strong	75	
+on	5.6	mighty	real big-strong	85	
+on	5.6	cute	pwetty	70	
+on	5.6	adorable	real pwetty	85	
+on	5.6	lovely	real pwetty	85	
+on	5.6	gorgeous	real pwetty	85	
+on	5.6	poetry	poem-words	85	
+on	5.6	poem	poem-words	75	
+shadowed	5.65	friend	fren	40	below threshold and same source already handled by tier 4 (good guy)
+shadowed	5.65	friends	frens	40	below threshold and same source already handled by tier 4 (good guys)
+shadowed	5.65	dog	doggo	45	below threshold and same source already handled by tier 5.7 (doggy)
+dial	5.65	dogs	doggos	45	
+on	5.65	puppy	pupper	75	
+on	5.65	puppies	puppers	75	
+dial	5.65	cat	catto	45	
+dial	5.65	cats	cattos	45	
+on	5.65	kitten	kitteh	75	
+on	5.65	snake	snek	70	
+on	5.65	nose	snoot	70	
+dial	5.65	tongue	mlem	55	judgement: setting noun (a species, faction, job, place, or the faction name in play); off for SS14
+on	5.65	paw	toe bean	60	
+on	5.65	paws	toe beans	60	
+on	5.65	bark	bork	75	
+on	5.65	barking	borkin	75	
+dial	5.65	bite	bork	40	
+on	5.65	snack	snacc	70	
+on	5.65	treat	treatoe	50	
+on	5.65	small	smol	55	
+dial	5.65	big	beeg	30	
+on	5.65	fat	chonky	65	
+on	5.65	chubby	chonky	70	
+on	5.65	fluffy	floofy	75	
+on	5.65	fluff	floof	75	
+on	5.65	strong	stronk	50	
+on	5.65	scary	spooky	60	
+dial	5.65	scared	spooked	35	
+dial	5.65	mad	big mad	35	
+on	5.65	awesome	much wow	55	
+on	5.65	incredible	much wow	60	
+on	5.65	wonderful	much wow	50	
+on	5.65	impressive	much wow	65	
+dial	5.65	wow	much wow	45	
+on	5.65	heck	heckin	70	
+shadowed	5.65	damn	heckin	40	below threshold and same source already handled by tier 6 (dem)
+on	5.65	damned	heckin	60	
+dial	5.65	really	heckin	35	
+shadowed	5.65	very	heckin	25	below threshold and same source already handled by tier 5.95 (dead)
+shadowed	5.65	what	wat	25	below threshold and same source already handled by tier 5.9 (wot)
+shadowed	5.65	yes	yis	30	below threshold and same source already handled by tier 5.9 (yah)
+shadowed	5.65	hello	hai	30	below threshold and same source already handled by tier 5.95 ('ello)
+dial	5.65	hi	hai	45	
+dial	5.65	love	luv	35	
+shadowed	5.65	please	plz	30	below threshold and same source already handled by tier 6.2 (pleez)
+on	5.65	stop	stahp	55	
+on	5.65	boy	boi	50	
+shadowed	5.65	boys	bois	35	below threshold and same source already handled by tier 5.95 (lads)
+on	5.65	feelings	feels	70	
+shadowed	5.65	excited	very excite	40	below threshold and same source already handled by tier 5.95 (buzzin)
+shadowed	5.65	sleeping	doin a sleep	30	below threshold and same source already handled by tier 5.9 (sleepin)
+shadowed	5.65	running	doin zoomies	25	below threshold and same source already handled by tier 5.9 (runnin)
+on	5.66	purple	blue-red	70	
+on	5.66	orange	yellow-red	55	
+on	5.66	pink	light red	60	
+on	5.66	grey	white-black	65	
+on	5.66	gray	white-black	65	
+on	5.66	silver	shiny grey	60	
+on	5.66	golden	shiny yellow	60	
+on	5.66	several	lots	75	
+shadowed	5.66	many	lots	45	below threshold and same source already handled by tier 6.2 (menny)
+on	5.66	dozens	lots	80	
+on	5.66	hundreds	lots and lots	80	
+on	5.66	thousands	lots and lots	80	
+on	5.66	millions	lots and lots	80	
+on	5.66	countless	lots and lots	80	
+on	5.66	numerous	lots	80	
+on	5.66	tomorrow	next day	55	
+on	5.66	immediately	right now	75	
+on	5.66	instantly	right now	75	
+on	5.66	eventually	after long time	70	
+on	5.66	permanently	for always	70	
+on	5.66	forever	for always	50	
+on	5.66	century	real long time	75	
+on	5.66	decade	long time	70	
+on	5.66	moment	little bit	50	
+dial	5.66	minute	little bit	40	
+on	5.66	fingers	hand-toes	60	
+on	5.66	thumbs	big hand-toes	65	
+on	5.66	shoulders	arm-tops	55	
+on	5.66	mirror	look-glass	60	
+dial	5.66	window	wall-hole	45	
+on	5.66	stairs	up-steps	50	
+on	5.66	ceiling	up-floor	55	
+on	5.66	blanket	sleep-cloth	60	
+on	5.66	pillow	head-cushion	65	
+on	5.66	umbrella	rain-roof	70	
+dial	5.66	map	paper-place	55	judgement: setting noun (a species, faction, job, place, or the faction name in play); off for SS14
+on	5.66	clock	time-face	60	
+dial	5.66	music	good noise	35	
+dial	5.66	song	word-noise	30	
+on	5.7	belly	tum-tum	85	
+on	5.7	stomach	tum-tum	85	
+on	5.7	grandfather	grandpappy	85	
+on	5.7	grandmother	grandmammy	85	
+on	5.7	grandpa	grandpappy	85	
+on	5.7	grandma	grandmammy	85	
+on	5.7	train	choo-choo	65	
+on	5.7	pig	piggie	65	
+on	5.7	cow	moo-cow	65	
+on	5.7	duck	quack-quack	65	
+on	5.7	dog	doggy	50	
+on	5.7	horse	horsey	65	
+on	5.7	mouse	mousie	65	
+on	5.7	frog	froggie	65	
+on	5.7	fish	fishy	50	
+shadowed	5.7	snake	snakey	65	same source already handled by tier 5.65 (snek)
+on	5.7	spider	spidey	75	
+on	5.7	yeah	yur	50	
+on	5.7	yep	yurr	65	
+on	5.7	nope	nuh-uh	50	
+on	5.7	maybe	maybies	65	
+on	5.7	okay	otay	50	
+on	5.7	promise	pinky-promise	75	
+on	5.8	through	froo	80	
+on	5.8	throughout	froo-out	75	
+on	5.8	throw	frow	70	
+on	5.8	throws	frows	70	
+on	5.8	throwing	frowin	75	
+on	5.8	threw	frew	70	
+on	5.8	throat	froat	70	
+on	5.8	three	free	70	
+on	5.8	thirteen	firteen	75	
+on	5.8	thirty	firty	75	
+on	5.8	thousand	fousand	70	
+on	5.8	third	furd	65	
+on	5.8	thirsty	firsty	70	
+on	5.8	thief	feef	80	
+on	5.8	thieves	feeves	80	
+on	5.8	thick	fick	75	
+on	5.8	thin	fin	55	
+on	5.8	thorn	forn	70	
+on	5.8	thunder	funder	70	
+on	5.8	thump	fump	70	
+on	5.8	thrill	frill	70	
+on	5.8	thread	fred	70	
+on	5.8	threat	fret	70	
+on	5.8	threaten	fretten	70	
+on	5.8	thorough	furra	70	
+on	5.8	thigh	figh	65	
+on	5.8	thumb	fumb	70	
+on	5.8	teeth	teef	90	
+on	5.8	tooth	toof	85	
+on	5.8	death	deff	85	
+on	5.8	health	helf	75	
+on	5.8	wealth	welf	70	
+on	5.8	strength	strengf	75	
+on	5.8	month	monf	70	
+on	5.8	months	monfs	70	
+on	5.8	earth	erf	70	
+on	5.8	birth	birf	70	
+on	5.8	bath	baf	70	
+on	5.8	path	paf	65	
+on	5.8	faith	faif	70	
+on	5.8	breath	bref	70	
+on	5.8	worth	worf	70	
+on	5.8	fourth	forf	70	
+on	5.8	fifth	fiff	70	
+on	5.8	northern	norfern	70	
+on	5.8	southern	soufern	70	
+on	5.8	mouths	moufs	75	
+on	5.8	ethic	effic	65	
+on	5.8	ethics	effics	65	
+on	5.8	myth	miff	70	
+on	5.8	maths	mafs	75	
+on	5.8	math	maff	70	
+on	5.8	filth	filf	70	
+on	5.8	filthy	filfy	70	
+on	5.8	healthy	helfy	70	
+on	5.8	wealthy	welfy	65	
+on	5.8	sympathy	simpafy	75	
+on	5.8	anthem	anfem	70	
+on	5.8	author	arfer	65	
+on	5.8	nothin	nuffin	75	
+on	5.8	other	uvver	75	
+on	5.8	others	uvvers	75	
+on	5.8	whether	wevver	70	
+on	5.8	weather	wevver	70	
+on	5.8	together	togevver	75	
+on	5.8	rather	ravver	70	
+on	5.8	either	eevver	60	
+on	5.8	neither	neevver	60	
+on	5.8	further	furvver	60	
+on	5.8	gather	gavver	70	
+on	5.8	bother	bovver	80	
+on	5.8	bothered	bovvered	75	
+on	5.8	leather	levver	70	
+on	5.8	feather	fevver	70	
+on	5.8	smooth	smoove	75	
+on	5.8	breathe	breeve	75	
+on	5.8	breathing	breevin	75	
+on	5.8	clothes	cloves	70	
+on	5.8	within	wivin	70	
+on	5.8	whatever	wotever	85	
+on	5.8	whatsoever	wotsoever	80	
+dial	5.9	i	me	45	
+on	5.9	my	me	55	
+dial	5.9	and	an'	40	
+dial	5.9	to	ta	35	
+on	5.9	you'll	ya'll	60	
+on	5.9	you'd	ya'd	60	
+on	5.9	you	ya	60	
+on	5.9	your	yer	70	
+on	5.9	yours	yers	70	
+on	5.9	yourself	yerself	75	
+on	5.9	of	uv	60	
+on	5.9	his	'iz	55	
+on	5.9	him	'im	55	
+shadowed	5.9	himself	'imself	70	same source already handled by tier 5.54 (hisself)
+dial	5.9	her	'er	45	
+on	5.9	herself	'erself	70	
+on	5.9	is	iz	55	
+on	5.9	was	woz	70	
+on	5.9	were	woz	50	
+on	5.9	as	az	50	
+on	5.9	has	'az	55	
+on	5.9	have	'ave	60	
+on	5.9	having	'avin	70	
+on	5.9	cannot	no can	80	
+on	5.9	isn't	ain't	80	
+on	5.9	aren't	ain't	80	
+on	5.9	doesn't	don't	70	
+on	5.9	didn't	dint	70	
+on	5.9	haven't	ain't got	70	
+on	5.9	hasn't	ain't got	70	
+on	5.9	here	'ere	70	
+on	5.9	head	'ead	70	
+on	5.9	heads	'eads	70	
+on	5.9	hand	'and	60	
+on	5.9	hands	'ands	60	
+on	5.9	hard	'ard	70	
+on	5.9	harder	'arder	65	
+on	5.9	heart	'eart	60	
+on	5.9	home	'ome	60	
+on	5.9	hold	'old	55	
+on	5.9	holding	'oldin	65	
+on	5.9	help	'elp	55	
+on	5.9	house	'ouse	55	
+on	5.9	hungry	'ungry	55	
+on	5.9	hurt	'urt	60	
+dial	5.9	hit	'it	45	
+on	5.9	hate	'ate	50	
+on	5.9	half	'alf	65	
+on	5.9	hundred	'undred	65	
+on	5.9	horrid	'orrid	70	
+on	5.9	honest	'onest	60	
+on	5.9	happen	'appen	60	
+on	5.9	happens	'appens	60	
+on	5.9	what	wot	80	
+dial	5.9	when	wen	45	
+on	5.9	because	coz	85	
+on	5.9	cause	coz	50	
+on	5.9	just	jus	60	
+on	5.9	about	'bout	65	
+on	5.9	old	ol	50	
+on	5.9	little	lil	60	
+on	5.9	yes	yah	55	
+dial	5.9	no	nah	35	
+dial	5.9	not	no	20	
+on	5.9	going	goin	65	
+on	5.9	coming	comin	65	
+on	5.9	doing	doin	65	
+on	5.9	saying	sayin	65	
+on	5.9	talking	talkin	65	
+on	5.9	walking	walkin	65	
+on	5.9	looking	lookin	65	
+on	5.9	running	runnin	65	
+on	5.9	waiting	waitin	65	
+on	5.9	working	workin	65	
+on	5.9	trying	tryin	65	
+on	5.9	getting	gettin	65	
+on	5.9	giving	givin	65	
+on	5.9	taking	takin	65	
+on	5.9	making	makin	65	
+on	5.9	feeling	feelin	65	
+on	5.9	standing	standin	65	
+on	5.9	dancing	dancin	65	
+on	5.9	singing	singin	65	
+on	5.9	loving	lovin	65	
+on	5.9	living	livin	65	
+on	5.9	dying	dyin	65	
+on	5.9	crying	cryin	65	
+on	5.9	telling	tellin	65	
+on	5.9	calling	callin	65	
+on	5.9	falling	fallin	65	
+on	5.9	burning	burnin	65	
+on	5.9	turning	turnin	65	
+on	5.9	breaking	breakin	65	
+on	5.9	playing	playin	65	
+on	5.9	staying	stayin	65	
+on	5.9	leaving	leavin	65	
+on	5.9	moving	movin	65	
+on	5.9	keeping	keepin	65	
+on	5.9	watching	watchin	65	
+on	5.9	laughing	laffin	75	
+on	5.9	morning	mornin	65	
+on	5.9	evening	evenin	65	
+on	5.9	sleeping	sleepin	65	
+on	5.9	eating	munchin	70	
+on	5.9	drinking	drinkin	65	
+on	5.9	fighting	scrappin	70	
+on	5.9	shouting	shoutin	65	
+on	5.9	knowing	knowin	65	
+on	5.9	showing	showin	65	
+shadowed	5.95	friend	mate	55	same source already handled by tier 4 (good guy)
+shadowed	5.95	friends	mates	55	same source already handled by tier 4 (good guys)
+on	5.95	boys	lads	70	
+on	5.95	guys	lads	50	
+on	5.95	crew	lads	60	
+on	5.95	crowd	mob	65	
+on	5.95	group	mob	65	
+on	5.95	team	mob	60	
+on	5.95	squad	mob	70	
+dial	5.95	leader	big boss	80	judgement: setting noun (a species, faction, job, place, or the faction name in play); off for SS14
+dial	5.95	commander	big boss	80	judgement: setting noun (a species, faction, job, place, or the faction name in play); off for SS14
+dial	5.95	captain	boss	65	judgement: setting noun (a species, faction, job, place, or the faction name in play); off for SS14
+dial	5.95	chief	boss	60	judgement: setting noun (a species, faction, job, place, or the faction name in play); off for SS14
+dial	5.95	child	nipper	65	judgement: setting noun (a species, faction, job, place, or the faction name in play); off for SS14
+dial	5.95	children	nippers	65	judgement: setting noun (a species, faction, job, place, or the faction name in play); off for SS14
+dial	5.95	kid	nipper	45	
+dial	5.95	kids	nippers	45	
+dial	5.95	man	geezer	40	
+on	5.95	police officer	copper	75	
+on	5.95	police officers	coppers	75	
+on	5.95	police	coppers	65	
+on	5.95	moron	muppet	70	
+shadowed	5.95	idiot	muppet	45	below threshold and same source already handled by tier 6 (dum-dum)
+on	5.95	money	dosh	60	
+on	5.95	equipment	kit	70	
+on	5.95	gear	kit	55	
+on	5.95	noise	racket	55	
+on	5.95	properly	proper	60	
+on	5.95	nonsense	cobblers	70	
+dial	5.95	rubbish	cobblers	40	
+on	5.95	trouble	bovver	75	
+on	5.95	mess	shambles	50	
+on	5.95	very	dead	50	
+on	5.95	extremely	dead	70	
+on	5.95	incredibly	dead	70	
+on	5.95	tough	'ard	70	
+on	5.95	brilliant	blindin	70	
+on	5.95	amazing	blindin	50	
+on	5.95	excited	buzzin	55	
+on	5.95	pleased	chuffed	75	
+dial	5.95	proud	chuffed	45	
+on	5.95	tired	knackered	55	
+dial	5.95	broken	knackered	45	
+on	5.95	crazy	barmy	55	
+dial	5.95	mad	barmy	30	
+on	5.95	stupid	dumb	70	
+on	5.95	foolish	dumb	75	
+on	5.95	silly	dumb	50	
+on	5.95	fight	scrap	60	
+on	5.95	fights	scraps	60	
+on	5.95	fought	scrapped	60	
+on	5.95	fighter	scrapper	70	
+on	5.95	battle	big scrap	70	
+on	5.95	steal	nick	70	
+on	5.95	stole	nicked	70	
+on	5.95	arrested	nicked	60	
+on	5.95	work	graft	50	
+on	5.95	suppose	reckon	70	
+on	5.95	guess	reckon	60	
+shadowed	5.95	believe	reckon	45	below threshold and same source already handled by tier 6.2 (bleeve)
+on	5.95	chat	chinwag	55	
+on	5.95	retreat	run away	70	
+on	5.95	surrender	give up	75	
+on	5.95	hello	'ello	80	
+on	5.95	goodbye	ta-ra	60	
+on	5.95	beer	pint	60	
+on	5.95	eat	munch	55	
+on	5.95	eats	munches	55	
+shadowed	5.95	ate	munched	55	same source already handled by tier 5.54 (eated)
+on	5.95	chew	munch	60	
+on	5.95	meal	munch	55	
+on	5.95	smell	stink	55	
+on	5.95	smells	stinks	55	
+on	5.95	stone	rock	70	
+on	5.95	boulder	big rock	75	
+dial	5.95	mountain	big rock	65	judgement: setting noun (a species, faction, job, place, or the faction name in play); off for SS14
+dial	5.95	cave	hole	60	judgement: setting noun (a species, faction, job, place, or the faction name in play); off for SS14
+dial	5.95	club	big stick	45	
+dial	5.95	hammer	big stick	45	
+on	5.95	axe	big chopper	70	
+on	5.95	treasure	shiny stuff	75	
+on	5.96	better	be'er	55	
+on	5.96	bottle	bo'le	60	
+on	5.96	water	wa'er	55	
+on	5.96	matter	ma'er	50	
+shadowed	5.96	whatever	wo'ever	60	same source already handled by tier 5.8 (wotever)
+dial	5.96	city	ci'y	40	
+dial	5.96	pretty	pre'y	35	
+on	5.96	letter	le'er	50	
+on	5.96	butter	bu'er	55	
+shadowed	5.96	waiting	wai'in	40	below threshold and same source already handled by tier 5.9 (waitin)
+on	5.96	shut it	shu' it	60	
+on	5.96	get out	ge' out	55	
+on	5.96	get off	gerroff	75	
+on	6	damn	dem	95	
+on	6	hell	bad-place	85	
+on	6	shit	poop	85	
+on	6	crap	crud	85	
+on	6	fuck	fug	95	
+on	6	fucking	fuggin	95	
+on	6	fucker	fuggin guy	100	
+on	6	bitch	dog person	85	
+on	6	bastard	bad guy	85	
+on	6	asshole	butt-guy	95	
+on	6	cunt	real bad one	100	
+on	6	wanker	woggly-guy	100	
+on	6	jerk	meanie	85	
+on	6	loser	no-good	75	
+on	6	dumbass	dum-dum	100	
+on	6	idiot	dum-dum	100	
+on	6	fool	dum-dum	85	
+on	6	shitshow	big mess	100	
+on	6	clusterfuck	real big mess	100	
+on	6	bullshit	fake-talk	100	
+on	6.1	enough	enuff	80	
+on	6.1	rough	ruff	75	
+shadowed	6.1	tough	tuff	70	same source already handled by tier 5.95 ('ard)
+on	6.1	laugh	laff	80	
+on	6.1	laughs	laffs	80	
+on	6.1	laughed	laffed	80	
+on	6.1	laughter	laffter	80	
+on	6.1	cough	coff	75	
+on	6.1	though	tho	60	
+on	6.1	although	altho	70	
+on	6.1	dough	doe	60	
+on	6.1	night	nite	70	
+on	6.1	nights	nites	70	
+on	6.1	tonight	tanite	70	
+on	6.1	midnight	midnite	70	
+on	6.1	daylight	daylite	70	
+on	6.1	moonlight	moonlite	70	
+on	6.1	starlight	starlite	70	
+on	6.1	light	lite	70	
+on	6.1	lights	lites	70	
+on	6.1	lighter	liter	55	
+on	6.1	lightning	litenin	75	
+on	6.1	bright	brite	70	
+on	6.1	brightly	britely	70	
+on	6.1	right	rite	65	
+on	6.1	rights	rites	65	
+on	6.1	might	mite	60	
+on	6.1	sight	site	65	
+shadowed	6.1	fight	fite	60	same source already handled by tier 5.95 (scrap)
+shadowed	6.1	fights	fites	65	same source already handled by tier 5.95 (scraps)
+shadowed	6.1	fighting	fitin	65	same source already handled by tier 5.9 (scrappin)
+on	6.1	fright	frite	70	
+on	6.1	frightened	fritened	70	
+on	6.1	tight	tite	70	
+on	6.1	tightly	titely	70	
+shadowed	6.1	height	hite	75	same source already handled by tier 5.52 (heighth)
+on	6.1	weight	wate	70	
+on	6.1	weigh	way	55	
+on	6.1	eight	ate	55	
+on	6.1	straight	strate	70	
+on	6.1	slight	slite	70	
+on	6.1	delight	delite	75	
+on	6.1	flight	flite	70	
+on	6.1	knight	nite	80	
+dial	6.1	high	hi	45	
+on	6.1	higher	hier	50	
+on	6.1	highway	hiway	70	
+on	6.1	sigh	sy	50	
+on	6.1	sighs	syz	50	
+on	6.1	sighing	syin	55	
+shadowed	6.1	bought	bort	60	same source already handled by tier 5.54 (buyed)
+shadowed	6.1	brought	brort	60	same source already handled by tier 5.54 (bringed)
+shadowed	6.1	caught	cort	60	same source already handled by tier 5.54 (catched)
+shadowed	6.1	taught	tort	60	same source already handled by tier 5.54 (teached)
+on	6.1	ought	ort	60	
+shadowed	6.1	fought	fort	60	same source already handled by tier 5.95 (scrapped)
+on	6.1	sought	sort	60	
+on	6.1	naughty	norty	70	
+on	6.1	daughter	dorter	55	
+on	6.1	neighbour	naybor	70	
+on	6.1	neighbor	naybor	70	
+on	6.2	knee	nee	70	
+on	6.2	knees	nees	70	
+on	6.2	knock	nock	70	
+on	6.2	knocking	nockin	70	
+on	6.2	knuckle	nuckle	70	
+on	6.2	knuckles	nuckles	70	
+on	6.2	wrong	rong	70	
+on	6.2	write	rite	65	
+on	6.2	written	ritten	65	
+on	6.2	writing	ritin	65	
+shadowed	6.2	wrote	rote	55	same source already handled by tier 5.54 (writed)
+on	6.2	wrist	rist	70	
+on	6.2	wreck	reck	65	
+dial	6.2	wrap	rap	45	
+dial	6.2	wrapped	rapped	45	
+on	6.2	ghost	gost	65	
+on	6.2	ghosts	gosts	65	
+on	6.2	island	iland	75	
+on	6.2	castle	cassel	75	
+on	6.2	whistle	wissel	75	
+on	6.2	listen	lissen	80	
+on	6.2	listening	lissenin	80	
+on	6.2	listened	lissened	80	
+on	6.2	fasten	fassen	70	
+on	6.2	muscle	mussel	75	
+on	6.2	muscles	mussels	75	
+on	6.2	answer	anser	70	
+on	6.2	answers	ansers	70	
+on	6.2	hour	our	55	
+on	6.2	hours	ours	55	
+on	6.2	rhythm	rithum	85	
+on	6.2	debt	det	75	
+on	6.2	doubt	dout	70	
+on	6.2	climb	clime	65	
+on	6.2	comb	coam	60	
+on	6.2	lamb	lam	60	
+on	6.2	crumb	crum	65	
+on	6.2	scissors	sizzers	80	
+on	6.2	school	skool	85	
+on	6.2	science	syence	70	
+on	6.2	says	sez	85	
+on	6.2	does	duz	80	
+on	6.2	done	dun	55	
+on	6.2	said	sed	55	
+on	6.2	again	agen	70	
+on	6.2	against	agenst	65	
+on	6.2	any	enny	50	
+on	6.2	many	menny	60	
+on	6.2	anybody	ennybody	55	
+on	6.2	women	wimmin	60	
+shadowed	6.2	woman	wumman	55	same source already handled by tier 4 (women)
+on	6.2	busy	bizzy	75	
+on	6.2	business	bizness	75	
+on	6.2	build	bild	70	
+shadowed	6.2	building	bildin	70	same source already handled by tier 4 (big house)
+shadowed	6.2	built	bilt	70	same source already handled by tier 5.54 (builded)
+shadowed	6.2	guess	gess	50	same source already handled by tier 5.95 (reckon)
+on	6.2	guest	gest	70	
+on	6.2	guitar	gitar	75	
+shadowed	6.2	friend	frend	50	same source already handled by tier 4 (good guy)
+shadowed	6.2	friends	frends	50	same source already handled by tier 4 (good guys)
+on	6.2	bread	bred	70	
+on	6.2	dead	ded	65	
+on	6.2	ready	reddy	50	
+on	6.2	heavy	hevvy	70	
+on	6.2	heaven	hevven	60	
+on	6.2	young	yung	70	
+on	6.2	touch	tuch	60	
+on	6.2	touching	tuchin	60	
+shadowed	6.2	money	munny	50	same source already handled by tier 5.95 (dosh)
+on	6.2	honey	hunny	70	
+on	6.2	cousin	cuzzin	75	
+on	6.2	been	bin	60	
+on	6.2	certain	sertain	65	
+on	6.2	circle	sirkle	70	
+on	6.2	cigarette	siggerette	75	
+on	6.2	centre	senter	60	
+on	6.2	center	senter	60	
+on	6.2	please	pleez	55	
+on	6.2	easy	eezy	65	
+on	6.2	piece	peece	55	
+on	6.2	believe	bleeve	60	
+on	6.2	receive	receeve	70	
+on	6.2	achieve	acheeve	70	
+on	6.2	machine	masheen	75	
+on	6.2	magazine	maggazeen	75	
+on	6.2	engine	enjin	75	
+on	6.2	judge	juj	60	
+on	6.2	famous	faymus	65	
+on	6.2	serious	seerius	70	
+on	6.2	jealous	jellus	75	
+on	6.2	nervous	nervus	65	
+on	6.2	dangerous	dayngerus	70	
+on	6.3	action	akshun	70	
+on	6.3	actions	akshuns	70	
+on	6.3	question	kweschun	70	
+on	6.3	questions	kweschuns	70	
+on	6.3	nation	nayshun	70	
+on	6.3	nations	nayshuns	70	
+on	6.3	station	stayshun	70	
+on	6.3	stations	stayshuns	70	
+on	6.3	attention	attenshun	70	
+shadowed	6.3	information	informashun	70	same source already handled by tier 5.51 (informamation)
+shadowed	6.3	situation	sitchooayshun	70	same source already handled by tier 5.51 (situamation)
+shadowed	6.3	education	edjookayshun	70	same source already handled by tier 5.51 (educamation)
+on	6.3	condition	condishun	70	
+on	6.3	conditions	condishuns	70	
+on	6.3	decision	decishun	70	
+on	6.3	decisions	decishuns	70	
+on	6.3	mention	menshun	70	
+on	6.3	motion	moshun	70	
+on	6.3	emotion	emoshun	70	
+on	6.3	emotions	emoshuns	70	
+on	6.3	notion	noshun	70	
+shadowed	6.3	vacation	vakayshun	70	same source already handled by tier 5.5 (vacamation)
+on	6.3	direction	direkshun	70	
+on	6.3	directions	direkshuns	70	
+on	6.3	position	pozishun	70	
+on	6.3	relation	relayshun	70	
+on	6.3	section	sekshun	70	
+on	6.3	fashion	fashun	70	
+on	6.3	passion	passhun	70	
+on	6.3	mission	misshun	70	
+on	6.3	portion	porshun	70	
+on	6.3	caution	corshun	70	
+on	6.3	tension	tenshun	70	
+on	6.3	version	vershun	70	
+on	6.3	reaction	reakshun	70	
+on	6.3	confusion	confyoozhun	70	
+on	6.3	invention	invenshun	70	
+shadowed	6.3	celebration	celebrashun	70	same source already handled by tier 5.51 (celebramation)
+shadowed	6.3	imagination	imaginashun	70	same source already handled by tier 5.5 (imagimanation)
+shadowed	6.3	conversation	conversayshun	70	same source already handled by tier 5.5 (conversamation)
+on	6.3	temptation	temptayshun	70	
+on	6.3	revolution	revolooshun	70	
+on	6.3	solution	solooshun	70	
+on	6.3	devotion	devoshun	70	
+on	6.3	promotion	promoshun	70	
+on	6.3	protection	protekshun	70	
+on	6.3	connection	conekshun	70	
+on	6.3	collection	colekshun	70	
+on	6.3	selection	selekshun	70	
+on	6.3	affection	afekshun	70	
+on	6.3	infection	infekshun	70	
+on	6.3	reflection	reflekshun	70	
+on	6.3	election	elekshun	70	
+on	6.3	correction	corekshun	70	
+on	6.3	destruction	destrukshun	70	
+on	6.3	instruction	instrukshun	70	
+on	6.3	production	produkshun	70	
+on	6.3	attraction	atrakshun	70	
+on	6.3	satisfaction	satisfakshun	70	
+on	6.3	description	deskripshun	70	
+on	6.3	exception	exsepshun	70	
+on	6.3	reception	resepshun	70	
+on	6.3	addiction	adikshun	70	
+on	6.3	tradition	tradishun	70	
+on	6.3	ambition	ambishun	70	
+on	6.3	permission	permishun	70	
+on	6.3	expression	expreshun	70	
+on	6.3	impression	impreshun	70	
+on	6.3	depression	depreshun	70	
+on	6.3	confession	confeshun	70	
+on	6.3	possession	pozeshun	70	
+on	6.3	obsession	obseshun	70	
+on	6.3	session	seshun	70	
+on	6.3	salvation	salvayshun	70	
+on	6.3	creation	creayshun	70	
+on	6.3	foundation	foundayshun	70	
+on	6.3	invitation	invitayshun	70	
+on	6.3	explanation	explanayshun	70	
+shadowed	6.3	operation	operayshun	70	same source already handled by tier 5.51 (operamation)
+on	6.3	generation	jenerayshun	70	
+on	6.3	dedication	dedikayshun	70	
+on	6.3	ocean	oshun	70	
+on	6.3	option	opshun	70	
+on	6.3	caption	capshun	70	
+on	6.3	fiction	fikshun	70	
+on	6.3	friction	frikshun	70	
+on	6.3	junction	junkshun	70	
+on	6.3	function	funkshun	70	
+on	6.3	intention	intenshun	70	
+on	6.3	invasion	invayzhun	70	
+on	6.3	division	divizhun	70	
+on	6.3	occasion	okayzhun	70	
+on	6.3	conclusion	conclooshun	70	
+on	6.3	illusion	illoozhun	70	
+on	6.3	mansion	manshun	70	
+on	6.3	pension	penshun	70	
+on	6.3	future	fyoocher	70	
+on	6.3	creature	creacher	70	
+on	6.3	creatures	creachers	70	
+on	6.3	adventure	advencher	70	
+on	6.3	nature	naycher	70	
+on	6.3	capture	capcher	70	
+on	6.3	mixture	mixcher	70	
+on	6.3	torture	torcher	70	
+on	6.3	feature	feacher	70	
+on	6.3	features	feachers	70	
+on	6.3	culture	culcher	70	
+on	6.3	furniture	furnicher	70	
+on	6.3	literature	littracher	70	
+on	6.3	signature	signacher	70	
+on	6.3	lecture	lekcher	70	
+on	6.3	structure	strukcher	70	
+on	6.3	fracture	frakcher	70	
+on	6.3	gesture	jescher	70	
+on	6.3	moisture	moyscher	70	
+on	6.3	venture	vencher	70	
+on	6.3	fortune	forchun	70	
+on	6.3	measure	mezher	70	
+on	6.3	pleasure	plezher	70	
+shadowed	6.3	treasure	trezher	70	same source already handled by tier 5.95 (shiny stuff)
+on	6.3	leisure	lezher	70	
+on	6.3	pressure	presher	70	
+on	6.3	actual	akchul	70	
+on	6.3	virtue	vercher	70	
+on	6.4	different	diffrent	75	
+on	6.4	difference	diffrence	75	
+on	6.4	differently	diffrently	70	
+on	6.4	every	evry	60	
+on	6.4	everyone	evryone	60	
+on	6.4	everybody	evrybody	60	
+on	6.4	favourite	favrit	80	
+on	6.4	favorite	favrit	80	
+on	6.4	camera	camra	70	
+on	6.4	memory	memry	70	
+on	6.4	memories	memries	70	
+on	6.4	separate	seprit	75	
+on	6.4	desperate	desprit	75	
+on	6.4	corporate	corprit	70	
+on	6.4	average	avrij	70	
+on	6.4	carefully	carefly	70	
+on	6.4	generally	genrally	70	
+on	6.4	naturally	natchrally	75	
+on	6.4	literally	litrally	75	
+on	6.4	miserable	mizrable	75	
+on	6.4	history	histry	70	
+on	6.4	mystery	mystry	70	
+on	6.4	factory	factry	70	
+on	6.4	victory	victry	70	
+on	6.4	jewellery	joolry	80	
+shadowed	6.4	jewelry	joolry	80	same source already handled by tier 5.5 (joolery)
+on	6.4	diamond	dimond	65	
+on	6.4	veteran	vetran	70	
+on	6.4	general	genral	65	
+on	6.4	natural	natcheral	70	
+on	6.4	opera	opra	65	
+shadowed	6.4	evening	eevnin	70	same source already handled by tier 5.9 (evenin)
+shadowed	6.4	secretary	secatry	80	same source already handled by tier 5.51 (secretermary)
+shadowed	6.4	february	febyoory	85	same source already handled by tier 5.5 (feb-yoo-erry)
+on	6.4	interested	intrested	70	
+on	6.4	interest	intrest	70	
+shadowed	6.4	suppose	spose	55	same source already handled by tier 5.95 (reckon)
+on	6.4	surprise	s'prise	65	
+on	6.4	surprised	s'prised	65	
+on	6.4	except	'cept	65	
+on	6.4	around	'round	50	
+on	6.4	until	'til	55	
+on	6.4	excuse	'scuse	70	
+shadowed	6.5	old	owd	45	below threshold and same source already handled by tier 5.9 (ol)
+on	6.5	cold	cowd	60	
+on	6.5	told	towd	55	
+on	6.5	gold	gowd	65	
+shadowed	6.5	hold	howd	40	below threshold and same source already handled by tier 5.9 ('old)
+shadowed	6.5	sold	sowd	55	same source already handled by tier 5.54 (selled)
+on	6.5	bold	bowd	60	
+on	6.5	fold	fowd	60	
+dial	6.5	world	worwd	30	
+on	6.5	bald	bawd	65	
+dial	6.5	wild	wiwd	30	
+on	6.5	mild	miwd	50	
+on	6.5	ball	baw	55	
+on	6.5	balls	baws	55	
+dial	6.5	call	caw	45	
+dial	6.5	called	cawd	45	
+shadowed	6.5	small	smaw	40	below threshold and same source already handled by tier 5.65 (smol)
+on	6.5	tall	taw	60	
+on	6.5	wall	waw	60	
+on	6.5	walls	waws	60	
+on	6.5	fall	faw	50	
+on	6.5	falls	faws	50	
+dial	6.5	all	aw	35	
+on	6.5	always	awways	60	
+on	6.5	also	awso	60	
+on	6.5	almost	awmost	60	
+on	6.5	already	awreddy	60	
+on	6.5	salt	sawt	65	
+on	6.5	halt	hawt	60	
+on	6.5	silk	siwk	60	
+shadowed	6.5	milk	miwk	40	below threshold and same source already handled by tier 5.52 (melk)
+dial	6.5	self	sewf	45	
+on	6.5	shelf	shewf	55	
+on	6.5	elbow	ewbow	60	
+dial	6.5	field	feewd	30	
+dial	6.5	filled	fiwd	40	
+on	6.6	new	noo	55	
+on	6.6	news	nooz	65	
+shadowed	6.6	knew	noo	45	below threshold and same source already handled by tier 5.54 (knowed)
+shadowed	6.6	stupid	stoopid	60	same source already handled by tier 5.95 (dumb)
+on	6.6	student	stoodent	70	
+on	6.6	students	stoodents	70	
+on	6.6	tune	toon	65	
+on	6.6	tunes	toons	65	
+on	6.6	duke	dook	65	
+on	6.6	tuesday	toosday	70	
+on	6.6	during	doorin	55	
+on	6.6	assume	assoom	70	
+on	6.6	nude	nood	65	
+on	6.6	avenue	avenoo	70	
+on	6.6	duty	dooty	70	
+on	6.6	neutral	nootral	70	
+on	6.6	produce	prodooce	55	
+dial	6.6	music	moozik	45	
+on	6.6	suit	soot	55	
+on	6.6	june	joon	55	
+on	6.6	blue	bloo	55	
+on	6.6	true	troo	55	
+on	6.6	move	moov	65	
+on	6.6	prove	proov	65	
+on	6.6	lose	looze	60	
+on	6.6	choose	chooze	60	
+on	6.6	use	yooze	50	
+on	6.6	used	yoozed	50	
+dial	6.6	cool	kool	45	
+on	6.6	shoe	shoo	55	
+on	6.6	shoes	shooz	55	
+dial	6.6	who	hoo	35	
+dial	6.6	do	doo	30	
+on	6.6	film	fillum	85	
+shadowed	6.6	umbrella	umberella	60	same source already handled by tier 5.66 (rain-roof)
+on	6.6	arthritis	arthuritis	85	
+on	6.6	elm	ellum	70	
+on	6.6	drawing	drawring	70	
+on	6.6	idea	idear	55	
+on	6.6	burglar	burgular	80	
+on	6.7	dreaming	dreamin	70	
+on	6.7	losing	losin	70	
+on	6.7	shining	shinin	70	
+on	6.7	killing	killin	70	
+on	6.7	waking	wakin	70	
+on	6.7	twisting	twistin	70	
+on	6.7	searching	searchin	70	
+on	6.7	rising	risin	70	
+on	6.7	rolling	rollin	70	
+on	6.7	rything	rythin	70	
+on	6.7	hanging	hangin	70	
+on	6.7	believing	believin	70	
+on	6.7	beginning	beginnin	70	
+on	6.7	beating	beatin	70	
+on	6.7	flying	flyin	70	
+on	6.7	driving	drivin	70	
+on	6.7	raining	rainin	70	
+on	6.7	riding	ridin	70	
+on	6.7	smiling	smilin	70	
+on	6.7	wearing	wearin	70	
+on	6.7	spending	spendin	70	
+on	6.7	jamming	jammin	70	
+on	6.7	letting	lettin	70	
+on	6.7	sitting	sittin	70	
+on	6.7	growing	growin	70	
+on	6.7	pouring	pourin	70	
+on	6.7	sending	sendin	70	
+on	6.7	healing	healin	70	
+on	6.7	saving	savin	70	
+on	6.7	wanting	wantin	70	
+on	6.7	waltzing	waltzin	70	
+on	6.7	acting	actin	70	
+on	6.7	seeing	seein	70	
+on	6.7	hiding	hidin	70	
+on	6.7	blowing	blowin	70	
+on	6.7	wedding	weddin	70	
+on	6.7	warning	warnin	70	
+on	6.7	returning	returnin	70	
+on	6.7	tearing	tearin	70	
+on	6.7	flowing	flowin	70	
+on	6.7	changing	changin	70	
+on	6.7	reaching	reachin	70	
+on	6.7	shooting	shootin	70	
+on	6.7	wondering	wonderin	70	
+on	6.7	timing	timin	70	
+on	6.7	kissing	kissin	70	
+on	6.7	pulsating	pulsatin	70	
+on	6.7	hoping	hopin	70	
+on	6.7	learning	learnin	70	
+on	6.7	selling	sellin	70	
+on	6.7	crawling	crawlin	70	
+on	6.7	missing	missin	70	
+on	6.7	meaning	meanin	70	
+on	6.7	begging	beggin	70	
+on	6.7	spitting	spittin	70	
+on	6.7	counting	countin	70	
+on	6.7	aching	achin	70	
+on	6.7	longing	longin	70	
+on	6.7	screaming	screamin	70	
+on	6.7	rocking	rockin	70	
+on	6.7	picking	pickin	70	
+on	6.7	everlasting	everlastin	70	
+on	6.7	happening	happenin	70	
+on	6.7	putting	puttin	70	
+on	6.7	humming	hummin	70	
+on	6.7	sailing	sailin	70	
+on	6.7	strumming	strummin	70	
+on	6.7	fading	fadin	70	
+on	6.7	bleeding	bleedin	70	
+on	6.7	grabbing	grabbin	70	
+on	6.7	dawning	dawnin	70	
+on	6.7	starting	startin	70	
+on	6.7	whipping	whippin	70	
+on	6.7	passing	passin	70	
+on	6.7	spinning	spinnin	70	
+on	6.7	pretending	pretendin	70	
+on	6.7	sinking	sinkin	70	
+on	6.7	facing	facin	70	
+on	6.7	shaking	shakin	70	
+on	6.7	closing	closin	70	
+on	6.7	wishing	wishin	70	
+on	6.7	tumbling	tumblin	70	
+on	6.7	hurting	hurtin	70	
+on	6.7	floating	floatin	70	
+on	6.7	finding	findin	70	
+on	6.7	spreading	spreadin	70	
+on	6.7	swimming	swimmin	70	
+on	6.7	fleeting	fleetin	70	
+on	6.7	defying	defyin	70	
+on	6.7	trembling	tremblin	70	
+on	6.7	imitating	imitatin	70	
+on	6.7	kicking	kickin	70	
+on	6.7	laying	layin	70	
+on	6.7	escaping	escapin	70	
+on	6.7	paying	payin	70	
+on	6.7	smoking	smokin	70	
+on	6.7	whispering	whisperin	70	
+on	6.7	marching	marchin	70	
+on	6.7	fooling	foolin	70	
+on	6.7	chasing	chasin	70	
+on	6.7	weaving	weavin	70	
+on	6.7	ending	endin	70	
+on	6.7	smashing	smashin	70	
+on	6.7	unwinding	unwindin	70	
+on	6.7	filming	filmin	70	
+on	6.7	helping	helpin	70	
+on	6.7	sharing	sharin	70	
+on	6.7	soaring	soarin	70	
+on	6.7	gambling	gamblin	70	
+on	6.7	pulling	pullin	70	
+on	6.7	heading	headin	70	
+on	6.7	racing	racin	70	
+on	6.7	wuthering	wutherin	70	
+on	6.7	studying	studyin	70	
+on	6.7	travelling	travellin	70	
+on	6.7	enticing	enticin	70	
+on	6.7	discovering	discoverin	70	
+on	6.7	puzzling	puzzlin	70	
+on	6.7	hesitating	hesitatin	70	
+on	6.7	willing	willin	70	
+on	6.7	flashing	flashin	70	
+on	6.7	glowing	glowin	70	
+on	6.7	digging	diggin	70	
+on	6.7	wasting	wastin	70	
+on	6.7	planning	plannin	70	
+on	6.7	vibrating	vibratin	70	
+on	6.7	slipping	slippin	70	
+on	6.7	following	followin	70	
+on	6.7	sticking	stickin	70	
+on	6.7	weeping	weepin	70	
+on	6.7	fainting	faintin	70	
+on	6.7	hunting	huntin	70	
+on	6.7	faking	fakin	70	
+on	6.7	needing	needin	70	
+on	6.7	remembering	rememberin	70	
+on	6.7	stealing	stealin	70	
+on	6.7	gathering	gatherin	70	
+on	6.7	grieving	grievin	70	
+on	6.7	minding	mindin	70	
+on	6.7	creeping	creepin	70	
+on	6.7	speaking	speakin	70	
+on	6.7	hearing	hearin	70	
+on	6.7	anticipating	anticipatin	70	
+on	6.7	yelling	yellin	70	
+on	6.7	checking	checkin	70	
+on	6.7	serving	servin	70	
+on	6.7	dealing	dealin	70	
+on	6.7	leading	leadin	70	
+on	6.7	stepping	steppin	70	
+on	6.7	drifting	driftin	70	
+on	6.7	pushing	pushin	70	
+on	6.7	shimmering	shimmerin	70	
+on	6.7	willsing	willsin	70	
+on	6.7	tolling	tollin	70	
+on	6.7	wrestling	wrestlin	70	
+on	6.7	straining	strainin	70	
+on	6.7	arising	arisin	70	
+on	6.7	denying	denyin	70	
+on	6.7	fishing	fishin	70	
+on	6.7	raging	ragin	70	
+on	6.7	freewheeling	freewheelin	70	
+on	6.7	trodding	troddin	70	
+on	6.7	rambling	ramblin	70	
+on	6.7	motherfucking	motherfuckin	70	
+on	6.7	evergrowing	evergrowin	70	
+on	6.7	pounding	poundin	70	
+on	6.7	affecting	affectin	70	
+on	6.7	darling	darlin	70	
+on	6.8	dimension	dimenshun	70	
+on	6.8	vision	vizhun	70	
+on	6.8	californication	californicayshun	70	
+on	6.8	locomotion	locomoshun	70	
+on	6.8	vibrations	vibrayshuns	70	
+on	6.8	redemption	redempshun	70	
+on	6.8	visions	vizhuns	70	
+on	6.8	excitations	excitayshuns	70	
+on	6.8	potion	poshun	70	
+on	6.8	persuasion	persuayzhun	70	
+on	6.8	sensation	sensayshun	70	
+on	6.8	evolution	evolooshun	70	
+on	6.8	destination	destinayshun	70	
+on	6.8	reflections	reflekshuns	70	
+on	6.8	superstition	superstishun	70	
+on	6.8	explosion	explozhun	70	
+on	6.8	intentions	intenshuns	70	
+on	6.8	communication	communicayshun	70	
+on	6.8	illusions	illoozhuns	70	
+on	6.8	civilization	civilizayshun	70	
+on	6.8	inspiration	inspirayshun	70	
+on	6.8	indecision	indecizhun	70	
+on	6.8	confessions	confeshuns	70	
+on	6.8	tribulations	tribulayshuns	70	
+on	6.8	irritation	irritayshun	70	
+on	6.8	aggravation	aggravayshun	70	
+on	6.8	allegation	allegayshun	70	
+on	6.8	exhibition	exhibishun	70	
+on	6.8	construction	construkshun	70	
+on	6.8	consolation	consolayshun	70	
+on	6.8	constellation	constellayshun	70	
+on	6.8	intoxication	intoxicayshun	70	
+on	6.8	infatuation	infatuayshun	70	
+dial	6.9	are	is	50	"judgement: levelled agreement on every ""are"" reads as bad grammar, not a voice; tier 6.9 is the first cut"
+shadowed	6.9	were	was	40	below threshold and same source already handled by tier 5.9 (woz)
+dial	6.9	got	gots	35	
+dial	6.9	gets	get	30	
+shadowed	6.9	does	do	25	below threshold and same source already handled by tier 6.2 (duz)
+dial	6.9	goes	go	25	
+shadowed	6.9	says	say	20	below threshold and same source already handled by tier 6.2 (sez)
+dial	6.9	wasn't	weren't	35	
+dial	6.9	weren't	wasn't	35	
+on	6.95	thong	fong	70	
+on	6.95	thoughts	fots	70	
+on	6.95	beneath	beneaf	70	
+on	6.95	brothers	bruvvers	70	
+on	6.95	thunderstruck	funderstruck	70	
+on	6.95	thriller	friller	70	
+on	6.95	thru	fru	70	
+on	6.95	thighs	fighs	70	
+on	6.95	underneath	underneaf	70	
+on	6.95	mothers	muvvers	70	
+on	6.95	depths	depfs	70	
+on	6.95	youth	youf	70	
+on	6.95	throne	frone	70	
+on	6.95	tenth	tenf	70	
+on	6.95	seventh	sevenf	70	
+on	6.95	heathcliff	heafcliff	70	
+on	6.95	cathy	cafy	70	
+on	6.95	deaths	deffs	70	
+on	6.95	thang	fang	70	
+on	6.95	smith	smif	70	
+on	6.95	hearth	hearf	70	
+on	6.95	smooths	smooves	70	
+on	6.95	thyme	fyme	70	
+on	6.95	motherfuckers	movverfuckers	70	
+on	6.95	soothe	soovve	70	
+on	6.95	faithfully	faiffully	70	
+on	6.95	worthless	worfless	70	
+on	6.95	farther	farver	70	
+on	6.95	bathroom	bafroom	70	
+on	6.95	oath	oaf	70	
+on	6.95	thrift	frift	70	
+on	6.95	thrive	frive	70	
+on	6.95	nother	novver	70	
+on	6.95	thursdays	fursdays	70	
+on	6.95	doth	dof	70	
+on	6.95	warmth	warmf	70	
+on	6.95	withstand	wifstand	70	
+on	6.95	thinkin	finkin	70	
+on	6.95	bathing	bavving	70	
+on	6.95	gathered	gavvered	70	
+on	6.95	labyrinth	labyrinf	70	
+on	6.95	fathers	daddys	70	
+on	6.95	thankful	fankful	70	
+on	6.95	thinner	finner	70	
+on	6.95	earthly	earfly	70	
+on	6.95	moth	mof	70	
+on	6.95	faithful	faifful	70	
+on	6.95	feathers	fevvers	70	
+on	6.95	therapist	ferapist	70	
+on	6.95	thursday	fursday	70	
+on	6.95	nineteenth	nineteenf	70	
+on	6.95	worthwhile	worfwhile	70	
+on	6.95	length	lengf	70	
+on	6.95	worthy	worvy	70	
+on	6.95	sabbath	sabbaf	70	
+on	6.95	methods	mefods	70	
+on	6.95	earthquakes	earfquakes	70	
+on	6.95	thrills	frills	70	
+on	6.95	theme	feme	70	
+on	6.95	seethe	seevve	70	
+on	6.95	thier	fier	70	
+on	6.95	thorny	forny	70	
+on	6.95	paths	pafs	70	
+on	6.95	timothy	timofy	70	
+on	6.95	thorns	forns	70	
+on	6.95	togetherness	togevverness	70	
+on	6.95	thug	fug	70	
+on	6.95	threats	frets	70	
+on	6.95	unhealthy	unhealfy	70	
+on	6.95	hath	haf	70	
+on	6.95	aftermath	aftermaf	70	
+on	6.95	threatens	frettens	70	
+on	6.95	brotherhood	brovverhood	70	
+on	6.95	thawed	fawed	70	
+on	6.95	nathe	navve	70	
+on	6.95	theta	feta	70	
+on	6.95	altogether	altogevver	70	
+on	6.95	luther	lufer	70	
+on	6.95	throated	froated	70	
+on	6.95	everythings	everyfinks	70	
+on	6.95	rhythms	rithums	70	
+on	6.95	soothes	soovves	70	
+on	6.95	ruthless	rufless	70	
+on	6.95	southland	soufland	70	
+on	6.95	thumps	fumps	70	
+on	6.95	slither	slivver	70	
+on	6.95	thunderbolt	funderbolt	70	
+on	6.95	synthesis	synfesis	70	
+on	6.95	lengths	lengfs	70	
+on	6.95	otherwise	ovverwise	70	
+on	6.95	hyacinth	hyacinf	70	
+on	6.95	southernmost	souvvernmost	70	
+on	6.95	bathes	bavves	70	
+on	6.95	elizabeth	elizabef	70	
+on	6.95	gathers	gavvers	70	
+on	6.95	bothering	bovvering	70	
+on	6.95	sixth	sixf	70	
+on	6.95	sympathetic	sympafetic	70	
+on	6.95	earthquake	earfquake	70	
+on	6.95	deathly	deafly	70	
+on	6.95	feathered	feavvered	70	
+on	6.95	thoroughbred	foroughbred	70	
+on	6.95	featherbed	feavverbed	70	
+on	6.95	nazareth	nazaref	70	
+on	6.95	pathetically	pafetically	70	
+on	6.95	overthrew	overfrew	70	
+on	6.95	bathtub	baftub	70	
+on	6.95	thundered	fundered	70	
+on	6.95	thistle	fistle	70	
+on	6.95	withdrawn	wifdrawn	70	
+on	6.95	thrilling	frilling	70	
+on	6.95	truths	trufes	70	
+on	6.95	withered	wivvered	70	
+on	6.95	brothel	brofel	70	
+on	6.95	sleuth	sleuf	70	
+on	6.95	furthest	furfest	70	
+on	6.95	frothy	frofy	70	
+on	6.95	bathe	bavve	70	
+on	6.95	scythe	scyfe	70	
+on	6.95	thrice	frice	70	
+on	6.95	tithe	tivve	70	
+on	6.95	heather	heavver	70	
+on	6.95	orthodox	orfodox	70	
+on	6.95	blacksmith	blacksmif	70	
+on	6.95	unearth	unearf	70	
+on	6.95	unearthed	unearfed	70	
+on	6.95	cathedral	cafedral	70	
+on	6.95	wrath	wraf	70	
+on	6.95	depth	depf	70	
+on	6.95	soothed	soovved	70	
+on	6.95	breathless	breafless	70	
+on	6.95	mirth	mirf	70	
+on	6.95	birthright	birfright	70	
+on	6.95	marathon	marafon	70	
+on	6.95	smothered	smovvered	70	
+on	6.95	brethren	brevren	70	
+on	6.95	thugs	fugs	70	
+on	6.95	rhythmic	rhyvmic	70	
+on	6.95	lethal	lefal	70	
+on	6.95	cloth	clof	70	
+on	6.95	thrifty	frifty	70	
+on	6.95	heath	heaf	70	
+on	6.95	empathy	empafy	70	
+on	6.95	hayworth	hayworf	70	
+on	6.95	katherine	kaferine	70	
+on	6.95	smoother	smoovver	70	
+on	6.95	smother	smovver	70	
+on	6.95	somethings	sumfinks	70	
+on	6.95	deception	decepshun	70	
+on	6.95	intervention	intervenshun	70	
+on	6.95	speculation	speculayshun	70	
+on	6.95	admission	admisshun	70	
+on	6.95	resuscitation	resuscitayshun	70	
+on	6.95	extraction	extracshun	70	
+on	6.95	constitution	constitooshun	70	
+on	6.95	frustration	frustrayshun	70	
+on	6.95	conviction	convicshun	70	
+on	6.95	contradiction	contradicshun	70	
+on	6.95	complication	complicayshun	70	
+on	6.95	politicians	politishuns	70	
+on	6.95	options	opshuns	70	
+on	6.95	fascination	fascinayshun	70	
+on	6.95	elation	elayshun	70	
+on	6.95	imitation	imitayshun	70	
+on	6.95	institution	institooshun	70	
+on	6.95	population	populayshun	70	
+on	6.95	vibration	vibrayshun	70	
+on	6.95	regulation	regulayshun	70	
+on	6.95	reactions	reakshuns	70	
+on	6.95	perfection	perfekshun	70	
+on	6.95	expressions	expreshuns	70	
+on	6.95	decorations	decoramations	70	
+on	6.95	expectations	expectayshuns	70	
+on	6.95	admiration	admirayshun	70	
+on	6.95	radiation	radiayshun	70	
+on	6.95	ambitions	ambishuns	70	
+on	6.95	incarceration	incarcerayshun	70	
+on	6.95	appreciation	appreciayshun	70	
+on	6.95	medication	medicayshun	70	
+on	6.95	corruption	corrupshun	70	
+on	6.95	capitulation	capitulayshun	70	
+on	6.95	annihilation	annihilayshun	70	
+on	6.95	commendation	commendayshun	70	
+on	6.95	reincarnation	reincarnayshun	70	
+on	6.95	delusion	deloozhun	70	
+on	6.95	objection	objekshun	70	
+on	6.95	conversations	conversamations	70	
+on	6.95	hesitations	hesitayshuns	70	
+on	6.95	recollection	recollekshun	70	
+on	6.95	potions	poshuns	70	
+on	6.95	relations	relayshuns	70	
+on	6.95	trepidation	trepidayshun	70	
+on	6.95	proclamation	proclamayshun	70	
+on	6.95	litigation	litigayshun	70	
+on	6.95	segregation	segregayshun	70	
+on	6.95	transitions	transishuns	70	
+on	6.95	ration	rayshun	70	
+on	6.95	apparitions	apparishuns	70	
+on	6.95	magicians	magishuns	70	
+on	6.95	association	associayshun	70	
+on	6.95	accusations	accusayshuns	70	
+on	6.95	modulation	modulayshun	70	
+on	6.95	competition	competishun	70	
+on	6.95	compassion	compasshun	70	
+on	6.95	reputation	reputayshun	70	
+on	6.95	incision	incizhun	70	
+on	6.95	transmission	transmisshun	70	
+on	6.95	confrontation	confrontayshun	70	
+on	6.95	ascension	ascenshun	70	
+on	6.95	demonstration	demonstrayshun	70	
+on	6.95	connections	conekshuns	70	
+on	6.95	decimation	decimayshun	70	
+on	6.95	ignition	ignishun	70	
+on	6.95	contention	contenshun	70	
+on	6.95	execution	execooshun	70	
+on	6.95	musician	musishun	70	
+on	6.95	proportion	proporshun	70	
+on	6.95	inflation	inflayshun	70	
+on	6.95	contribution	contribooshun	70	
+on	6.95	quotations	quotayshuns	70	
+on	6.95	location	locayshun	70	
+on	6.95	consolations	consolayshuns	70	
+on	6.95	recognition	recognishun	70	
+on	6.95	collision	collizhun	70	
+on	6.95	congratulations	congratulayshuns	70	
+on	6.95	oxidation	oxidayshun	70	
+on	6.95	desperation	desperayshun	70	
+on	6.95	legislation	legislayshun	70	
+on	6.95	integration	integrayshun	70	
+on	6.95	exemption	exempshun	70	
+on	6.95	allegations	allegayshuns	70	
+on	6.95	explanations	explanayshuns	70	
+on	6.95	carnation	carnayshun	70	
+on	6.95	revelation	revelayshun	70	
+on	6.95	liberation	liberayshun	70	
+on	6.95	solutions	solooshuns	70	
+on	6.95	fission	fisshun	70	
+on	6.95	ammunition	ammunishun	70	
+on	6.95	retention	retenshun	70	
+on	6.95	isolation	isolayshun	70	
+on	6.95	rejection	rejekshun	70	
+on	6.95	occupation	occupayshun	70	
+on	6.95	concentration	concentrayshun	70	
+on	6.95	situations	situamations	70	
+on	6.95	meditation	meditayshun	70	
+on	6.95	distraction	distracshun	70	
+on	6.95	damnation	damnayshun	70	
+on	6.95	misconception	misconcepshun	70	
+on	6.95	provision	provizhun	70	
+on	6.95	definition	definishun	70	
+on	6.95	percussion	percusshun	70	
+on	6.95	sensations	sensayshuns	70	
+on	6.95	exaggeration	exaggerayshun	70	
+on	6.95	tuition	tuishun	70	
+on	6.95	repercussions	repercusshuns	70	
+on	6.95	edition	edishun	70	
+on	6.95	addition	addishun	70	
+on	6.95	magician	magishun	70	
+on	6.95	mentions	menshuns	70	
+on	6.95	humiliation	humiliayshun	70	
+on	6.95	separation	separayshun	70	
+on	6.95	eruptions	erupshuns	70	
+on	6.95	recession	receshun	70	
+on	6.95	oppression	oppreshun	70	
+on	6.95	intuition	intuishun	70	
+on	6.95	inhibitions	inhibishuns	70	
+on	6.95	resignation	resignayshun	70	
+on	6.95	bringing	bringin	70	
+on	6.95	ringing	ringin	70	
+on	6.95	exciting	excitin	70	
+on	6.95	shivering	shiverin	70	
+on	6.95	craving	cravin	70	
+on	6.95	inviting	invitin	70	
+on	6.95	confusing	confusin	70	
+on	6.95	swinging	swingin	70	
+on	6.95	staring	starin	70	
+on	6.95	blinking	blinkin	70	
+on	6.95	sounding	soundin	70	
+on	6.95	struggling	strugglin	70	
+on	6.95	swelling	swellin	70	
+on	6.95	adding	addin	70	
+on	6.95	cracking	crackin	70	
+on	6.95	carving	carvin	70	
+on	6.95	practicing	practicin	70	
+on	6.95	waving	wavin	70	
+on	6.95	winding	windin	70	
+on	6.95	trusting	trustin	70	
+on	6.95	clutching	clutchin	70	
+on	6.95	yearning	yearnin	70	
+on	6.95	blasting	blastin	70	
+on	6.95	swirling	swirlin	70	
+shadowed	6.95	bathing	bathin	70	same source already handled by tier 6.95 (bavving)
+on	6.95	sucking	suckin	70	
+on	6.95	dressing	dressin	70	
+on	6.95	cooking	cookin	70	
+on	6.95	cooling	coolin	70	
+on	6.95	wandering	wanderin	70	
+on	6.95	becoming	becomin	70	
+on	6.95	crashing	crashin	70	
+on	6.95	felling	fellin	70	
+on	6.95	freezing	freezin	70	
+on	6.95	exchanging	exchangin	70	
+on	6.95	carrying	carryin	70	
+on	6.95	fussing	fussin	70	
+on	6.95	drying	dryin	70	
+on	6.95	undoing	undoin	70	
+on	6.95	goofing	goofin	70	
+on	6.95	swaying	swayin	70	
+on	6.95	complaining	complainin	70	
+on	6.95	insisting	insistin	70	
+on	6.95	shocking	shockin	70	
+on	6.95	embracing	embracin	70	
+on	6.95	blessing	blessin	70	
+on	6.95	sniffing	sniffin	70	
+on	6.95	coursing	coursin	70	
+on	6.95	chopping	choppin	70	
+on	6.95	meeting	meetin	70	
+on	6.95	rattling	rattlin	70	
+on	6.95	deluding	deludin	70	
+on	6.95	grinding	grindin	70	
+on	6.95	terrifying	terrifyin	70	
+on	6.95	protecting	protectin	70	
+on	6.95	buying	buyin	70	
+on	6.95	hating	hatin	70	
+on	6.95	tossing	tossin	70	
+on	6.95	testing	testin	70	
+on	6.95	exploring	explorin	70	
+on	6.95	diminishing	diminishin	70	
+on	6.95	recording	recordin	70	
+on	6.95	mining	minin	70	
+on	6.95	saddening	saddenin	70	
+on	6.95	itching	itchin	70	
+on	6.95	opening	openin	70	
+on	6.95	removing	removin	70	
+on	6.95	shying	shyin	70	
+on	6.95	flaming	flamin	70	
+on	6.95	heaving	heavin	70	
+on	6.95	ticking	tickin	70	
+on	6.95	pleasing	pleasin	70	
+on	6.95	cruising	cruisin	70	
+on	6.95	boiling	boilin	70	
+on	6.95	charging	chargin	70	
+on	6.95	functioning	functionin	70	
+on	6.95	pumping	pumpin	70	
+on	6.95	filling	fillin	70	
+on	6.95	repeating	repeatin	70	
+on	6.95	shopping	shoppin	70	
+on	6.95	parking	parkin	70	
+on	6.95	suffering	sufferin	70	
+on	6.95	stopping	stoppin	70	
+on	6.95	soaking	soakin	70	
+on	6.95	caring	carin	70	
+on	6.95	whining	whinin	70	
+on	6.95	choosing	choosin	70	
+on	6.95	crossing	crossin	70	
+on	6.95	treating	treatin	70	
+on	6.95	blinding	blindin	70	
+on	6.95	bulging	bulgin	70	
+on	6.95	boring	borin	70	
+on	6.95	bursting	burstin	70	
+on	6.95	haunting	hauntin	70	
+on	6.95	sickening	sickenin	70	
+on	6.95	hitting	hittin	70	
+on	6.95	twinkling	twinklin	70	
+on	6.95	pleading	pleadin	70	
+on	6.95	mocking	mockin	70	
+on	6.95	choking	chokin	70	
+on	6.95	reading	readin	70	
+on	6.95	flaking	flakin	70	
+on	6.95	receding	recedin	70	
+on	6.95	expanding	expandin	70	
+on	6.95	cunning	cunnin	70	
+on	6.95	setting	settin	70	
+on	6.95	sweeping	sweepin	70	
+on	6.95	packing	packin	70	
+on	6.95	preaching	preachin	70	
+on	6.95	roaring	roarin	70	
+on	6.95	howling	howlin	70	
+on	6.95	blazing	blazin	70	
+on	6.95	climbing	climbin	70	
+on	6.95	homecoming	homecomin	70	
+on	6.95	worrying	worryin	70	
+on	6.95	pining	pinin	70	
+on	6.95	gunning	gunnin	70	
+on	6.95	lighting	lightin	70	
+on	6.95	amusing	amusin	70	
+on	6.95	dipping	dippin	70	
+on	6.95	skimming	skimmin	70	
+on	6.95	hopping	hoppin	70	
+on	6.95	compromising	compromisin	70	
+on	6.95	smelling	smellin	70	
+on	6.95	raising	raisin	70	
+on	6.95	dimming	dimmin	70	
+on	6.95	confessing	confessin	70	
+on	6.95	grafting	graftin	70	
+on	6.95	parting	partin	70	
+on	6.95	trimming	trimmin	70	
+on	6.95	looming	loomin	70	
+on	6.95	casting	castin	70	
+on	6.95	dashing	dashin	70	
+on	6.95	daring	darin	70	
+on	6.95	chewing	chewin	70	
+on	6.95	dragging	draggin	70	
+on	6.95	kidding	kiddin	70	
+on	6.95	cutting	cuttin	70	
+on	6.95	depending	dependin	70	
+on	6.95	backing	backin	70	
+on	6.95	rhyming	rhymin	70	
+on	6.95	echoing	echoin	70	
+on	6.95	guessing	guessin	70	
+on	6.95	catching	catchin	70	
+on	6.95	mingling	minglin	70	
+on	6.95	seeking	seekin	70	
+on	6.95	gazing	gazin	70	
+on	6.95	clawing	clawin	70	
+on	6.95	washing	washin	70	
+on	6.95	popping	poppin	70	
+on	6.95	bouncing	bouncin	70	
+on	6.95	joking	jokin	70	
+on	6.95	signing	signin	70	
+on	6.95	melting	meltin	70	
+on	6.95	realizing	realizin	70	
+on	6.95	demanding	demandin	70	
+on	6.95	grouping	groupin	70	
+on	6.95	rendering	renderin	70	
+on	6.95	hallucinating	hallucinatin	70	
+on	6.95	celebrating	celebratin	70	
+on	6.95	reactivating	reactivatin	70	
+on	6.95	caving	cavin	70	
+on	6.95	frightening	frightenin	70	
+on	6.95	causing	causin	70	
+on	6.95	planting	plantin	70	
+on	6.95	forming	formin	70	
+on	6.95	drowning	drownin	70	
+on	6.95	receiving	receivin	70	
+on	6.95	lamenting	lamentin	70	
+on	6.95	educating	educatin	70	
+on	6.95	twitching	twitchin	70	
+on	6.95	existing	existin	70	
+on	6.95	strangling	stranglin	70	
+on	6.95	dissolving	dissolvin	70	
+on	6.95	stumbling	stumblin	70	
+on	6.95	squawking	squawkin	70	
+on	6.95	busting	bustin	70	
+on	6.95	licking	lickin	70	
+on	6.95	feeding	feedin	70	
+on	6.95	drumming	drummin	70	
+on	6.95	marking	markin	70	
+on	6.95	enlarging	enlargin	70	
+on	6.95	pointing	pointin	70	
+on	6.95	focusing	focusin	70	
+on	6.95	scrambling	scramblin	70	
+on	6.95	reflecting	reflectin	70	
+on	6.95	spilling	spillin	70	
+on	6.95	deciding	decidin	70	
+on	6.95	locking	lockin	70	
+on	6.95	tugging	tuggin	70	
+on	6.95	dialing	dialin	70	
+on	6.95	banding	bandin	70	
+on	6.95	grasping	graspin	70	
+on	6.95	rediscovering	rediscoverin	70	
+on	6.95	towering	towerin	70	
+on	6.95	rushing	rushin	70	
+on	6.95	liking	likin	70	
+on	6.95	training	trainin	70	
+on	6.95	culminating	culminatin	70	
+on	6.95	blaming	blamin	70	
+on	6.95	masquerading	masqueradin	70	
+on	6.95	frowning	frownin	70	
+on	6.95	clearing	clearin	70	
+on	6.95	covering	coverin	70	
+on	6.95	hiring	hirin	70	
+on	6.95	angling	anglin	70	
+on	6.95	heating	heatin	70	
+on	6.95	tuning	tunin	70	
+on	6.95	wrecking	wreckin	70	
+on	6.95	scanning	scannin	70	
+on	6.95	stretching	stretchin	70	
+on	6.95	sweating	sweatin	70	
+on	6.95	brewing	brewin	70	
+on	6.95	exterminating	exterminatin	70	
+on	6.95	conquering	conquerin	70	
+on	6.95	commencing	commencin	70	
+on	6.95	assuring	assurin	70	
+on	6.95	sensing	sensin	70	
+on	6.95	clinging	clingin	70	
+on	6.95	shrieking	shriekin	70	
+on	6.95	pulsing	pulsin	70	
+on	6.95	bearing	bearin	70	
+on	6.95	appearing	appearin	70	
+on	6.95	flailing	flailin	70	
+on	6.95	sliding	slidin	70	
+on	6.95	crumbling	crumblin	70	
+on	6.95	approaching	approachin	70	
+on	6.95	schooling	schoolin	70	
+on	6.95	discerning	discernin	70	
+on	6.95	biting	bitin	70	
+on	6.95	scrounging	scroungin	70	
+on	6.95	jiving	jivin	70	
+on	6.95	waging	wagin	70	
+on	6.95	earning	earnin	70	
+on	6.95	residing	residin	70	
+on	6.95	fixing	fixin	70	
+on	6.95	sleepwalking	sleepwalkin	70	
+on	6.95	earring	earrin	70	
+on	6.95	banging	bangin	70	
+on	6.95	shattering	shatterin	70	
+on	6.95	answering	answerin	70	
+on	6.95	surging	surgin	70	
+on	6.95	striking	strikin	70	
+on	6.95	glistening	glistenin	70	
+on	6.95	confirming	confirmin	70	
+on	6.95	swarming	swarmin	70	
+on	6.95	mounting	mountin	70	
+on	6.95	tingling	tinglin	70	
+on	6.95	starling	starlin	70	
+on	6.95	leaping	leapin	70	
+on	6.95	curling	curlin	70	
+on	6.95	consuming	consumin	70	
+on	6.95	crushing	crushin	70	
+on	6.95	shoving	shovin	70	
+on	6.95	explaining	explainin	70	
+on	6.95	battering	batterin	70	
+on	6.95	rotting	rottin	70	
+on	6.95	offering	offerin	70	
+on	6.95	roaming	roamin	70	
+on	6.95	ditching	ditchin	70	
+on	6.95	forcing	forcin	70	
+on	6.95	tracing	tracin	70	
+on	6.95	disturbing	disturbin	70	
+on	6.95	shaving	shavin	70	
+on	6.95	mesmerizing	mesmerizin	70	
+on	6.95	sneaking	sneakin	70	
+shadowed	6.95	bothering	botherin	70	same source already handled by tier 6.95 (bovvering)
+on	6.95	flickering	flickerin	70	
+on	6.95	deepening	deepenin	70	
+on	6.95	arranging	arrangin	70	
+on	6.95	messing	messin	70	
+on	6.95	jolting	joltin	70	
+on	6.95	traveling	travelin	70	
+on	6.95	lasting	lastin	70	
+on	6.95	strolling	strollin	70	
+on	6.95	contemplating	contemplatin	70	
+on	6.95	revolving	revolvin	70	
+on	6.95	favoring	favorin	70	
+on	6.95	drooling	droolin	70	
+on	6.95	cleansing	cleansin	70	
+on	6.95	lining	linin	70	
+on	6.95	moaning	moanin	70	
+on	6.95	abounding	aboundin	70	
+on	6.95	refreshing	refreshin	70	
+on	6.95	mentioning	mentionin	70	
+on	6.95	weakening	weakenin	70	
+on	6.95	reckoning	reckonin	70	
+on	6.95	forgiving	forgivin	70	
+on	6.95	composing	composin	70	
+on	6.95	plowing	plowin	70	
+on	6.95	snorting	snortin	70	
+on	6.95	decomposing	decomposin	70	
+on	6.95	overflowing	overflowin	70	
+on	6.95	shrinking	shrinkin	70	
+on	6.95	disappearing	disappearin	70	
+on	6.95	dining	dinin	70	
+on	6.95	strutting	struttin	70	
+on	6.95	flocking	flockin	70	
+on	6.95	grinning	grinnin	70	
+on	6.95	tiptoeing	tiptoein	70	
+on	6.95	spanning	spannin	70	
+on	6.95	gleaming	gleamin	70	
+on	6.95	mourning	mournin	70	
+on	6.95	storming	stormin	70	
+on	6.95	reasoning	reasonin	70	
+on	6.95	flowering	flowerin	70	
+on	6.95	unfeeling	unfeelin	70	
+on	6.95	dazzling	dazzlin	70	
+shadowed	6.95	thrilling	thrillin	70	same source already handled by tier 6.95 (frilling)
+on	6.95	slamming	slammin	70	
+on	6.95	beaming	beamin	70	
+on	6.95	boasting	boastin	70	
+on	6.95	controlling	controllin	70	
+on	6.95	greying	greyin	70	
+on	6.95	screwing	screwin	70	
+on	6.95	accepting	acceptin	70	
+on	6.95	streaming	streamin	70	
+on	6.95	cursing	cursin	70	
+on	6.95	flapping	flappin	70	
+on	6.95	slumbering	slumberin	70	
+on	6.95	leaning	leanin	70	
+on	6.95	lowing	lowin	70	
+on	6.95	sparkling	sparklin	70	
+on	6.95	tinkling	tinklin	70	
+on	6.95	shouldering	shoulderin	70	
+on	6.95	promising	promisin	70	
+on	6.95	concluding	concludin	70	
+on	6.95	trampling	tramplin	70	
+on	6.95	divining	divinin	70	
+on	6.95	hurling	hurlin	70	
+on	6.95	courting	courtin	70	
+on	6.95	sporting	sportin	70	
+on	6.95	descending	descendin	70	
+on	6.95	digesting	digestin	70	
+on	6.95	trailing	trailin	70	
+on	6.95	carpeting	carpetin	70	
+on	6.95	charming	charmin	70	
+on	6.95	rumbling	rumblin	70	
+on	6.95	sheltering	shelterin	70	
+on	6.95	intimidating	intimidatin	70	
+on	6.95	decorating	decoratin	70	
+on	6.95	relaxing	relaxin	70	
+on	6.95	reeling	reelin	70	
+on	6.95	chilling	chillin	70	
+on	6.95	greeting	greetin	70	
+on	6.95	surprising	surprisin	70	
+on	6.95	stunning	stunnin	70	
+on	6.95	summoning	summonin	70	
+on	6.95	hauling	haulin	70	
+on	6.95	bowling	bowlin	70	
+on	6.95	resting	restin	70	
+on	6.95	spiralling	spirallin	70	
+on	6.95	squealing	squealin	70	
+on	6.95	defending	defendin	70	
+on	6.95	claiming	claimin	70	
+on	6.95	huffing	huffin	70	
+on	6.95	spewing	spewin	70	
+on	6.95	copping	coppin	70	
+on	6.95	donating	donatin	70	
+on	6.95	stomping	stompin	70	
+on	6.95	devastating	devastatin	70	
+on	6.95	shutting	shuttin	70	
+on	6.95	publishing	publishin	70	
+on	6.95	infecting	infectin	70	
+on	6.95	flirting	flirtin	70	
+on	6.95	circling	circlin	70	
+on	6.95	forgetting	forgettin	70	
+on	6.95	gaping	gapin	70	
+on	6.95	toasting	toastin	70	
+on	6.95	speeding	speedin	70	
+on	6.95	pausing	pausin	70	
+on	6.95	dropping	droppin	70	
+on	6.95	cheating	cheatin	70	
+on	6.95	operating	operatin	70	
+on	6.95	debating	debatin	70	
+on	6.95	complicating	complicatin	70	
+on	6.95	interesting	interestin	70	
+on	6.95	investing	investin	70	
+on	6.95	nesting	nestin	70	
+on	6.95	joining	joinin	70	
+on	6.95	purring	purrin	70	
+on	6.95	lacking	lackin	70	
+on	6.95	admiring	admirin	70	
+on	6.95	bugging	buggin	70	
+on	6.95	lusting	lustin	70	
+on	6.95	praying	prayin	70	
+on	6.95	tracking	trackin	70	
+on	6.95	bending	bendin	70	
+on	6.95	yielding	yieldin	70	
+on	6.95	cleaning	cleanin	70	
+on	6.95	flexing	flexin	70	
+on	6.95	recruiting	recruitin	70	
+on	6.95	stressing	stressin	70	
+on	6.95	pressing	pressin	70	
+on	6.95	seducing	seducin	70	
+on	6.95	disgusting	disgustin	70	
+on	6.95	surviving	survivin	70	
+on	6.95	caressing	caressin	70	
+on	6.95	attacking	attackin	70	
+dial	6.95	he	'e	40	
+dial	6.95	hey	'ey	40	
+dial	6.95	how	'ow	40	
+dial	6.95	had	'ad	40	
+dial	6.95	hear	'ear	40	
+dial	6.95	hot	'ot	40	
+dial	6.95	hope	'ope	40	
+dial	6.95	hide	'ide	40	
+dial	6.95	huh	'uh	40	
+dial	6.95	hair	'air	40	
+dial	6.95	hero	'ero	40	
+dial	6.95	hoo	'oo	40	
+dial	6.95	hail	'ail	40	
+dial	6.95	hang	'ang	40	
+dial	6.95	hallelujah	'allelujah	40	
+dial	6.95	heat	'eat	40	
+dial	6.95	holy	'oly	40	
+dial	6.95	hasta	'asta	40	
+dial	6.95	hearts	'earts	40	
+dial	6.95	hip	'ip	40	
+dial	6.95	happened	'appened	40	
+dial	6.95	hurts	hurteds	40	
+dial	6.95	horses	horseys	40	
+dial	6.95	hill	'ill	40	
+dial	6.95	hay	'ay	40	
+dial	6.95	hmmm	'mmm	40	
+dial	6.95	hole	'ole	40	
+dial	6.95	happiness	'appiness	40	
+dial	6.95	heal	'eal	40	
+dial	6.95	hat	'at	40	
+dial	6.95	hoy	'oy	40	
+dial	6.95	hush	'ush	40	
+dial	6.95	hills	'ills	40	
+dial	6.95	hug	'ug	40	
+dial	6.95	headed	'eaded	40	
+dial	6.95	hee	'ee	40	
+dial	6.95	hollywood	'ollywood	40	
+dial	6.95	hurry	'urry	40	
+dial	6.95	hmm	'mm	40	
+dial	6.95	hotel	'otel	40	
+dial	6.95	holds	'olds	40	
+dial	6.95	hunk	'unk	40	
+dial	6.95	hunger	'unger	40	
+dial	6.95	hou	'ou	40	
+dial	6.95	habit	'abit	40	
+dial	6.95	hah	'ah	40	
+dial	6.95	hardly	'ardly	40	
+dial	6.95	hall	'all	40	
+dial	6.95	hop	'op	40	
+dial	6.95	hark	'ark	40	
+dial	6.95	horizon	'orizon	40	
+dial	6.95	hacks	'acks	40	
+dial	6.95	hidden	'idden	40	
+dial	6.95	helter	'elter	40	
+dial	6.95	heartache	'eartache	40	
+dial	6.95	haw	'aw	40	
+dial	6.95	hunt	'unt	40	
+dial	6.95	handle	'andle	40	
+dial	6.95	hardest	'ardest	40	
+dial	6.95	helps	'elps	40	
+dial	6.95	hits	'its	40	
+dial	6.95	harp	'arp	40	
+dial	6.95	hound	'ound	40	
+dial	6.95	halle	'alle	40	
+dial	6.95	hats	'ats	40	
+dial	6.95	hotter	'otter	40	
+dial	6.95	han	'an	40	
+dial	6.95	hum	'um	40	
+dial	6.95	hood	'ood	40	
+dial	6.95	hoho	'oho	40	
+dial	6.95	heartbeat	'eartbeat	40	
+dial	6.95	heavenly	'eavenly	40	
+dial	6.95	haunt	'aunt	40	
+dial	6.95	hugs	'ugs	40	
+dial	6.95	hoe	'oe	40	
+dial	6.95	heartless	'eartless	40	
+dial	6.95	hollow	'ollow	40	
+dial	6.95	hazardous	'azardous	40	
+shadowed	6.95	heathcliff	'eathcliff	40	below threshold and same source already handled by tier 6.95 (heafcliff)
+dial	6.95	horn	'orn	40	
+dial	6.95	hippie	'ippie	40	
+dial	6.95	helpless	'elpless	40	
+dial	6.95	hottest	'ottest	40	
+dial	6.95	hooked	'ooked	40	
+dial	6.95	hissed	'issed	40	
+dial	6.95	hated	'ated	40	
+dial	6.95	hips	'ips	40	
+dial	6.95	hire	'ire	40	
+dial	6.95	heed	'eed	40	
+dial	6.95	hearted	'earted	40	
+dial	6.95	heartbreak	'eartbreak	40	
+dial	6.95	harmony	'armony	40	
+dial	6.95	hombre	'ombre	40	
+dial	6.95	hypnotic	'ypnotic	40	
+dial	6.95	hopes	'opes	40	
+dial	6.95	hounds	'ounds	40	
+dial	6.95	haunted	'aunted	40	
+shadowed	6.95	hearth	'earth	40	below threshold and same source already handled by tier 6.95 (hearf)
+dial	6.95	heels	'eels	40	
+dial	6.95	heavens	hevvens	40	
+dial	6.95	hangover	'angover	40	
+dial	6.95	hurricane	'urricane	40	
+dial	6.95	hopeless	'opeless	40	
+dial	6.95	hesitate	'esitate	40	
+dial	6.95	husband	'usband	40	
+dial	6.95	helped	'elped	40	
+dial	6.95	hired	'ired	40	
+dial	6.95	homo	'omo	40	
+dial	6.95	harm	'arm	40	
+dial	6.95	hoped	'oped	40	
+dial	6.95	handed	'anded	40	
+dial	6.95	huff	'uff	40	
+dial	6.95	harlem	'arlem	40	
+dial	6.95	horned	'orned	40	
+dial	6.95	haters	'aters	40	
+dial	6.95	hank	'ank	40	
+dial	6.95	hypnotized	'ypnotized	40	
+dial	6.95	happier	'appier	40	
+dial	6.95	horns	'orns	40	
+dial	6.95	hint	'int	40	
+dial	6.95	helper	'elper	40	
+dial	6.95	hugged	'ugged	40	
+dial	6.95	hitch	'itch	40	
+dial	6.95	hoist	'oist	40	
+dial	6.95	herd	'erd	40	
+dial	6.95	heh	'eh	40	
+dial	6.95	horizons	'orizons	40	
+dial	6.95	hustler	'ustler	40	
+dial	6.95	hach	'ach	40	
+dial	6.95	hump	'ump	40	
+dial	6.95	hateful	'ateful	40	
+dial	6.95	hook	'ook	40	
+dial	6.95	havana	'avana	40	
+dial	6.95	henry	'enry	40	
+dial	6.95	howl	'owl	40	
+dial	6.95	honky	'onky	40	
+dial	6.95	hangs	'angs	40	
+dial	6.95	hazy	'azy	40	
+dial	6.95	hypocrite	'ypocrite	40	
+dial	6.95	heals	'eals	40	
+dial	6.95	hysterical	'ysterical	40	
+dial	6.95	handful	'andful	40	
+dial	6.95	hangman	'angman	40	
+dial	6.95	homes	'omes	40	
+dial	6.95	heroes	'eroes	40	
+dial	6.95	heights	heighths	40	
+dial	6.95	hers	'ers	40	
+dial	6.95	hable	'able	40	
+dial	6.95	hora	'ora	40	
+dial	6.95	haul	'aul	40	
+dial	6.95	hap	'ap	40	
+dial	6.95	hunter	'unter	40	
+dial	6.95	horny	'orny	40	
+dial	6.95	huddle	'uddle	40	
+shadowed	6.95	hating	'ating	40	below threshold and same source already handled by tier 6.95 (hatin)
+dial	6.95	hoes	'oes	40	
+dial	6.95	holes	'oles	40	
+dial	6.95	horror	'orror	40	
+dial	6.95	harlow	'arlow	40	
+shadowed	6.95	heaving	'eaving	40	below threshold and same source already handled by tier 6.95 (heavin)
+dial	6.95	hides	'ides	40	
+dial	6.95	hut	'ut	40	
+dial	6.95	houston	'ouston	40	
+dial	6.95	headlines	'eadlines	40	
+dial	6.95	hometown	'ometown	40	
+dial	6.95	highs	his	40	
+shadowed	6.95	haunting	'aunting	40	below threshold and same source already handled by tier 6.95 (hauntin)
+shadowed	6.95	hitting	'itting	40	below threshold and same source already handled by tier 6.95 (hittin)
+dial	6.95	hears	'ears	40	
+dial	6.95	highest	'ighest	40	
+dial	6.95	hairdo	'airdo	40	
+dial	6.95	highness	'ighness	40	
+dial	6.95	hooves	'ooves	40	
+dial	6.95	hind	'ind	40	
+dial	6.95	happily	'appily	40	
+dial	6.95	hustle	'ustle	40	
+shadowed	6.95	howling	'owling	40	below threshold and same source already handled by tier 6.95 (howlin)
+shadowed	6.95	homecoming	'omecoming	40	below threshold and same source already handled by tier 6.95 (homecomin)
+dial	6.95	habits	'abits	40	
+shadowed	6.95	hopping	'opping	40	below threshold and same source already handled by tier 6.95 (hoppin)
+dial	6.95	hates	'ates	40	
+dial	6.95	humbly	'umbly	40	
+dial	6.95	harvest	'arvest	40	
+dial	6.95	humble	'umble	40	
+dial	6.95	heel	'eel	40	
+dial	6.95	hash	'ash	40	
+dial	6.95	highlands	'ighlands	40	
+dial	6.95	holler	'oller	40	
+dial	6.95	hen	'en	40	
+dial	6.95	heeded	'eeded	40	
+dial	6.95	hillside	'illside	40	
+dial	6.95	hollered	'ollered	40	
+dial	6.95	hypocrites	'ypocrites	40	
+dial	6.95	heap	'eap	40	
+dial	6.95	handkerchief	'andkerchief	40	
+dial	6.95	hoc	'oc	40	
+dial	6.95	hermit	'ermit	40	
+shadowed	6.95	hath	'ath	40	below threshold and same source already handled by tier 6.95 (haf)
+dial	6.95	histories	'istories	40	
+dial	6.95	humanity	'umanity	40	
+dial	6.95	helm	'elm	40	
+dial	6.95	handmade	'andmade	40	
+shadowed	6.95	hesitations	'esitations	40	below threshold and same source already handled by tier 6.95 (hesitayshuns)
+dial	6.95	humor	'umor	40	
+shadowed	6.95	hallucinating	'allucinating	40	below threshold and same source already handled by tier 6.95 (hallucinatin)
+dial	6.95	hike	'ike	40	
+dial	6.95	halo	'alo	40	
+dial	6.95	halls	'alls	40	
+dial	6.95	headline	'eadline	40	
+dial	6.95	hordes	'ordes	40	
+dial	6.95	hallowed	'allowed	40	
+dial	6.95	holiness	'oliness	40	
+dial	6.95	heartbeats	'eartbeats	40	
+dial	6.95	highways	hiways	40	
+dial	6.95	hooray	'ooray	40	
+dial	6.95	handshake	'andshake	40	
+dial	6.95	harry	'arry	40	
+dial	6.95	harsher	'arsher	40	
+dial	6.95	haver	'aver	40	
+dial	6.95	heats	'eats	40	
+dial	6.95	homeless	'omeless	40	
+shadowed	6.95	hiring	'iring	40	below threshold and same source already handled by tier 6.95 (hirin)
+shadowed	6.95	heating	'eating	40	below threshold and same source already handled by tier 6.95 (heatin)
+dial	6.95	hoopla	'oopla	40	
+dial	6.95	hostile	'ostile	40	
+dial	6.95	hunky	'unky	40	
+dial	6.95	hamburgers	'amburgers	40	
+dial	6.95	helmet	'elmet	40	
+dial	6.95	hitched	'itched	40	
+dial	6.95	hallway	'allway	40	
+dial	6.95	habitat	'abitat	40	
+dial	6.95	hammers	'ammers	40	
+dial	6.95	harmonies	'armonies	40	
+dial	6.95	hurried	'urried	40	
+dial	6.95	handy	'andy	40	
+dial	6.95	hovered	'overed	40	
+shadowed	6.95	hyacinth	'yacinth	40	below threshold and same source already handled by tier 6.95 (hyacinf)
+dial	6.95	hymen	'ymen	40	
+dial	6.95	hock	'ock	40	
+dial	6.95	hastened	'astened	40	
+dial	6.95	hawaiian	'awaiian	40	
+dial	6.95	hereafter	'ereafter	40	
+dial	6.95	hebrews	'ebrews	40	
+dial	6.95	hercules	'ercules	40	
+dial	6.95	huddled	'uddled	40	
+dial	6.95	headlights	'eadlights	40	
+dial	6.95	headache	'eadache	40	
+dial	6.95	hog	'og	40	
+dial	6.95	hints	'ints	40	
+dial	6.95	hippies	'ippies	40	
+dial	6.95	hysteria	'ysteria	40	
+dial	6.95	historical	'istorical	40	
+dial	6.95	hushed	'ushed	40	
+dial	6.95	hickory	'ickory	40	
+dial	6.95	hiss	'izs	40	
+dial	6.95	haircut	'aircut	40	
+dial	6.95	hosts	'osts	40	
+dial	6.95	halftime	'alftime	40	
+dial	6.95	hungrily	'ungrily	40	
+dial	6.95	household	'ousehold	40	
+dial	6.95	hunted	'unted	40	
+dial	6.95	hermosa	'ermosa	40	
+dial	6.95	hacienda	'acienda	40	
+dial	6.95	hast	'ast	40	
+dial	6.95	haber	'aber	40	
+dial	6.95	hidalgo	'idalgo	40	
+dial	6.95	hooks	'ooks	40	
+dial	6.95	holed	'oled	40	
+dial	6.95	hardware	'ardware	40	
+dial	6.95	hairs	'airs	40	
+dial	6.95	hundredweight	'undredweight	40	
+dial	6.95	handout	'andout	40	
+dial	6.95	hurricanes	'urricanes	40	
+dial	6.95	hymns	'ymns	40	
+dial	6.95	hauled	'auled	40	
+dial	6.95	honk	'onk	40	
+dial	6.95	hoot	'oot	40	
+dial	6.95	heron	'eron	40	
+dial	6.95	hoop	'oop	40	
+dial	6.95	hyenas	'yenas	40	
+dial	6.95	hotdogs	'otdogs	40	
+dial	6.95	haze	'aze	40	
+dial	6.95	heightens	'eightens	40	
+dial	6.95	helfer	'elfer	40	
+dial	6.95	hose	'ose	40	
+dial	6.95	hause	'ause	40	
+dial	6.95	hounded	'ounded	40	
+dial	6.95	highland	'ighland	40	
+dial	6.95	herons	'erons	40	
+dial	6.95	hob	'ob	40	
+dial	6.95	huntsman	'untsman	40	
+dial	6.95	helle	'elle	40	
+shadowed	6.95	heather	'eather	40	below threshold and same source already handled by tier 6.95 (heavver)
+dial	6.95	horde	'orde	40	
+dial	6.95	hailed	'ailed	40	
+dial	6.95	huron	'uron	40	
+dial	6.95	hoax	'oax	40	
+shadowed	6.95	hurling	'urling	40	below threshold and same source already handled by tier 6.95 (hurlin)
+dial	6.95	huntley	'untley	40	
+dial	6.95	haired	'aired	40	
+dial	6.95	homemade	'omemade	40	
+dial	6.95	hobbits	'obbits	40	
+dial	6.95	harmonica	'armonica	40	
+dial	6.95	hurdle	'urdle	40	
+dial	6.95	hangers	'angers	40	
+dial	6.95	hence	'ence	40	
+dial	6.95	hideous	'ideous	40	
+dial	6.95	hudson	'udson	40	
+shadowed	6.95	hauling	'auling	40	below threshold and same source already handled by tier 6.95 (haulin)
+dial	6.95	hideaway	'ideaway	40	
+dial	6.95	hype	'ype	40	
+dial	6.95	herm	'erm	40	
+dial	6.95	hooligans	'ooligans	40	
+shadowed	6.95	huffing	'uffing	40	below threshold and same source already handled by tier 6.95 (huffin)
+dial	6.95	hoods	'oods	40	
+dial	6.95	hawk	'awk	40	
+dial	6.95	hypnotize	'ypnotize	40	
+dial	6.95	hunch	'unch	40	
+dial	6.95	hardy	'ardy	40	
+dial	6.95	hectic	'ectic	40	
+dial	6.95	homework	'omework	40	
+dial	6.95	hippest	'ippest	40	
+shadowed	6.95	humiliation	'umiliation	40	below threshold and same source already handled by tier 6.95 (humiliayshun)
+shadowed	6.95	heath	'eath	40	below threshold and same source already handled by tier 6.95 (heaf)
+dial	6.95	hocus	'ocus	40	
+dial	6.95	hanky	'anky	40	
+dial	6.95	heartbreaks	'eartbreaks	40	
+shadowed	6.95	hayworth	'ayworth	40	below threshold and same source already handled by tier 6.95 (hayworf)
+dial	6.95	harps	'arps	40	
+dial	6.95	hearse	'earse	40	
+dial	6.95	haby	'aby	40	
+dial	6.95	harmonize	'armonize	40	
+dial	6.95	humour	'umour	40	
+on	6.96	ours	ourn	55	
+on	6.96	theirs	theirn	55	
+shadowed	6.96	yours	yourn	45	below threshold and same source already handled by tier 5.9 (yers)
+dial	6.96	hers	hern	35	
+on	6.96	perhaps	p'raps	75	
+on	6.96	regular	reg'lar	70	
+on	6.96	governor	gov'nor	65	
+on	6.96	gentleman	gen'l'm'n	70	
+on	6.96	gentlemen	gen'l'm'n	70	
+shadowed	6.96	particular	partickler	40	below threshold and same source already handled by tier 5.5 (particumalar)
+on	6.96	such	sich	50	
+shadowed	6.96	just	jist	30	below threshold and same source already handled by tier 5.9 (jus)
+shadowed	6.96	rather	rayther	30	below threshold and same source already handled by tier 5.8 (ravver)
+dial	6.96	heard	heerd	35	
+shadowed	6.96	afraid	afeerd	30	below threshold and same source already handled by tier 5 (scared)
+dial	6.96	after	arter	40	
+on	6.96	afterwards	arterwards	55	
+on	6.96	heathen	'eathen	70	
+dial	6.96	weren't	warn't	35	
+on	S:S1	softly	soft	60	
+on	S:S1	slowly	slow	60	
+on	S:S1	quietly	quiet	60	
+on	S:S1	quickly	quick	60	
+on	S:S1	loudly	loud	60	
+on	S:S1	sweetly	sweet	60	
+on	S:S1	tenderly	tender	60	
+on	S:S1	patiently	patient	60	
+on	S:S1	deeply	deep	60	
+on	S:S1	strangely	strange	60	
+on	S:S1	brutally	brutal	60	
+on	S:S1	kindly	kind	60	
+on	S:S1	secretly	secret	60	
+on	S:S1	silently	silent	60	
+on	S:S1	fiercely	fierce	60	
+on	S:S1	gently	gentle	60	
+on	S:S1	roughly	rough	60	
+on	S:S1	smoothly	smooth	60	
+on	S:S1	bravely	brave	60	
+on	S:S1	proudly	proud	60	
+on	S:S1	sadly	sad	60	
+on	S:S1	gladly	glad	60	
+on	S:S1	madly	mad	60	
+on	S:S1	badly	bad	60	
+on	S:S1	boldly	bold	60	
+on	S:S1	calmly	calm	60	
+on	S:S1	coldly	cold	60	
+on	S:S1	warmly	warm	60	
+on	S:S1	darkly	dark	60	
+on	S:S1	sharply	sharp	60	
+on	S:S1	lightly	light	60	
+on	S:S1	freely	free	60	
+on	S:S1	truly	tru	60	
+on	S:S1	wildly	wild	60	
+on	S:S1	blindly	blind	60	
+on	S:S1	politely	polite	60	
+on	S:S1	easily	easy	60	
+on	S:S1	angrily	angry	60	
+on	S:S1	heavily	heavy	60	
+on	S:S1	steadily	steady	60	
+on	S:S1	greedily	greedy	60	
+on	S:S1	lazily	lazy	60	
+on	S:S1	noisily	noisy	60	
+on	S:S1	clumsily	clumsy	60	
+on	S:S1	perfectly	perfect	60	
+on	S:S1	wrongly	wrong	60	
+dial	S:S2	so	so so	55	"judgement: ""so that"" would become ""so so that"" on every line"
+on	S:S2	real	real real	55	
+on	S:S2	totally	totally totally	55	
+on	S:S2	much	much much	55	
+on	S:S2	lots	lots and lots	55	
+on	S:S2	million	bajillion	55	
+on	S:S2	billion	bajillion	55	
+on	S:S2	never	not even one time	55	
+on	S:S2	huge	big big big	55	
+on	S:S2	why	how come	55	
+on	S:S3	injury	ouchie	55	
+on	S:S3	wound	boo-boo	55	
+on	S:S3	bruise	boo-boo	55	
+on	S:S3	pyjamas	jammies	55	
+on	S:S3	pajamas	jammies	55	
+on	S:S3	toilet	potty	55	
+on	S:S3	dinner	num-nums	55	
+on	S:S3	lunch	num-nums	55	
+on	S:S3	rabbit	bunny	55	
+on	S:S3	bear	teddy	55	
+on	S:S3	doll	dolly	55	
+on	S:S3	sweet	sweetie	55	

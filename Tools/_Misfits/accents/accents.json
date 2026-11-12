@@ -1,0 +1,82 @@
+{
+ "tiers": {
+  "simple-tongue": {
+   "G": "Guards added in translation (protect contractions the single-word rules would otherwise split)",
+   "1": "Multi-word phrases: Harry question and copula patterns, repetition, contractions",
+   "2": "Simplified word substitutions",
+   "3": "Classic Fallout dumb-dialogue TH respellings",
+   "4": "Simple action and object names",
+   "5": "Emotional and mental states",
+   "5.5": "Malapropisms (extra-ma syllable and classic mispronunciations)",
+   "5.51": "More ma-insertion",
+   "5.52": "Metathesis (sounds in the wrong order)",
+   "5.53": "Eggcorns (phrases misheard and said confidently wrong)",
+   "5.54": "Kid grammar (rules applied too well)",
+   "5.6": "Harry and Master-army brute vocabulary",
+   "5.65": "Internet animal-speak (lolcat, doggo)",
+   "5.66": "Literalism (compound words rebuilt from parts)",
+   "5.7": "Kid-talk and childlike speech",
+   "5.8": "TH to f/v, completed (cockney)",
+   "5.9": "Cockney phonetic core: h-dropping and high-frequency words",
+   "5.9f": "T-flapping (plain): bedder, wader, twenny",
+   "5.9p": "Eye-dialect core (plain): iz, woz, uv, ya",
+   "5.95": "Brute and troll vocabulary (cockney, not Warhammer)",
+   "5.96": "Cockney glottal stop",
+   "6": "Dumb-friendly exclamations",
+   "6.1": "The silent GH: enuff, nite, rite",
+   "6.2": "Other silent letters and plain eye-dialect",
+   "6.3": "-shun and -cher endings",
+   "6.4": "The syllable that falls out",
+   "6.5": "L-vocalisation (cockney): owd, cowd, aw",
+   "6.6": "Yod-dropping and the extra vowel",
+   "6.7": "The dropped G, off the corpus",
+   "6.8": "-shun, off the corpus",
+   "6.9": "Agreement, levelled",
+   "6.95": "Derived from the CMU dictionary: -shun, dropped G, TH, h-dropping",
+   "6.96": "Learned from Dickens and Kipling (cockney)",
+   "S:S1": "Shared childlike: adverb flattening",
+   "S:S2": "Shared childlike: size and counting",
+   "S:S3": "Shared childlike: nursery nouns",
+   "H": "Harry's grammar (proposed, off by default): copula and auxiliary drop, bare verbs"
+  },
+  "wasteland-tribal": {
+   "1": "Multi-word phrases",
+   "2": "Soft th",
+   "3": "Other signature words",
+   "4": "Dropped g endings and casual contractions",
+   "5": "Softened vowels",
+   "6": "Wasteland vocabulary",
+   "7": "Misfits lore: factions, mutants, items, places",
+   "8": "Exclamations and expletives"
+  }
+ },
+ "accents": [
+  {
+   "id": "n14SimpleTongue",
+   "title": "Simple Tongue",
+   "rules": "simple-tongue-plain.tsv",
+   "tiers": "simple-tongue",
+   "key": "accent-n14-simpletongue",
+   "prototypes": "Resources/Prototypes/_Misfits/Accents/simple_tongue.yml",
+   "locale": "Resources/Locale/en-US/_Misfits/accent/simple_tongue.ftl"
+  },
+  {
+   "id": "n14SimpleTongueCockney",
+   "title": "Simple Tongue (cockney)",
+   "rules": "simple-tongue-cockney.tsv",
+   "tiers": "simple-tongue",
+   "key": "accent-n14-simpletongue-cockney",
+   "prototypes": "Resources/Prototypes/_Misfits/Accents/simple_tongue.yml",
+   "locale": "Resources/Locale/en-US/_Misfits/accent/simple_tongue_cockney.ftl"
+  },
+  {
+   "id": "n14WastelandTribal",
+   "title": "Sulik-inspired wasteland accent",
+   "rules": "wasteland-tribal.tsv",
+   "tiers": "wasteland-tribal",
+   "key": "accent-n14-wastelandtribal",
+   "prototypes": "Resources/Prototypes/_Misfits/Accents/wasteland_tribal.yml",
+   "locale": "Resources/Locale/en-US/_Misfits/accent/wasteland_tribal.ftl"
+  }
+ ]
+}

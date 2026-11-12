@@ -206,3 +206,45 @@
   - !type:TraitAddComponent
     components:
     - type: GermanAccent
+
+# Misfits Add - built from the accent database, Tools/_Misfits/accents/.
+- type: trait
+  id: N14SimpleTongueAccent
+  category: Speech
+  points: 1
+  requirements:
+  - !type:CharacterItemGroupRequirement
+    group: N14SpeechAccents
+  functions:
+  - !type:TraitAddComponent
+    components:
+    - type: ReplacementAccent
+      accent: n14SimpleTongue
+
+# Misfits Add - built from the accent database, Tools/_Misfits/accents/.
+- type: trait
+  id: N14SimpleTongueCockneyAccent
+  category: Speech
+  points: 1
+  requirements:
+  - !type:CharacterItemGroupRequirement
+    group: N14SpeechAccents
+  functions:
+  - !type:TraitAddComponent
+    components:
+    - type: ReplacementAccent
+      accent: n14SimpleTongueCockney
+
+# Misfits Add - built from the accent database, Tools/_Misfits/accents/.
+- type: trait
+  id: N14WastelandTribalAccent
+  category: Speech
+  points: 1
+  requirements:
+  - !type:CharacterItemGroupRequirement
+    group: N14SpeechAccents
+  functions:
+  - !type:TraitAddComponent
+    components:
+    - type: ReplacementAccent
+      accent: n14WastelandTribal
