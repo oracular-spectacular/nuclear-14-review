@@ -183,7 +183,7 @@
   functions:
   - !type:TraitAddComponent
     components:
-    - type: ScottishAccent
+    - type: SourdoughJargonAccent # Misfits Change - Sourdough Jargon replaces the Scottish accent (id kept for saved characters)
 
 - type: trait
   id: N14FrenchieAccent
