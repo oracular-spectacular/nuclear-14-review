@@ -34,7 +34,7 @@
         action: ActionTribalWarcry
         targetDepartment: Tribe
         range: 6
-        speedBonus: 0.30
+        speedBonus: 0.50 # #Misfits Tweak - back to the speed it had before the June cut
         duration: 10
         overlayColor: "#3FAF63"
         speechVerb: MisfitsTribalWarcry
