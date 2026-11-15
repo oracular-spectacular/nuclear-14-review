@@ -1,0 +1,22 @@
+# #Misfits Add - metal rods from scrap.
+- type: construction
+  name: metal rod (steel scrap)
+  id: MisfitsMetalRodFromScrapSteel
+  graph: MisfitsMetalRodScrap
+  startNode: start
+  targetNode: RodFromScrapSteel
+  category: construction-category-materials
+  description: A metal rod hammered out of two bunches of steel scrap.
+  icon: { sprite: Objects/Materials/parts.rsi, state: rods }
+  objectType: Item
+
+- type: construction
+  name: metal rod (scrap)
+  id: MisfitsMetalRodFromScrap
+  graph: MisfitsMetalRodScrap
+  startNode: start
+  targetNode: RodFromScrap
+  category: construction-category-materials
+  description: A metal rod hammered out of three bunches of scrap.
+  icon: { sprite: Objects/Materials/parts.rsi, state: rods }
+  objectType: Item
