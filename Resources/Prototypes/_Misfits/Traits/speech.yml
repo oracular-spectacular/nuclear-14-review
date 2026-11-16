@@ -218,7 +218,7 @@
   functions:
   - !type:TraitAddComponent
     components:
-    - type: ReplacementAccent
+    - type: WordListAccent # Misfits: thousands of rules, see WordListAccentSystem
       accent: n14SimpleTongue
 
 # Misfits Add - built from the accent database, Tools/_Misfits/accents/.
@@ -232,7 +232,7 @@
   functions:
   - !type:TraitAddComponent
     components:
-    - type: ReplacementAccent
+    - type: WordListAccent # Misfits: thousands of rules, see WordListAccentSystem
       accent: n14SimpleTongueCockney
 
 # Misfits Add - built from the accent database, Tools/_Misfits/accents/.
@@ -246,5 +246,5 @@
   functions:
   - !type:TraitAddComponent
     components:
-    - type: ReplacementAccent
+    - type: WordListAccent # Misfits: thousands of rules, see WordListAccentSystem
       accent: n14WastelandTribal

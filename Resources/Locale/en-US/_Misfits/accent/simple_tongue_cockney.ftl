@@ -981,8 +981,9 @@ accent-n14-simpletongue-cockney-words-419 = people
 accent-n14-simpletongue-cockney-words-replace-419 = guys
 accent-n14-simpletongue-cockney-words-420 = individual
 accent-n14-simpletongue-cockney-words-replace-420 = guy
-accent-n14-simpletongue-cockney-words-421 = woman
-accent-n14-simpletongue-cockney-words-replace-421 = women
+# dial, off: changes number: a woman -> a women (review 2026-11-16)
+# accent-n14-simpletongue-cockney-words-421 = woman
+# accent-n14-simpletongue-cockney-words-replace-421 = women
 accent-n14-simpletongue-cockney-words-422 = enemy
 accent-n14-simpletongue-cockney-words-replace-422 = bad guy
 accent-n14-simpletongue-cockney-words-423 = enemies
@@ -2866,7 +2867,8 @@ accent-n14-simpletongue-cockney-words-1328 = anybody
 accent-n14-simpletongue-cockney-words-replace-1328 = ennybody
 accent-n14-simpletongue-cockney-words-1329 = women
 accent-n14-simpletongue-cockney-words-replace-1329 = wimmin
-# shadowed: woman -> wumman: same source already handled by tier 4 (women)
+accent-n14-simpletongue-cockney-words-1330 = woman
+accent-n14-simpletongue-cockney-words-replace-1330 = wumman
 accent-n14-simpletongue-cockney-words-1331 = busy
 accent-n14-simpletongue-cockney-words-replace-1331 = bizzy
 accent-n14-simpletongue-cockney-words-1332 = business

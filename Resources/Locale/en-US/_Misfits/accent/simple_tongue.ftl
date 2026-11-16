@@ -891,8 +891,9 @@ accent-n14-simpletongue-words-379 = people
 accent-n14-simpletongue-words-replace-379 = guys
 accent-n14-simpletongue-words-380 = individual
 accent-n14-simpletongue-words-replace-380 = guy
-accent-n14-simpletongue-words-381 = woman
-accent-n14-simpletongue-words-replace-381 = women
+# dial, off: changes number: a woman -> a women (review 2026-11-16)
+# accent-n14-simpletongue-words-381 = woman
+# accent-n14-simpletongue-words-replace-381 = women
 accent-n14-simpletongue-words-382 = enemy
 accent-n14-simpletongue-words-replace-382 = bad guy
 accent-n14-simpletongue-words-383 = enemies
@@ -2328,7 +2329,8 @@ accent-n14-simpletongue-words-1064 = anybody
 accent-n14-simpletongue-words-replace-1064 = ennybody
 accent-n14-simpletongue-words-1065 = women
 accent-n14-simpletongue-words-replace-1065 = wimmin
-# shadowed: woman -> wumman: same source already handled by tier 4 (women)
+accent-n14-simpletongue-words-1066 = woman
+accent-n14-simpletongue-words-replace-1066 = wumman
 accent-n14-simpletongue-words-1067 = busy
 accent-n14-simpletongue-words-replace-1067 = bizzy
 accent-n14-simpletongue-words-1068 = business

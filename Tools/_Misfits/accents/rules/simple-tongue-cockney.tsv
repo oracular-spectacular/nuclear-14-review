@@ -419,7 +419,7 @@ on	3	thanks	fanks	85
 on	4	person	guy	75	
 on	4	people	guys	75	
 on	4	individual	guy	85	
-on	4	woman	women	50	
+dial	4	woman	women	50	changes number: a woman -> a women (review 2026-11-16)
 on	4	enemy	bad guy	85	
 on	4	enemies	bad guys	85	
 on	4	friend	good guy	65	
@@ -1328,7 +1328,7 @@ on	6.2	any	enny	50
 on	6.2	many	menny	60	
 on	6.2	anybody	ennybody	55	
 on	6.2	women	wimmin	60	
-shadowed	6.2	woman	wumman	55	same source already handled by tier 4 (women)
+on	6.2	woman	wumman	55	
 on	6.2	busy	bizzy	75	
 on	6.2	business	bizness	75	
 on	6.2	build	bild	70	
