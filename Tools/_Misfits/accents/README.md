@@ -15,7 +15,7 @@ One rule table per accent. The game files are built from here; never edit them b
 2. Run `python3 Tools/_Misfits/accents/build_accents.py`.
 3. Commit the TSV and the rebuilt files together.
 
-## Rules the game imposes (`ReplacementAccentSystem`)
+## Rules the game imposes (`ReplacementAccentSystem`, matched exactly by `WordListAccentSystem`)
 
 - A source is matched as a whole word, ignoring case. It goes into a regex unescaped: letters, digits, spaces, `'` and `-` only.
 - Each match is masked, so later rules cannot touch it. A multi-word rule (or hyphenated one) must come before the single words it contains, or it never fires.
@@ -23,4 +23,4 @@ One rule table per accent. The game files are built from here; never edit them b
 
 ## Adding an accent
 
-Add an entry to `accents.json` and its TSV, rebuild, then add a trait with a `ReplacementAccent` component to `Resources/Prototypes/_Misfits/Traits/speech.yml`, the `N14SpeechAccents` group, and `traits.ftl`.
+Add an entry to `accents.json` and its TSV, rebuild, then add a trait with a `WordListAccent` component (same as `ReplacementAccent`, fast with thousands of rules) to `Resources/Prototypes/_Misfits/Traits/speech.yml`, the `N14SpeechAccents` group, and `traits.ftl`.
