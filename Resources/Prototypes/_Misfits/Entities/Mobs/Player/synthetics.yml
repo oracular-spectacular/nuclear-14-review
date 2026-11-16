@@ -784,7 +784,9 @@
     speechSounds: Pai
   # #Misfits Change - syndicate borg emote sounds
   - type: Vocal
-    sounds:
+    sounds: # a player robot from the character editor is Male or Female
+      Male: UnisexSiliconSyndicate
+      Female: UnisexSiliconSyndicate
       Unsexed: UnisexSiliconSyndicate
   # #Misfits Change: Disabled idle/aggro auto-sounds for player-controlled robots — sounds fire uncontrollably while the player is present
   # - type: IdleSound
@@ -1153,7 +1155,9 @@
     speechSounds: Pai
   # #Misfits Change - syndicate borg emote sounds
   - type: Vocal
-    sounds:
+    sounds: # a player robot from the character editor is Male or Female
+      Male: UnisexSiliconSyndicate
+      Female: UnisexSiliconSyndicate
       Unsexed: UnisexSiliconSyndicate
   - type: MovementSpeedModifier # Robobrains are slower than most robots
     baseWalkSpeed: 1.5
