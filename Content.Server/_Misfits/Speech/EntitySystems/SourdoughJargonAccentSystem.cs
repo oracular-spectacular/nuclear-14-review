@@ -1,24 +1,27 @@
+using System.Linq;
+using System.Text.RegularExpressions;
 using Content.Server._Misfits.Speech.Components;
 using Content.Server.Speech;
-using Content.Server.Speech.EntitySystems;
-using System.Text.RegularExpressions;
+using Content.Server.Speech.Components;
+using Robust.Shared.Prototypes;
+using Robust.Shared.Random;
 
 namespace Content.Server._Misfits.Speech.EntitySystems;
 
 /// <summary>
-/// Sourdough Jargon: same mechanics as the DeltaV Scottish accent (word list, then letter shifts on unlisted words),
-/// with a far-north word list and frontier tag words.
+/// Sourdough Jargon: a word list, then letter shifts on words the list didn't catch, with frontier tag words.
+/// One regex pass over the whole message: a listed word, or any other run of letters.
 /// </summary>
 public sealed class SourdoughJargonAccentSystem : EntitySystem
 {
-    [Dependency] private readonly ReplacementAccentSystem _replacement = default!;
+    [Dependency] private readonly IPrototypeManager _proto = default!;
+    [Dependency] private readonly IRobustRandom _random = default!;
 
-    private static readonly Regex RegexCh = new(@"ch", RegexOptions.IgnoreCase);
-    private static readonly Regex RegexShch = new(@"shch", RegexOptions.IgnoreCase);
-    private static readonly Regex RegexZh = new(@"zh", RegexOptions.IgnoreCase);
-    private static readonly Regex RegexE = new(@"e", RegexOptions.IgnoreCase);
-    private static readonly Regex RegexY = new(@"y", RegexOptions.IgnoreCase);
-    private static readonly Regex RegexA = new(@"a", RegexOptions.IgnoreCase);
+    private const string Accent = "n14SourdoughJargon";
+
+    // Built on first use, after locale and prototypes load.
+    private Regex? _regex;
+    private readonly Dictionary<string, string> _words = new();
 
     public override void Initialize()
     {
@@ -28,50 +31,45 @@ public sealed class SourdoughJargonAccentSystem : EntitySystem
 
     public string Accentuate(string message)
     {
-        var words = message.Split(' ');
-        var accentuatedWords = new List<string>();
-
-        foreach (var word in words)
+        if (_regex == null)
         {
-            // Apply FTL dictionary replacements first.
-            var accentuatedWord = _replacement.ApplyReplacements(word, "n14SourdoughJargon");
-
-            // If the word was not replaced by the dictionary, apply the letter shifts.
-            if (accentuatedWord == word)
-            {
-                accentuatedWord = ApplyRegexReplacements(accentuatedWord);
-            }
-
-            // Rare frontier tag words.
-            if (Random.Shared.NextDouble() < 0.01)
-            {
-                accentuatedWord += " eh";
-            }
-            else if (Random.Shared.NextDouble() < 0.01)
-            {
-                accentuatedWord += " tillicum";
-            }
-
-            accentuatedWords.Add(accentuatedWord);
+            // In prototype order: a contraction sits before its stem, and alternation tries left to right.
+            foreach (var (key, value) in _proto.Index<ReplacementAccentPrototype>(Accent).WordReplacements!)
+                _words.TryAdd(Loc.GetString(key).ToLowerInvariant(), Loc.GetString(value));
+            var listed = string.Join("|", _words.Keys.Select(Regex.Escape));
+            _regex = new Regex($@"(?<!\w)(?<w>{listed})(?!\w)|\p{{L}}+", RegexOptions.IgnoreCase | RegexOptions.Compiled);
         }
 
-        return string.Join(" ", accentuatedWords);
+        return _regex.Replace(message.Replace('’', '\''), m =>
+            MatchCase(m.Value, m.Groups["w"].Success ? _words[m.Value.ToLowerInvariant()] : Shift(m.Value.ToLowerInvariant())));
     }
 
-    private static string ApplyRegexReplacements(string word)
+    private static string Shift(string word)
     {
         // shch first, or ch eats it.
-        word = RegexShch.Replace(word, "sh");
-        word = RegexCh.Replace(word, "tsh");
-        word = RegexZh.Replace(word, "dzh");
-        word = RegexE.Replace(word, "'e");
-        word = RegexY.Replace(word, "i");
-        word = RegexA.Replace(word, "e");
-        return word;
+        return word.Replace("shch", "sh").Replace("ch", "tsh").Replace("zh", "dzh")
+            .Replace("e", "'e").Replace("y", "i").Replace("a", "e");
+    }
+
+    // As ReplacementAccentSystem: all caps stays all caps, a capital first letter stays capital.
+    private static string MatchCase(string original, string replacement)
+    {
+        if (replacement.Length == 0)
+            return replacement;
+        if (!original.Any(char.IsLower) && (original.Length > 1 || replacement.Length == 1))
+            return replacement.ToUpperInvariant();
+        if (!char.IsUpper(original[0]))
+            return replacement;
+        var i = replacement.TakeWhile(c => !char.IsLetter(c)).Count();
+        return i == replacement.Length ? replacement : replacement[..i] + char.ToUpperInvariant(replacement[i]) + replacement[(i + 1)..];
     }
 
     private void OnAccentGet(EntityUid uid, SourdoughJargonAccentComponent component, AccentGetEvent args)
     {
         args.Message = Accentuate(args.Message);
+
+        // Rare frontier tag word, at most one per message.
+        if (_random.Prob(0.02f))
+            args.Message += _random.Prob(0.5f) ? " eh" : " tillicum";
     }
 }
