@@ -11,7 +11,23 @@ namespace Content.IntegrationTests.Tests._Misfits;
 public sealed class SourdoughJargonAccentTest
 {
     [Test]
-    public async Task WordListThenLetterShifts()
+    // The word list.
+    [TestCase("water", "chuck")]
+    [TestCase("Friend", "Tillicum")]
+    // A contraction wins over its stem "you", with either apostrophe.
+    [TestCase("you're", "yer")]
+    [TestCase("you’re", "yer")]
+    // Unlisted words get the letter shifts, and keep their case.
+    [TestCase("check", "tsh'eck")]
+    [TestCase("Check", "Tsh'eck")]
+    [TestCase("CHECK", "TSH'ECK")]
+    // "shch" shifts before "ch", or "ch" eats it first.
+    [TestCase("borshch", "borsh")]
+    // Punctuation and new lines split words like spaces do.
+    [TestCase("water,check", "chuck,tsh'eck")]
+    [TestCase("water\ncheck", "chuck\ntsh'eck")]
+    [TestCase("water  check", "chuck  tsh'eck")]
+    public async Task WordListThenLetterShifts(string input, string expected)
     {
         await using var pair = await PoolManager.GetServerClient();
         var server = pair.Server;
@@ -20,16 +36,7 @@ public sealed class SourdoughJargonAccentTest
         await server.WaitAssertion(() =>
         {
             var accent = entityManager.System<SourdoughJargonAccentSystem>();
-
-            // StartsWith: each word has a 1% chance of a trailing tag word.
-            Assert.That(accent.Accentuate("water"), Does.StartWith("chuck"));
-            Assert.That(accent.Accentuate("Friend"), Does.StartWith("Tillicum"));
-            // The contraction must win over its stem "you".
-            Assert.That(accent.Accentuate("you're"), Does.StartWith("yer"));
-            // Unlisted words get the letter shifts.
-            Assert.That(accent.Accentuate("check"), Does.StartWith("tsh'eck"));
-            // "shch" shifts before "ch", or "ch" eats it first.
-            Assert.That(accent.Accentuate("borshch"), Does.StartWith("borsh").And.Not.StartWith("borshtsh"));
+            Assert.That(accent.Accentuate(input), Is.EqualTo(expected));
         });
 
         await pair.CleanReturnAsync();
