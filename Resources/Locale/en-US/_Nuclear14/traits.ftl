@@ -20,9 +20,10 @@ trait-description-N14SignLanguageRanger =
     You can understand and use a basic and generally accepted sign language.
     If you are mute for any reason, you can still communicate with sign language.
 
-trait-name-N14ScottishAccent = Scottish Accent
+# Misfits Change - Sourdough Jargon replaces the Scottish accent
+trait-name-N14ScottishAccent = Sourdough Jargon
 trait-description-N14ScottishAccent =
-    Fer tha folk who come frae Hielan clan. You have Scottish accent, that's about it. Do I have to explain it?
+    Klahowya, tillicum. You come from the frozen north, where folk still talk the old trade jargon mixed with trapper talk. Outsiders can't follow half of it.
 
 trait-name-N14FrenchieAccent = French Accent
 trait-description-N14FrenchieAccent =
