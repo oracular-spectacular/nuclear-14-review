@@ -59,3 +59,4 @@ job-supervisors-osi-chief-scientist = NCR high command and your research mandate
 job-supervisors-osi-scientist = the OSI Chief Scientist and the NCR chain of command
 job-supervisors-osi-assistant = the OSI scientists above you
 job-supervisors-osi-agent = the OSI Chief Scientist and the NCR chain of command
+job-supervisors-ncr-mp = the Military Police chain of command

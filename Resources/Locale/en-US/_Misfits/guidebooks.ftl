@@ -16,6 +16,8 @@ guide-entry-misfits-guidebook-showcase = Guidebook Component Showcase
 guide-entry-misfits-guidebook-template = Guidebook Authoring Template
 guide-entry-misfits-wiki = Wiki
 guide-entry-new-player = Server Rules
+guide-entry-genetics = Genetics
+guide-entry-mutations = Mutations
 
 # #Misfits Removed - WebView module removed, back button no longer exists
 # ui-webview-back = ← Back

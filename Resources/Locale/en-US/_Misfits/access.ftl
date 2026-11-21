@@ -24,3 +24,4 @@ id-card-access-level-ncrprovost = Provost
 id-card-access-level-legion-acolyte-of-mars = AOM
 id-card-access-level-legion-temple-guard = Temple Guard
 id-card-access-level-legion-priestess-of-mars = POM
+id-card-access-level-waster-trader = Waster Trader
