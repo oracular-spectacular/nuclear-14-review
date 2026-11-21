@@ -1,0 +1,21 @@
+# #Misfits Add - metal rods from scrap. Steel -> 2 rods stays upstream's MetalRod graph.
+- type: constructionGraph
+  id: MisfitsMetalRodScrap
+  start: start
+  graph:
+    - node: start
+      edges:
+        - to: RodFromScrapSteel
+          steps:
+            - material: N14ScrapSteel
+              amount: 2
+        - to: RodFromScrap
+          steps:
+            - material: N14Scrap
+              amount: 3
+
+    - node: RodFromScrapSteel
+      entity: PartRodMetal1
+
+    - node: RodFromScrap
+      entity: PartRodMetal1
