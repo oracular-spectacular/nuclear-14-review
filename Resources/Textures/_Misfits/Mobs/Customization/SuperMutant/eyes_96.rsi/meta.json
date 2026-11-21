@@ -10,30 +10,6 @@
     {
       "name": "neutral",
       "directions": 4
-    },
-    {
-      "name": "slant",
-      "directions": 4
-    },
-    {
-      "name": "angry",
-      "directions": 4
-    },
-    {
-      "name": "sad",
-      "directions": 4
-    },
-    {
-      "name": "sly",
-      "directions": 4
-    },
-    {
-      "name": "surprised",
-      "directions": 4
-    },
-    {
-      "name": "tired",
-      "directions": 4
     }
   ]
 }
