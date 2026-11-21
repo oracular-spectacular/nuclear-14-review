@@ -41,3 +41,9 @@
       id: N14MisterHandyAccent
     - type: trait
       id: N14GermanAccent
+    - type: trait
+      id: N14SimpleTongueAccent
+    - type: trait
+      id: N14SimpleTongueCockneyAccent
+    - type: trait
+      id: N14WastelandTribalAccent

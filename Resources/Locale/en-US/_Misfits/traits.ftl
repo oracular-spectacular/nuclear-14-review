@@ -193,3 +193,13 @@ trait-description-N14MisterHandyAccent =
 trait-name-N14GermanAccent = German Accent
 trait-description-N14GermanAccent =
     Ze old country lives on in your family, ja? Somehow zey kept ze accent alive for two hundred years after ze bombs fell.
+
+trait-name-N14SimpleTongueAccent = Simple Tongue
+trait-description-N14SimpleTongueAccent =
+    You say the word the way you heard it. Big words come out small, some come out wrong, and you never did learn where the silent letters go. Stacks with the low-Intelligence speech. Not tied to any species.
+trait-name-N14SimpleTongueCockneyAccent = Simple Tongue (cockney)
+trait-description-N14SimpleTongueCockneyAccent =
+    Simple Tongue with a London mouth: fink, muvver, 'ere, be'er, and a bottle is a bo'le. Stacks with the low-Intelligence speech. Not tied to any species.
+trait-name-N14WastelandTribalAccent = Wasteland Tribal (Sulik-inspired)
+trait-description-N14WastelandTribalAccent =
+    Gimme de gon, de blood-foe is right dere. De old tribal talk, word for word and never at random: any character can carry it.

@@ -100,7 +100,7 @@ public sealed class TribalAccentSystem : EntitySystem
         {
             var firstWord = RegexFirstWord.Match(msg).Value;
             var firstWordAllCaps = (firstWord != "I" && !firstWord.Any(char.IsLower));
-            var pick = _random.Next(1, TribalPrefixes);
+            var pick = _random.Next(1, TribalPrefixes + 1); // upper bound is exclusive
 
             // Reverse sanitize capital
             var prefix = Loc.GetString($"accent-tribal-prefix-{pick}");
