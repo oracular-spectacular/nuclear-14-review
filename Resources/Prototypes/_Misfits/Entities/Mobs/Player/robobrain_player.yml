@@ -30,6 +30,11 @@
   - type: Sprite
     sprite: _Nuclear14/Mobs/Robots/robobrain.rsi
 
+  # #Misfits Change - syndicate borg emote sounds
+  - type: Vocal
+    sounds:
+      Unsexed: UnisexSiliconSyndicate
+
   # Built-in laser weapon — hardwired into the chassis, not a swappable module
   - type: Gun
     minAngle: 6
