@@ -77,3 +77,15 @@
       id: MisfitsLoadoutOuterCloakWesternPoncho
     - type: loadout
       id: MisfitsNeckTownNewCanaanShemagh
+    - type: loadout # #Misfits Add - Gardener clothing
+      id: MisfitsLoadoutNeckGardenerFevricBloom
+    - type: loadout # #Misfits Add - Gardener clothing
+      id: MisfitsLoadoutSuperMutantNeckGardenerFevricBloom
+    - type: loadout # #Misfits Add - Gardener clothing
+      id: MisfitsLoadoutNeckGardenerMutantDaisy
+    - type: loadout # #Misfits Add - Gardener clothing
+      id: MisfitsLoadoutSuperMutantNeckGardenerMutantDaisy
+    - type: loadout # #Misfits Add - Gardener clothing
+      id: MisfitsLoadoutNeckGardenerRoseThorn
+    - type: loadout # #Misfits Add - Gardener clothing
+      id: MisfitsLoadoutSuperMutantNeckGardenerRoseThorn

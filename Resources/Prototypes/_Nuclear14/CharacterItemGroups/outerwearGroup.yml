@@ -143,3 +143,69 @@
       id: MisfitsLoadoutOuterWhiteLegsArmor
     - type: loadout
       id: MisfitsClothingOuterNewCanaanPoliceVest
+    - type: loadout # #Misfits Add - Gardener clothing
+      id: MisfitsLoadoutOuterGardenerBrownShaded
+    - type: loadout # #Misfits Add - Gardener clothing
+      id: MisfitsLoadoutSuperMutantOuterGardenerBrownShaded
+    - type: loadout # #Misfits Add - Gardener clothing
+      id: MisfitsLoadoutOuterGardenerBuddhistRedWhite
+    - type: loadout # #Misfits Add - Gardener clothing
+      id: MisfitsLoadoutSuperMutantOuterGardenerBuddhistRedWhite
+    - type: loadout # #Misfits Add - Gardener clothing
+      id: MisfitsLoadoutOuterGardenerBuddhistSaffron
+    - type: loadout # #Misfits Add - Gardener clothing
+      id: MisfitsLoadoutSuperMutantOuterGardenerBuddhistSaffron
+    - type: loadout # #Misfits Add - Gardener clothing
+      id: MisfitsLoadoutOuterGardenerEastern
+    - type: loadout # #Misfits Add - Gardener clothing
+      id: MisfitsLoadoutSuperMutantOuterGardenerEastern
+    - type: loadout # #Misfits Add - Gardener clothing
+      id: MisfitsLoadoutOuterGardenerBuckskin
+    - type: loadout # #Misfits Add - Gardener clothing
+      id: MisfitsLoadoutSuperMutantOuterGardenerBuckskin
+    - type: loadout # #Misfits Add - Gardener clothing
+      id: MisfitsLoadoutOuterGardenerDappledBlueGreen
+    - type: loadout # #Misfits Add - Gardener clothing
+      id: MisfitsLoadoutSuperMutantOuterGardenerDappledBlueGreen
+    - type: loadout # #Misfits Add - Gardener clothing
+      id: MisfitsLoadoutOuterGardenerDappledGreenBlue
+    - type: loadout # #Misfits Add - Gardener clothing
+      id: MisfitsLoadoutSuperMutantOuterGardenerDappledGreenBlue
+    - type: loadout # #Misfits Add - Gardener clothing
+      id: MisfitsLoadoutSuperMutantOuterGardenerLinen
+    - type: loadout # #Misfits Add - Gardener clothing
+      id: MisfitsLoadoutOuterGardenerLinenEmbroidered
+    - type: loadout # #Misfits Add - Gardener clothing
+      id: MisfitsLoadoutSuperMutantOuterGardenerLinenEmbroidered
+    - type: loadout # #Misfits Add - Gardener clothing
+      id: MisfitsLoadoutOuterGardenerLinenShaded
+    - type: loadout # #Misfits Add - Gardener clothing
+      id: MisfitsLoadoutSuperMutantOuterGardenerLinenShaded
+    - type: loadout # #Misfits Add - Gardener clothing
+      id: MisfitsLoadoutSuperMutantOuterGardenerMoss
+    - type: loadout # #Misfits Add - Gardener clothing
+      id: MisfitsLoadoutOuterGardenerMossEmbroidered
+    - type: loadout # #Misfits Add - Gardener clothing
+      id: MisfitsLoadoutSuperMutantOuterGardenerMossEmbroidered
+    - type: loadout # #Misfits Add - Gardener clothing
+      id: MisfitsLoadoutSuperMutantOuterGardenerMossThreaded
+    - type: loadout # #Misfits Add - Gardener clothing
+      id: MisfitsLoadoutOuterGardenerTeal
+    - type: loadout # #Misfits Add - Gardener clothing
+      id: MisfitsLoadoutSuperMutantOuterGardenerTeal
+    - type: loadout # #Misfits Add - Gardener clothing
+      id: MisfitsLoadoutOuterGardenerWhiteFloral
+    - type: loadout # #Misfits Add - Gardener clothing
+      id: MisfitsLoadoutSuperMutantOuterGardenerWhiteFloral
+    - type: loadout # #Misfits Add - Gardener clothing
+      id: MisfitsLoadoutSuperMutantOuterGardenerHigh
+    - type: loadout # #Misfits Add - Gardener clothing
+      id: MisfitsLoadoutOuterGardenerHighMoss
+    - type: loadout # #Misfits Add - Gardener clothing
+      id: MisfitsLoadoutSuperMutantOuterGardenerHighMoss
+    - type: loadout # #Misfits Add - Gardener clothing
+      id: MisfitsLoadoutSuperMutantOuterGardenerHighThreaded
+    - type: loadout # #Misfits Add - Gardener clothing
+      id: MisfitsLoadoutOuterGardenerWhiteShaded
+    - type: loadout # #Misfits Add - Gardener clothing
+      id: MisfitsLoadoutSuperMutantOuterGardenerWhiteShaded
