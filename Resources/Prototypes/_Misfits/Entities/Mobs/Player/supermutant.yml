@@ -12,12 +12,18 @@
     # #Misfits Add - huge frame, loud voice: speech renders in bigger chat text
     - type: SpeechFontOverride
       fontSizeBonus: 2
+    # #Misfits Add - big hands on small guns: aim is a quarter wider, but the frame soaks the
+    # kick, so spread grows a tenth as fast per shot. A wielded gun still slows them.
+    - type: GunHandlingModifier
+      spreadMultiplier: 1.25
+      angleIncreaseMultiplier: 0.1
+      ignoreWieldSlowdown: false
     # // #Cythisiax Added - player super mutants regenerate beyond the inherited 20 damage cap.
     - type: PassiveDamage
       allowedStates:
       - Alive
       - Critical
-      damageCap: 350
+      damageCap: 525 # #Misfits Tweak - 87.5% of the 600 dead threshold
       damage:
         groups:
           Brute: 0

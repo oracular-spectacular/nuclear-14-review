@@ -47,7 +47,8 @@ public sealed partial class OverdoseScaledDamage : EntityEffect
         if (!reagentArgs.Source.TryGetReagent(reagentId, out var reagentQty))
             return;
 
-        var excess = (float) reagentQty.Quantity - Threshold;
+        // #Misfits Tweak - the dose as the body feels it (weaker for Super Mutants and Nightkin).
+        var excess = (float) reagentQty.Quantity * reagentArgs.DoseScale - Threshold;
         if (excess <= 0f)
             return;
 

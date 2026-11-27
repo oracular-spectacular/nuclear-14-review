@@ -51,6 +51,7 @@
   minWidth: 1.5
   defaultWidth: 1.5
   maxWidth: 1.5
+  maxAge: 300 # #Misfits Tweak - as old as a Super Mutant can be
   sexes:
   - Male
   - Female

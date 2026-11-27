@@ -51,7 +51,9 @@ public sealed class HandCraftIntellSystem : EntitySystem
         }
 
         var ev = new HandCraftIntellDoAfterEvent(msg.RecipeId);
-        var doAfterArgs = new DoAfterArgs(EntityManager, player.Value, craftData.CompleteTime, ev, player.Value)
+        // Super Mutants and Nightkin take longer over fine work.
+        var time = craftData.CompleteTime * _special.GetWorkDelayMultiplier(player.Value);
+        var doAfterArgs = new DoAfterArgs(EntityManager, player.Value, time, ev, player.Value)
         {
             BreakOnMove = true,
             BreakOnDamage = true,

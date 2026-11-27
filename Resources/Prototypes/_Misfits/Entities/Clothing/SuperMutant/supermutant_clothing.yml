@@ -145,6 +145,7 @@
         Blunt: 0.70
         Slash: 0.70
         Piercing: 0.70
+        Heat: 0.85 # #Misfits Tweak - mutant armour takes 15% less heat damage
 
 # --- Gladiator Boots ---
 - type: entity
@@ -181,6 +182,7 @@
         Blunt: 0.80
         Slash: 0.80
         Piercing: 0.80
+        Heat: 0.85 # #Misfits Tweak - mutant armour takes 15% less heat damage
 
 # #Misfits Add - Ranger armor for the Supermutant Ranger job.
 # Tagged SupermutantWearable so only supermutants can equip it in Outerclothing slot.
@@ -203,6 +205,7 @@
         Blunt: 0.70
         Slash: 0.70
         Piercing: 0.70
+        Heat: 0.85 # #Misfits Tweak - mutant armour takes 15% less heat damage
 
 - type: entity
   parent: ClothingSuperMutantRangerArmor
@@ -237,6 +240,7 @@
         Blunt: 0.80
         Slash: 0.80
         Piercing: 0.80
+        Heat: 0.85 # #Misfits Tweak - mutant armour takes 15% less heat damage
 
 - type: entity
   parent: ClothingSuperMutantRangerHat
@@ -257,6 +261,7 @@
         Blunt: 0.80
         Slash: 0.80
         Piercing: 0.80
+        Heat: 0.85 # #Misfits Tweak - mutant armour takes 15% less heat damage
 
 - type: entity
   parent: ClothingSuperMutantNeckTrinket
@@ -319,6 +324,7 @@
         Blunt: 0.80
         Slash: 0.80
         Piercing: 0.80
+        Heat: 0.85 # #Misfits Tweak - mutant armour takes 15% less heat damage
 
 - type: entity
   parent: ClothingMaskBase
@@ -384,6 +390,7 @@
         Blunt: 0.70
         Slash: 0.70
         Piercing: 0.70
+        Heat: 0.85 # #Misfits Tweak - mutant armour takes 15% less heat damage
 
 - type: entity
   parent: ClothingHeadBase
@@ -404,6 +411,7 @@
         Blunt: 0.80
         Slash: 0.80
         Piercing: 0.80
+        Heat: 0.85 # #Misfits Tweak - mutant armour takes 15% less heat damage
 
 # #Misfits Add - Extra supermutant outer outfit (outfit C) — spawnable standalone wearable. (Since this item is a non-armored set of pants for now, changing the description. Feel free to change it to something else once it has proper stats and sprites.)
 - type: entity
@@ -504,6 +512,7 @@
         Blunt: 0.80
         Slash: 0.80
         Piercing: 0.80
+        Heat: 0.85 # #Misfits Tweak - mutant armour takes 15% less heat damage
 
 # #Misfits Add - Supermutant Tribal Gloves
 - type: entity
@@ -582,6 +591,7 @@
         Blunt: 0.80
         Slash: 0.80
         Piercing: 0.80
+        Heat: 0.85 # #Misfits Tweak - mutant armour takes 15% less heat damage
 
   # Fancy suits for fancy people
 
@@ -618,6 +628,7 @@
         Blunt: 0.80
         Slash: 0.80
         Piercing: 0.80
+        Heat: 0.85 # #Misfits Tweak - mutant armour takes 15% less heat damage
 
 - type: entity
   parent: ClothingShoesBase
@@ -654,6 +665,7 @@
         Blunt: 0.70
         Slash: 0.70
         Piercing: 0.70
+        Heat: 0.85 # #Misfits Tweak - mutant armour takes 15% less heat damage
 
 # Scavenged Armor Set
 
@@ -676,6 +688,7 @@
         Blunt: 0.70
         Slash: 0.70
         Piercing: 0.70
+        Heat: 0.85 # #Misfits Tweak - mutant armour takes 15% less heat damage
 
 - type: entity
   parent: ClothingShoesBase
@@ -710,6 +723,7 @@
         Blunt: 0.80
         Slash: 0.80
         Piercing: 0.80
+        Heat: 0.85 # #Misfits Tweak - mutant armour takes 15% less heat damage
 
 - type: entity
   parent: ClothingHandsBase

@@ -205,6 +205,10 @@ namespace Content.Shared.Damage.Systems
             var ev = new GetThrowingDamageEvent(uid, component.Damage, new(), user);
             RaiseLocalEvent(uid, ref ev);
 
+            // #Misfits Add - Super Mutants and Nightkin throw harder.
+            if (TryComp<Content.Shared._Misfits.Mutant.MutantPhysiqueComponent>(user, out var physique))
+                ev.Damage *= physique.ThrowDamageMultiplier;
+
             if (component.ContestArgs is not null && user is EntityUid userUid)
                 ev.Damage *= _contests.ContestConstructor(userUid, component.ContestArgs);
 

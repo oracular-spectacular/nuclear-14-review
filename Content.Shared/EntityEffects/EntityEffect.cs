@@ -120,6 +120,11 @@ public record class EntityEffectReagentArgs : EntityEffectBaseArgs
 
     public FixedPoint2 Scale;
 
+    /// <summary>
+    /// #Misfits Add - how much of the dose the body feels. Dose thresholds measure the reagent times this.
+    /// </summary>
+    public float DoseScale = 1f;
+
     public EntityEffectReagentArgs(EntityUid targetEntity, IEntityManager entityManager, EntityUid? organEntity, Solution? source, FixedPoint2 quantity, ReagentPrototype? reagent, ReactionMethod? method, FixedPoint2 scale) : base(targetEntity, entityManager)
     {
         OrganEntity = organEntity;

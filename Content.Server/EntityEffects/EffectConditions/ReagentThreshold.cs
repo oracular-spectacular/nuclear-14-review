@@ -36,6 +36,10 @@ public sealed partial class ReagentThreshold : EntityEffectCondition
             if (reagentArgs.Source != null)
                 quant = reagentArgs.Source.GetTotalPrototypeQuantity(reagent);
 
+            // #Misfits Add - a body that feels less of the dose needs more of it to cross a threshold.
+            if (reagentArgs.DoseScale != 1f)
+                quant *= reagentArgs.DoseScale;
+
             return quant >= Min && quant <= Max;
         }
 

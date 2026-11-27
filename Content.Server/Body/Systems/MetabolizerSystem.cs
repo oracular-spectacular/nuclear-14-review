@@ -25,6 +25,7 @@ namespace Content.Server.Body.Systems
         [Dependency] private readonly ISharedAdminLogManager _adminLogger = default!;
         [Dependency] private readonly MobStateSystem _mobStateSystem = default!;
         [Dependency] private readonly SolutionContainerSystem _solutionContainerSystem = default!;
+        [Dependency] private readonly Content.Server._Misfits.Mutant.MutantPhysiqueSystem _mutantPhysique = default!; // #Misfits Add
 
         private EntityQuery<OrganComponent> _organQuery;
         private EntityQuery<SolutionContainerManagerComponent> _solutionQuery;
@@ -196,11 +197,15 @@ namespace Content.Server.Body.Systems
                     var ev = new TryMetabolizeReagent(reagent, proto, quantity);
                     RaiseLocalEvent(actualEntity, ref ev);
 
-                    var args = new EntityEffectReagentArgs(actualEntity, EntityManager, ent, solution, mostToRemove, proto, null, scale);
+                    // #Misfits Change - Super Mutants and Nightkin take some metabolism groups weaker, so `args` is per effect.
+                    var plainArgs = new EntityEffectReagentArgs(actualEntity, EntityManager, ent, solution, mostToRemove, proto, null, scale);
+                    var potency = _mutantPhysique.ChemPotency(actualEntity, group.Id);
 
                     // do all effects, if conditions apply
                     foreach (var effect in entry.Effects)
                     {
+                        var args = _mutantPhysique.ChemArgs(plainArgs, effect, potency); // #Misfits Add
+
                         if (!effect.ShouldApply(args, _random))
                             continue;
 

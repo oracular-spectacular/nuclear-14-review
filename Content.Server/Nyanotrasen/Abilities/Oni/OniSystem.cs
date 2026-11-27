@@ -83,6 +83,11 @@ namespace Content.Server.Abilities.Oni
             // #Cythisiax Fixed - mutant melee now uses its prototype multiplier without a logarithmic curve or cap.
             if (IsMutant(args.User))
             {
+                // #Misfits Fix - the event is raised on the weapon and then on the wielder, and a fist is both.
+                // Act on the weapon raise only, so a held weapon gets the multiplier once, like a fist.
+                if (uid != args.Weapon)
+                    return;
+
                 // #Cythisiax Fixed - keep health scaling from restoring excessive mutant weapon damage.
                 if (component.ContestArgs is { DoHealthInteraction: true })
                 {
