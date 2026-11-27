@@ -19,7 +19,9 @@
                 ToggleMode="True"
                 VerticalAlignment="Center" />
 
-            <!-- Yes I know I can use a TextureButton, but I'm doing this for style -->
+            <Button Name="HeadingButton" Text="{Loc 'humanoid-profile-editor-loadouts-customize'}" ToggleMode="True" />
+
+            <!-- Guidebook button is disabled in the loadout list. -->
             <Button
                 Name="GuidebookButton"
                 ToolTip="{Loc 'humanoid-profile-editor-loadouts-guidebook-button-tooltip'}"
@@ -35,44 +37,38 @@
         </controls:StyledButtonGroup>
 
 
-        <Collapsible Name="SpecialMenu" HorizontalExpand="True">
-            <Button Name="HeadingButton" Text="{Loc 'humanoid-profile-editor-loadouts-customize'}" ToggleMode="True" />
+        <PanelContainer Name="CustomizationPanel" Visible="False" HorizontalExpand="True" Margin="0 0 0 4">
+            <PanelContainer.PanelOverride>
+                <graphics:StyleBoxFlat BackgroundColor="{x:Static style:StyleNano.PipBoyBtnDefault}" BorderColor="{x:Static style:StyleNano.PipBoyBtnDefault}" BorderThickness="1" />
+            </PanelContainer.PanelOverride>
 
-            <CollapsibleBody HorizontalExpand="True" Margin="0 0 0 5">
-                <PanelContainer HorizontalExpand="True">
-                    <PanelContainer.PanelOverride>
-                        <graphics:StyleBoxFlat BackgroundColor="{x:Static style:StyleNano.PipBoyBtnDefault}" BorderColor="{x:Static style:StyleNano.PipBoyBtnDefault}" BorderThickness="1" />
-                    </PanelContainer.PanelOverride>
+            <BoxContainer Orientation="Vertical" Margin="3" HorizontalExpand="True">
+                <BoxContainer Name="SpecialName" Orientation="Vertical" HorizontalExpand="True">
+                    <Label Text="{Loc 'humanoid-profile-editor-loadouts-customize-name'}" />
+                    <LineEdit Name="NameEdit" HorizontalExpand="True" />
+                </BoxContainer>
 
-                    <BoxContainer Orientation="Vertical" Margin="3" HorizontalExpand="True">
-                        <BoxContainer Name="SpecialName" Orientation="Vertical" HorizontalExpand="True">
-                            <Label Text="{Loc 'humanoid-profile-editor-loadouts-customize-name'}" />
-                            <LineEdit Name="NameEdit" HorizontalExpand="True" />
-                        </BoxContainer>
+                <BoxContainer Name="SpecialDescription" Orientation="Vertical" HorizontalExpand="True">
+                    <Label Text="{Loc 'humanoid-profile-editor-loadouts-customize-description'}" />
+                    <PanelContainer HorizontalExpand="True">
+                        <PanelContainer.PanelOverride>
+                            <graphics:StyleBoxFlat BackgroundColor="{x:Static style:StyleNano.PipBoyPanelBg}" />
+                        </PanelContainer.PanelOverride>
 
-                        <BoxContainer Name="SpecialDescription" Orientation="Vertical" HorizontalExpand="True">
-                            <Label Text="{Loc 'humanoid-profile-editor-loadouts-customize-description'}" />
-                            <PanelContainer HorizontalExpand="True">
-                                <PanelContainer.PanelOverride>
-                                    <graphics:StyleBoxFlat BackgroundColor="{x:Static style:StyleNano.PipBoyPanelBg}" />
-                                </PanelContainer.PanelOverride>
+                        <controls:ResizableControl
+                            AllowedResizeDirection="Vertical"
+                            HorizontalExpand="True"
+                            MinSize="128 64">
+                            <TextEdit Name="DescriptionEdit" HorizontalExpand="True" VerticalExpand="True" Margin="3" />
+                        </controls:ResizableControl>
+                    </PanelContainer>
+                </BoxContainer>
 
-                                <controls:ResizableControl
-                                    AllowedResizeDirection="Vertical"
-                                    HorizontalExpand="True"
-                                    MinSize="128 64">
-                                    <TextEdit Name="DescriptionEdit" HorizontalExpand="True" VerticalExpand="True" Margin="3" />
-                                </controls:ResizableControl>
-                            </PanelContainer>
-                        </BoxContainer>
+                <Button Name="SpecialColorTintToggle" Text="{Loc 'humanoid-profile-editor-loadouts-customize-color'}" ToggleMode="True" Margin="0 3 0 0" StyleClasses="OpenBoth" />
+                <ColorSelectorSliders Name="ColorEdit" Color="#fff" HorizontalExpand="True" />
 
-                        <Button Name="SpecialColorTintToggle" Text="{Loc 'humanoid-profile-editor-loadouts-customize-color'}" ToggleMode="True" Margin="0 3 0 0" StyleClasses="OpenBoth" />
-                        <ColorSelectorSliders Name="ColorEdit" Color="#fff" HorizontalExpand="True" />
-
-                        <Button Name="SaveButton" Text="{Loc 'humanoid-profile-editor-loadouts-customize-save'}" HorizontalExpand="True" Margin="0 3 0 0" StyleClasses="OpenBoth" />
-                    </BoxContainer>
-                </PanelContainer>
-            </CollapsibleBody>
-        </Collapsible>
+                <Button Name="SaveButton" Text="{Loc 'humanoid-profile-editor-loadouts-customize-save'}" HorizontalExpand="True" Margin="0 3 0 0" StyleClasses="OpenBoth" />
+            </BoxContainer>
+        </PanelContainer>
     </BoxContainer>
 </Control>

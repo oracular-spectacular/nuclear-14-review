@@ -54,6 +54,7 @@ using Content.Client._NC.Sponsor;
 using Content.Client._NC.TTS; // Forge-Change
 using Content.Client._Misfits.Supporter; // #Cythisiax Add - Patreon supporter loadouts
 using Content.Shared._Misfits.Supporter; // #Cythisiax Add - Patreon supporter loadouts
+using Content.Shared._Misfits.Clothing.Loadouts; // #Misfits Add - one pick per wear slot
 
 namespace Content.Client.Lobby.UI
 {
@@ -1054,11 +1055,6 @@ namespace Content.Client.Lobby.UI
 
             _controller.RemoveDummyClothes(PreviewDummy);
             var job = _controller.GetPreferredJob(Profile);
-
-            // #Misfits Change: skip clothes if species is restricted to specific jobs and the preferred job isn't one of them
-            var species = _prototypeManager.Index<SpeciesPrototype>(Profile.Species);
-            if (species.RestrictedJobs != null && !species.RestrictedJobs.Contains(job.ID))
-                return;
 
             if (ShowClothes.Pressed)
                 _controller.GiveDummyJobClothes(PreviewDummy, job, Profile);
@@ -3810,7 +3806,8 @@ namespace Content.Client.Lobby.UI
 
 
             // Get the highest priority job to use for loadout filtering
-            var highJob = _controller.GetPreferredJob(Profile ?? HumanoidCharacterProfile.DefaultWithSpecies());
+            var profile = Profile ?? HumanoidCharacterProfile.DefaultWithSpecies();
+            var highJob = _controller.GetLoadoutJob(profile, _controller.GetPreferredJob(profile));
             var userId = _playerManager.LocalUser;
 
             _loadouts.Clear();
@@ -3820,10 +3817,11 @@ namespace Content.Client.Lobby.UI
                 if (loadout.SupporterTier != SupporterTier.None)
                     continue;
 
+                // #Misfits Change - judged as if picked: a rival pick in its tab swaps out, so it never hides this row
                 var usable = _characterRequirementsSystem.CheckRequirementsValid(
                     loadout.Requirements,
                     highJob ?? new JobPrototype(),
-                    Profile ?? HumanoidCharacterProfile.DefaultWithSpecies(),
+                    LoadoutWearSlots.DeselectClashing(Profile ?? HumanoidCharacterProfile.DefaultWithSpecies(), loadout.ID, _prototypeManager, IoCManager.Resolve<IComponentFactory>(), out _),
                     _requirements.GetRawPlayTimeTrackers(),
                     _requirements.IsWhitelisted(),
                     loadout,
@@ -3942,7 +3940,7 @@ namespace Content.Client.Lobby.UI
                 var match = FindCategory(loadout.Category, LoadoutsTabs);
 
                 // If there is no category put it in Uncategorized (this shouldn't happen)
-                (match ?? uncategorized).Children.First().Children.First().AddChild(selector);
+                TabBody(match ?? uncategorized).AddChild(selector); // #Misfits Change
                 } catch (Exception e) {
                     Logger.ErrorS("character setup", $"failed to preview loadout {loadout.ID}: {e}");
                 }
@@ -3957,6 +3955,10 @@ namespace Content.Client.Lobby.UI
 
             void UpdateSelector(LoadoutPreferenceSelector selector, bool usable)
             {
+                // the clothing tabs follow the species
+                var species = _prototypeManager.Index<SpeciesPrototype>((Profile ?? HumanoidCharacterProfile.DefaultWithSpecies()).Species);
+                selector.SpeciesHidden = !LoadoutWearSlots.ShownFor(species, selector.Loadout, _prototypeManager, IoCManager.Resolve<IComponentFactory>());
+                selector.RowName = LoadoutWearSlots.RowName(species, selector.Loadout, selector.BaseName);
                 selector.Valid = usable;
                 selector.ShowUnusable = showUnusable.Value;
 
@@ -4017,11 +4019,20 @@ namespace Content.Client.Lobby.UI
                                             Orientation = LayoutOrientation.Vertical,
                                             HorizontalExpand = true,
                                             VerticalExpand = true,
+                                            SeparationOverride = 2
                                         },
                                     },
                                 },
                             },
                         };
+
+                        // one-pick tabs say so above the list, where scrolling can't lose it
+                        if (LoadoutWearSlots.IsOnePickTab(key))
+                        {
+                            var cue = new Label { Text = Loc.GetString("loadout-tab-select-one"), HorizontalAlignment = HAlignment.Center };
+                            category.AddChild(cue);
+                            cue.SetPositionFirst();
+                        }
 
                         parent.AddTab(category, Loc.GetString($"loadout-category-{key}"));
                     }
@@ -4051,7 +4062,14 @@ namespace Content.Client.Lobby.UI
                     var wasSelected = Profile?.LoadoutPreferences
                         .FirstOrDefault(it => it.LoadoutName == selector.Loadout.ID)
                         ?.Selected ?? false;
-                    var selected = preference.Selected && (wasSelected || CheckPoints(-selector.Loadout.Cost, true));
+                    // #Misfits Change - one pick per wear slot: a new pick swaps out the old one,
+                    // and the swapped-out pick's points count towards affording it.
+                    var refund = 0;
+                    var swapped = Profile == null || !preference.Selected ? Profile
+                        : LoadoutWearSlots.DeselectClashing(Profile, selector.Loadout.ID, _prototypeManager, IoCManager.Resolve<IComponentFactory>(), out refund);
+                    var selected = preference.Selected && (wasSelected || CheckPoints(refund - selector.Loadout.Cost, true));
+                    if (selected)
+                        Profile = swapped;
 
                     // Update Preferences
                     Profile = Profile?.WithLoadoutPreference(
@@ -4063,6 +4081,7 @@ namespace Content.Client.Lobby.UI
                         preference.CustomHeirloom);
                     IsDirty = true;
                     UpdateLoadoutPreferences();
+                    UpdatePatreonLoadoutPreferences(); // #Misfits Add - a swap can deselect a Patreon pick
                     SetProfile(Profile, CharacterSlot);
                 };
             }
@@ -4180,7 +4199,14 @@ namespace Content.Client.Lobby.UI
                     var wasSelected = Profile?.LoadoutPreferences
                         .FirstOrDefault(it => it.LoadoutName == selector.Loadout.ID)
                         ?.Selected ?? false;
-                    var selected = preference.Selected && (wasSelected || CheckPatreonPoints(-selector.Loadout.Cost, true));
+                    // #Misfits Change - one pick per wear slot: a new pick swaps out the old one,
+                    // and the swapped-out pick's points count towards affording it.
+                    var refund = 0;
+                    var swapped = Profile == null || !preference.Selected ? Profile
+                        : LoadoutWearSlots.DeselectClashing(Profile, selector.Loadout.ID, _prototypeManager, IoCManager.Resolve<IComponentFactory>(), out refund);
+                    var selected = preference.Selected && (wasSelected || CheckPatreonPoints(refund - selector.Loadout.Cost, true));
+                    if (selected)
+                        Profile = swapped;
 
                     // Update Preferences
                     Profile = Profile?.WithLoadoutPreference(
@@ -4314,13 +4340,17 @@ namespace Content.Client.Lobby.UI
             return match;
         }
 
+        // #Misfits Add - a final tab's list sits in its scroll box, which may follow the cue; a tab of subtabs has no scroll box
+        private static Control TabBody(Control tab) =>
+            (tab.Children.OfType<ScrollContainer>().FirstOrDefault() ?? tab.Children.First()).Children.First();
+
         private void HideEmptyTabs(List<LoadoutCategoryPrototype> cats)
         {
             foreach (var tab in cats.Select(category => FindCategory(category.ID, LoadoutsTabs)))
             {
                 // If it's empty, hide it
                 if (tab != null)
-                    ((NeoTabContainer) tab.Parent!.Parent!.Parent!.Parent!).SetTabVisible(tab, tab.Children.First().Children.First().Children.Any());
+                    ((NeoTabContainer) tab.Parent!.Parent!.Parent!.Parent!).SetTabVisible(tab, TabBody(tab).Children.Any(c => c is not LoadoutPreferenceSelector { SpeciesHidden: true })); // #Misfits Change
 
                 // If it has a parent tab container, hide it if it's empty
                 if (tab?.Parent?.Parent is NeoTabContainer parent)
