@@ -45,3 +45,10 @@
   coefficients:
     Shock: 1.0
     Radiation: 0.0
+
+# Behemoth Hide perk (Super Mutant): a tenth off blunt and slash, on top of the mutant's own resistances.
+- type: damageModifierSet
+  id: MisfitsBehemothHide
+  coefficients:
+    Blunt: 0.9
+    Slash: 0.9

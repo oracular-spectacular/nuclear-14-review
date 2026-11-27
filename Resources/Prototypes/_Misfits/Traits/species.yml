@@ -1,0 +1,60 @@
+# #Misfits Add - Species perks. Each one is behind a species requirement.
+
+# Super Mutant
+- type: trait
+  id: MisfitsBehemothHide
+  category: MisfitsSpecies
+  points: -4
+  requirements:
+    - !type:CharacterSpeciesRequirement
+      species:
+        - SuperMutant
+  functions:
+    - !type:TraitAddArmor
+      damageModifierSets:
+        - MisfitsBehemothHide
+
+- type: trait
+  id: MisfitsRadFeeder
+  category: MisfitsSpecies
+  points: -3
+  requirements:
+    - !type:CharacterSpeciesRequirement
+      species:
+        - SuperMutant
+  functions:
+    - !type:TraitAddComponent
+      components:
+        - type: RadiationRegen
+          healPerSecond: 0.25
+
+# Nightkin
+- type: trait
+  id: MisfitsStealthBoyJunkie
+  category: MisfitsSpecies
+  points: -3
+  requirements:
+    - !type:CharacterSpeciesRequirement
+      species:
+        - Nightkin
+  functions:
+    - !type:TraitAddComponent
+      components:
+        - type: StealthBoyJunkie
+          durationMultiplier: 1.5
+        - type: MisfitsParacusia # the voices that come with the habit
+
+- type: trait
+  id: MisfitsAmbusher
+  category: MisfitsSpecies
+  points: -3
+  requirements:
+    - !type:CharacterSpeciesRequirement
+      species:
+        - Nightkin
+  functions:
+    - !type:TraitAddComponent
+      components:
+        - type: Ambusher
+          damageMultiplier: 1.5
+          window: 5

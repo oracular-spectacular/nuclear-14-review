@@ -22,6 +22,7 @@ public abstract class SharedNightkinStealthSystem : EntitySystem
     [Dependency] private readonly INetManager _net = default!;
     [Dependency] private readonly SharedPopupSystem _popup = default!;
     [Dependency] private readonly IGameTiming _timing = default!;
+    [Dependency] private readonly SharedStealthBoySystem _stealthBoy = default!;
 
     public override void Initialize()
     {
@@ -75,6 +76,10 @@ public abstract class SharedNightkinStealthSystem : EntitySystem
                 _popup.PopupEntity("You are already cloaked.", ent.Owner, ent.Owner);
             return;
         }
+
+        // Something about the Nightkin may refuse the cloak, such as a braced stance.
+        if (!_stealthBoy.CanCloak(ent.Owner))
+            return;
 
         ActivateNightkinStealth(ent.Owner, ent.Comp);
         ApplyCloakHunger(ent.Owner, ent.Comp);

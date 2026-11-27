@@ -34,6 +34,7 @@
   - Visual
   - Language
   - Pets
+  - MisfitsSpecies # the species perks
   # #Misfits Fix - Nightkin need their own whitelist entry under FEV Mutants.
   jobWhitelistUnlock: Nightkin
   restrictedJobs:

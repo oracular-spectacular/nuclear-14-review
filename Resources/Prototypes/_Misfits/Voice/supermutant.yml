@@ -1,36 +1,66 @@
 # Player supermutants use the vocalizations already used by their NPC kin.
 - type: emoteSounds
   id: MisfitsSuperMutantEmotes
-  params:
-    variation: 0.08
+  # Each sound carries its own params: params set here would override the roar's pitch.
   sounds:
     Scream:
       collection: N14SupermutantAttack
+      params:
+        pitch: 0.8 # a deeper roar
+        variation: 0.08
     Laugh:
       collection: MaleLaugh
+      params:
+        variation: 0.08
     Sneeze:
       collection: MaleSneezes
+      params:
+        variation: 0.08
     Cough:
       collection: MaleCoughs
+      params:
+        variation: 0.08
     CatMeow:
       collection: CatMeows
+      params:
+        variation: 0.08
     CatHisses:
       collection: CatHisses
+      params:
+        variation: 0.08
     MonkeyScreeches:
       collection: MonkeyScreeches
+      params:
+        variation: 0.08
     RobotBeep:
       collection: RobotBeeps
+      params:
+        variation: 0.08
     Yawn:
       collection: MaleYawn
+      params:
+        variation: 0.08
     Snore:
       collection: Snores
+      params:
+        variation: 0.08
     Honk:
       collection: BikeHorn
+      params:
+        variation: 0.08
     Sigh:
       collection: MaleSigh
+      params:
+        variation: 0.08
     Crying:
       collection: MaleCry
+      params:
+        variation: 0.08
     Whistle:
       collection: Whistles
+      params:
+        variation: 0.08
     Weh:
       collection: Weh
+      params:
+        variation: 0.08

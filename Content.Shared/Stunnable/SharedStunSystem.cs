@@ -1,3 +1,4 @@
+using Content.Shared._Misfits.Stunnable; // #Misfits Add
 using Content.Shared.ActionBlocker;
 using Content.Shared.Administration.Logs;
 using Content.Shared.Interaction;
@@ -259,7 +260,9 @@ private void OnStandAttempt(EntityUid uid, KnockedDownComponent component, Stand
         if (!Resolve(uid, ref status, false))
             return false;
 
-        return TryKnockdown(uid, time, refresh, status) && TryStun(uid, time, refresh, status);
+        // #Misfits Change - An entity that cannot be knocked down is still stunned.
+        var knockedDown = TryKnockdown(uid, time, refresh, status);
+        return (knockedDown || HasComp<KnockdownImmuneComponent>(uid)) && TryStun(uid, time, refresh, status);
     }
 
     /// <summary>

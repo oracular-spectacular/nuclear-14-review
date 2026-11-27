@@ -27,3 +27,21 @@ loadout-name-MisfitsLoadoutSuperMutantScavengedGloves = super mutant scavenged g
 loadout-name-MisfitsLoadoutSuperMutantScavengedBoots = super mutant scavenged boots
 loadout-name-MisfitsLoadoutSuperMutantScavengedArmor = super mutant scavenged armor
 loadout-name-MisfitsLoadoutSuperMutantScavengedHelmet = super mutant scavenged helmet
+
+# Default garb and the rest of the ranger, trooper and doctor sets
+loadout-name-MisfitsLoadoutSuperMutantJumpsuit = supermutant oversized rags
+loadout-name-MisfitsLoadoutSuperMutantOuterClothing = supermutant makeshift armored coat
+loadout-name-MisfitsLoadoutSuperMutantGloves = supermutant leather wraps
+loadout-name-MisfitsLoadoutSuperMutantShoes = supermutant rawhide boots
+loadout-name-MisfitsLoadoutSuperMutantHead = supermutant sandogasa
+loadout-name-MisfitsLoadoutSuperMutantMask = supermutant leather mask
+loadout-name-MisfitsLoadoutSuperMutantRangerShirt = supermutant ranger formal outfit
+loadout-name-MisfitsLoadoutSuperMutantRangerHat = supermutant ranger hat
+loadout-name-MisfitsLoadoutSuperMutantRangerHelmet = supermutant ranger helmet
+loadout-name-MisfitsLoadoutSuperMutantRangerGasmask = supermutant ranger riot mask
+loadout-name-MisfitsLoadoutSuperMutantTrooperHelmet = supermutant trooper helmet
+loadout-name-MisfitsLoadoutSuperMutantLabcoat = supermutant follower lab coat
+loadout-name-MisfitsLoadoutSuperMutantArmoredLabcoat = supermutant follower armored lab coat
+loadout-name-MisfitsLoadoutSuperMutantFollowerGloves = supermutant sterile gloves
+loadout-name-MisfitsLoadoutSuperMutantDoctorBeret = supermutant follower beret
+loadout-name-MisfitsLoadoutSuperMutantSterileMask = supermutant sterile mask

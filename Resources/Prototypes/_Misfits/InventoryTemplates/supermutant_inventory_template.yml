@@ -1,6 +1,6 @@
 # #Misfits Change - Super Mutant inventory template.
 # Body-worn clothing slots (jumpsuit, outerClothing, gloves, shoes, head, mask, neck)
-# are whitelisted to SuperMutantWearable-tagged items only.
+# are whitelisted to SuperMutantWearable-tagged items only. The mask slot also takes anything smokable.
 # Utility slots (eyes, ears, belt, back, pockets, id, etc.) remain unrestricted.
 - type: inventoryTemplate
   id: supermutant
@@ -62,6 +62,8 @@
       whitelist:
         tags:
           - SuperMutantWearable
+        components: # cigarettes, cigars, pipes
+          - Smokable
     - name: eyes
       slotTexture: glasses
       slotFlags: EYES

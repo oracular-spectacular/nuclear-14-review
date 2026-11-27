@@ -36,6 +36,7 @@
   - Visual
   - Language
   - Pets
+  - MisfitsSpecies # the species perks
   jobWhitelistUnlock: SuperMutant # #Misfits Change: job whitelist for SuperMutant unlocks this species
   restrictedJobs: # #Misfits Change
   - SuperMutant

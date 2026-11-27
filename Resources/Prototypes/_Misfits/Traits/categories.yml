@@ -18,3 +18,8 @@
 
 - type: traitCategory
   id: PetsLarge
+
+# Perks only one species can take; each perk names its species.
+- type: traitCategory
+  id: MisfitsSpecies
+  root: true
