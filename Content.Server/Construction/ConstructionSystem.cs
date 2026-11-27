@@ -97,6 +97,9 @@ namespace Content.Server.Construction
 
         private float GetIntelligenceConstructionDelay(EntityUid user, float baseDelay)
         {
+            // #Misfits Tweak - Super Mutants and Nightkin take longer over fine work.
+            baseDelay *= _special.GetWorkDelayMultiplier(user);
+
             if (baseDelay <= 0f)
                 return baseDelay;
 

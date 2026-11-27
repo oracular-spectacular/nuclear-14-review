@@ -794,7 +794,8 @@ public abstract partial class SharedSurgerySystem
 
         speed *= _special.GetIntelligenceMedicalActionSpeed(user);
 
-        return stepComp.Duration / speed;
+        // #Misfits Tweak - Super Mutants and Nightkin take longer over fine work.
+        return stepComp.Duration / speed * _special.GetWorkDelayMultiplier(user);
     }
 
     private (Entity<SurgeryComponent> Surgery, int Step)? GetNextStep(EntityUid body, EntityUid part, Entity<SurgeryComponent?> surgery, List<EntityUid> requirements)

@@ -117,14 +117,16 @@ public sealed class WieldableSystem : EntitySystem
         if (!component.Wielded)
             return;
 
-        if (HasComp<MeleeWeaponComponent>(uid) &&
+        var isGun = HasComp<GunComponent>(uid);
+        if (!isGun && HasComp<MeleeWeaponComponent>(uid) &&
             TryComp<HumanoidAppearanceComponent>(args.Holder, out var humanoid) &&
             (humanoid.Species == "SuperMutant" || humanoid.Species == "Nightkin"))
             return;
 
-        // #Misfits Change - gun handling modifier holders (player nightkin) don't slow down with guns
-        if (HasComp<GunComponent>(uid) &&
-            HasComp<Content.Shared._Misfits.Nightkin.GunHandlingModifierComponent>(args.Holder))
+        // #Misfits Change - Nightkin don't slow down with guns; a gun handling modifier can opt out (Super Mutants do)
+        if (isGun &&
+            TryComp<Content.Shared._Misfits.Nightkin.GunHandlingModifierComponent>(args.Holder, out var handling) &&
+            handling.IgnoreWieldSlowdown)
             return;
 
         var speedModifier = component.WieldedSpeedModifier;

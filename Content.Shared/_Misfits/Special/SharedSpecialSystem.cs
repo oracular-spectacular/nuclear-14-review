@@ -1,3 +1,4 @@
+using Content.Shared._Misfits.Mutant;
 using Content.Shared._Misfits.Special.Components;
 using Content.Shared._Misfits.Special.Prototypes;
 using Content.Shared.Chemistry;
@@ -229,7 +230,15 @@ public sealed class SharedSpecialSystem : EntitySystem
     /// </summary>
     public TimeSpan GetIntelligenceMedicalActionDelay(EntityUid uid, TimeSpan baseDelay, SpecialComponent? component = null)
     {
-        return baseDelay / GetIntelligenceMedicalActionSpeed(uid, component);
+        return baseDelay / GetIntelligenceMedicalActionSpeed(uid, component) * GetWorkDelayMultiplier(uid);
+    }
+
+    /// <summary>
+    /// How much longer this mob takes over timed medical, construction and hand-crafting work. Super Mutants and Nightkin are slower.
+    /// </summary>
+    public float GetWorkDelayMultiplier(EntityUid uid)
+    {
+        return CompOrNull<MutantPhysiqueComponent>(uid)?.WorkDelayMultiplier ?? 1f;
     }
 
     public float GetIntelligenceTopicalHealingMultiplier(EntityUid uid, SpecialComponent? component = null)

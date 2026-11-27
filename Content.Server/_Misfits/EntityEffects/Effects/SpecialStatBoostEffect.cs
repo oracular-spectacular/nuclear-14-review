@@ -69,13 +69,20 @@ public sealed partial class SpecialStatBoostEffect : EntityEffect
         // drugs use the same boost magnitude and run simultaneously, this is correct.
         // Overlapping drugs with DIFFERENT magnitudes for the same stat will resolve
         // to whichever effect fires last in that tick — acceptable given current content.
-        if (StrengthBoost     != 0) comp.StrengthBoost     = StrengthBoost;
-        if (PerceptionBoost   != 0) comp.PerceptionBoost   = PerceptionBoost;
-        if (EnduranceBoost    != 0) comp.EnduranceBoost    = EnduranceBoost;
-        if (CharismaBoost     != 0) comp.CharismaBoost     = CharismaBoost;
-        if (AgilityBoost      != 0) comp.AgilityBoost      = AgilityBoost;
-        if (IntelligenceBoost != 0) comp.IntelligenceBoost = IntelligenceBoost;
-        if (LuckBoost         != 0) comp.LuckBoost         = LuckBoost;
+        // A body that feels less of the dose (Super Mutants, Nightkin) gets a smaller boost,
+        // rounded to a whole point and never below one.
+        var dose = args is EntityEffectReagentArgs reagentArgs ? reagentArgs.DoseScale : 1f;
+        int Felt(int boost) => dose == 1f
+            ? boost
+            : Math.Sign(boost) * Math.Max(1, (int) MathF.Round(Math.Abs(boost) * dose, MidpointRounding.AwayFromZero));
+
+        if (StrengthBoost     != 0) comp.StrengthBoost     = Felt(StrengthBoost);
+        if (PerceptionBoost   != 0) comp.PerceptionBoost   = Felt(PerceptionBoost);
+        if (EnduranceBoost    != 0) comp.EnduranceBoost    = Felt(EnduranceBoost);
+        if (CharismaBoost     != 0) comp.CharismaBoost     = Felt(CharismaBoost);
+        if (AgilityBoost      != 0) comp.AgilityBoost      = Felt(AgilityBoost);
+        if (IntelligenceBoost != 0) comp.IntelligenceBoost = Felt(IntelligenceBoost);
+        if (LuckBoost         != 0) comp.LuckBoost         = Felt(LuckBoost);
 
         // Push the expiry window forward — keeps the boost alive while metabolising.
         // StatusLifetime is NOT scaled by reagent amount: the boost is binary

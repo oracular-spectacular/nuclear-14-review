@@ -262,6 +262,19 @@ private void OnStandAttempt(EntityUid uid, KnockedDownComponent component, Stand
         return TryKnockdown(uid, time, refresh, status) && TryStun(uid, time, refresh, status);
     }
 
+    /// <summary>Briefly set movement to a fixed fraction if no slowdown is active.</summary>
+    public void SlowOnHit(EntityUid uid, TimeSpan duration, float fraction)
+    {
+        if (HasComp<SlowedDownComponent>(uid) || !TryComp<StatusEffectsComponent>(uid, out var status) ||
+            !_statusEffect.TryAddStatusEffect<SlowedDownComponent>(uid, "SlowedDown", duration, false, status))
+            return;
+
+        var slowed = Comp<SlowedDownComponent>(uid);
+        slowed.WalkSpeedModifier = slowed.SprintSpeedModifier = Math.Clamp(fraction, 0f, 1f);
+        Dirty(uid, slowed);
+        _movementSpeedModifier.RefreshMovementSpeedModifiers(uid);
+    }
+
     /// <summary>
     ///     Slows down the mob's walking/running speed temporarily
     /// </summary>

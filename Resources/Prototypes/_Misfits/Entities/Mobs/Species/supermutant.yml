@@ -1,6 +1,6 @@
 # Super Mutant base mob entity.
 # Full humanoid species with hands, inventory, and clothing support.
-# Doubled health thresholds (200 crit / 400 dead), 50% damage reduction,
+# Tripled health thresholds (300 crit / 600 dead), 50% damage reduction,
 # immune to radiation and stamina damage. Uses supermutant inventory template
 # restricting body-worn slots to SuperMutantWearable-tagged clothing only.
 
@@ -92,14 +92,37 @@
   - type: Damageable
     damageContainer: Biological
     damageModifierSet: SuperMutant
+  # #Misfits Tweak - 90% of human speed (3.0 / 5.0).
   - type: MovementSpeedModifier
-    baseWalkSpeed: 2.0
-    baseSprintSpeed: 3.5
+    baseWalkSpeed: 2.7
+    baseSprintSpeed: 4.5
+  # #Misfits Tweak - 1.5x the old 200 / 400.
   - type: MobThresholds
     thresholds:
       0: Alive
-      200: Critical
-      400: Dead
+      300: Critical
+      600: Dead
+  # #Misfits Add - a bigger frame limps later: the inherited 60 / 80 steps scaled by 1.5.
+  - type: SlowOnDamage
+    speedModifierThresholds:
+      90: 0.75
+      120: 0.55
+  # #Misfits Add - heavy to get back up: 1.5x the inherited 2.5 seconds.
+  - type: LayingDown
+    standingUpTime: 3.75
+  # #Misfits Add - regrowing blood costs three quarters of the usual hunger and thirst.
+  - type: Bloodstream
+    bloodRegenerationHunger: 0.75
+    bloodRegenerationThirst: 0.75
+  # #Misfits Add - what the frame does beyond melee: harder and faster throws, extra wear on
+  # power armour it hits, weaker medicine, drugs and poison, slower fine work.
+  - type: MutantPhysique
+    throwDamageMultiplier: 1.5
+    throwSpeedMultiplier: 1.25
+    powerArmorMeleeMultiplier: 1.5
+    chemPotency: 0.75
+    chemGroups: [ Medicine, Narcotic, Poison ]
+    workDelayMultiplier: 1.3
   - type: Stamina
     critThreshold: 1000 # 10x human
     decay: 30   # 10x recovery
@@ -110,11 +133,11 @@
   - type: CanFiremanCarry
   # Misfits Change - radiation is absorbed as healing fuel rather than damage.
   # healFactor 0.1 (default) ≈ 2× super stimpack rate in a moderate rad zone (~50 rads/sec).
-  # healCap scaled to SM health: 360 = 90% of 400 dead threshold (vs 90 = 90% of 100 crit for humans).
+  # healCap scaled to SM health: 540 = 90% of 600 dead threshold (vs 90 = 90% of 100 crit for humans).
   - type: RadiationReceiver
   - type: RadiationHealing
-    healCap: 360
-  # // #Cythisiax Fixed - base fist damage 15 becomes 18 with the 1.2x melee multiplier.
+    healCap: 540
+  # #Misfits Tweak - base fist damage 15 becomes 22.5 with the 1.5x melee multiplier.
   - type: MeleeWeapon
     soundHit:
       collection: Punch
@@ -134,14 +157,30 @@
       Male: MisfitsSuperMutantEmotes
       Female: MisfitsSuperMutantEmotes
       Unsexed: MisfitsSuperMutantEmotes
-  # // #Cythisiax Fixed - use a flat 1.2x multiplier on all outgoing melee damage.
+  # #Misfits Tweak - a flat 1.5x on all outgoing melee damage, counted once per hit.
+  # A type left out here would stay at 1x, so every type is listed.
+  # Structural takes the 1.5x twice (2.25): mutants wreck walls and machines.
   - type: Oni
     modifiers:
       coefficients:
-        Blunt: 1.2 # // #Cythisiax Fixed - replace the 2x mutant melee bonus.
-        Slash: 1.2 # // #Cythisiax Fixed - replace the 2x mutant melee bonus.
-        Piercing: 1.2 # // #Cythisiax Fixed - replace the 2x mutant melee bonus.
-        Shock: 1.2 # // #Cythisiax Fixed - replace the 2x mutant melee bonus.
+        Asphyxiation: 1.5
+        Bloodloss: 1.5
+        Blunt: 1.5
+        Cellular: 1.5
+        Caustic: 1.5
+        Cold: 1.5
+        Decay: 1.5
+        Dehydration: 1.5
+        Heat: 1.5
+        Holy: 1.5
+        Piercing: 1.5
+        Poison: 1.5
+        Radiation: 1.5
+        Shock: 1.5
+        Slash: 1.5
+        Starvation: 1.5
+        Structural: 2.25
+        Trauma: 1.5
   - type: MeleeThrowOnHit
     speed: 15
     lifetime: 0.025

@@ -134,7 +134,7 @@ namespace Content.Shared.Damage
             bool interruptsDoAfters = true, DamageableComponent? damageable = null, EntityUid? origin = null,
             // Shitmed Change
             bool? canSever = true, bool? canEvade = false, float? partMultiplier = 1.00f, TargetBodyPart? targetPart = null, bool doPartDamage = true,
-            float armorPiercing = 0f) // #Misfits Add
+            float armorPiercing = 0f, bool forwardedBodyDamage = false) // #Misfits Add
         {
             if (!uid.HasValue || !_damageableQuery.Resolve(uid.Value, ref damageable, false))
             {
@@ -171,7 +171,7 @@ namespace Content.Shared.Damage
                         if (_prototypeManager.TryIndex<DamageModifierSetPrototype>(enumerableModifierSet, out var enumerableModifier))
                             damage = DamageSpecifier.ApplyModifierSet(damage, enumerableModifier);
 
-                var ev = new DamageModifyEvent(damage, origin, targetPart, armorPiercing); // Shitmed Change
+                var ev = new DamageModifyEvent(damage, origin, targetPart, armorPiercing, forwardedBodyDamage); // Shitmed Change
                 RaiseLocalEvent(uid.Value, ev);
                 damage = ev.Damage;
 
@@ -371,13 +371,18 @@ namespace Content.Shared.Damage
         public readonly TargetBodyPart? TargetPart; // Shitmed Change
         public readonly float ArmorPiercing; // #Misfits Add
 
-        public DamageModifyEvent(DamageSpecifier damage, EntityUid? origin = null, TargetBodyPart? targetPart = null, float armorPiercing = 0f) // Shitmed Change
+        /// Forwarded from the hit already processed on this part's wearer.
+        public readonly bool ForwardedBodyDamage;
+
+        public DamageModifyEvent(DamageSpecifier damage, EntityUid? origin = null, TargetBodyPart? targetPart = null,
+            float armorPiercing = 0f, bool forwardedBodyDamage = false) // Shitmed Change
         {
             OriginalDamage = damage;
             Damage = damage;
             Origin = origin;
             TargetPart = targetPart; // Shitmed Change
             ArmorPiercing = armorPiercing; // #Misfits Add
+            ForwardedBodyDamage = forwardedBodyDamage;
         }
     }
 

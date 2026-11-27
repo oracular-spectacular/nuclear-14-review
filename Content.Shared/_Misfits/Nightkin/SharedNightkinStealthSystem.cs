@@ -191,7 +191,7 @@ public sealed class GunHandlingModifierSystem : EntitySystem
 
         var min = Math.Max(0, (double) args.MinAngle * handling.SpreadMultiplier);
         var max = Math.Max(min, (double) args.MaxAngle * handling.SpreadMultiplier);
-        var inc = Math.Max(0, (double) args.AngleIncrease * handling.SpreadMultiplier);
+        var inc = Math.Max(0, (double) args.AngleIncrease * (handling.AngleIncreaseMultiplier ?? handling.SpreadMultiplier));
 
         args.MinAngle = new Angle(min);
         args.MaxAngle = new Angle(max);

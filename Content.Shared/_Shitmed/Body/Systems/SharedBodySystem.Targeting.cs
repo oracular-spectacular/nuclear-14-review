@@ -217,7 +217,8 @@ public partial class SharedBodySystem
                     continue;
                 }
 
-                var damageResult = _damageable.TryChangeDamage(part.FirstOrDefault().Id, damage * partMultiplier, ignoreResistances, canSever: canSever, armorPiercing: armorPiercing); // #Misfits Add
+                var damageResult = _damageable.TryChangeDamage(part.FirstOrDefault().Id, damage * partMultiplier,
+                    ignoreResistances, canSever: canSever, armorPiercing: armorPiercing, forwardedBodyDamage: true); // #Misfits Add
                 if (damageResult != null && damageResult.GetTotal() != 0)
                     landed = true;
             }

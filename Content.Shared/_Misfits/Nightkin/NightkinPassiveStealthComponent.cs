@@ -88,7 +88,7 @@ public sealed partial class RadiationRegenComponent : Component
 }
 
 /// <summary>
-/// Makes the holder steadier with guns. Below 1 = tighter spread / less recoil.
+/// Changes how the holder handles guns. Below 1 = tighter spread / less recoil.
 /// </summary>
 [RegisterComponent, NetworkedComponent, AutoGenerateComponentState]
 public sealed partial class GunHandlingModifierComponent : Component
@@ -101,4 +101,16 @@ public sealed partial class GunHandlingModifierComponent : Component
 
     [DataField, AutoNetworkedField]
     public float FireRateMultiplier = 1f;
+
+    /// <summary>
+    /// Spread growth per shot. Unset = <see cref="SpreadMultiplier"/>, as before.
+    /// </summary>
+    [DataField, AutoNetworkedField]
+    public float? AngleIncreaseMultiplier;
+
+    /// <summary>
+    /// Whether a wielded gun leaves the holder at full speed.
+    /// </summary>
+    [DataField, AutoNetworkedField]
+    public bool IgnoreWieldSlowdown = true;
 }

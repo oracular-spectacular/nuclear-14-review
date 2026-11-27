@@ -13,6 +13,8 @@ using Content.Shared.Inventory;
 using Content.Shared.Popups;
 using Content.Shared.Rounding;
 using Content.Shared.Verbs;
+using Content.Shared._Misfits.Mutant;
+using Content.Shared.Weapons.Melee.Events;
 using Robust.Shared.Containers;
 using Robust.Shared.Network;
 using Robust.Shared.Timing;
@@ -36,10 +38,13 @@ namespace Content.Shared._Misfits.PowerArmor;
 /// </summary>
 public sealed class PowerArmorIntegritySystem : EntitySystem
 {
-    // Shitmed relays one hit through inventory twice: once from part damage and
-    // once from the body-level damage pass. Cache the wearer-facing split so the
-    // second relay keeps the same reduced damage without charging integrity again.
-    private (GameTick Tick, EntityUid Armor, EntityUid? Origin, FixedPoint2 OriginalTotal, DamageSpecifier WearerShare)? _lastSplit;
+    // Keep repeated relays of the same damage event from spending integrity twice.
+    private (DamageModifyEvent Event, EntityUid Armor, DamageSpecifier WearerShare)? _lastSplit;
+
+    // #Misfits Add - the melee hit a Super Mutant or Nightkin is landing on a wearer this tick.
+    // DamageModifyEvent does not say "melee", so AttackedEvent (raised just before the damage) notes it.
+    // A blow with no damage entries at all raises no DamageModifyEvent, so its note lasts until the tick ends.
+    private (GameTick Tick, EntityUid Armor, EntityUid Attacker, float Multiplier)? _mutantHit;
 
     // #Misfits Fix - Biological/internal damage types that bypass armor integrity entirely.
     private static readonly HashSet<string> BypassTypes = new()
@@ -91,6 +96,9 @@ public sealed class PowerArmorIntegritySystem : EntitySystem
         // from displacing the wearer when others walk into them.
         SubscribeLocalEvent<PowerArmorWornComponent, AttemptMobTargetCollideEvent>(OnAttemptMobTargetCollide);
 
+        // #Misfits Add - Super Mutant and Nightkin melee wears a suit down faster.
+        SubscribeLocalEvent<PowerArmorWornComponent, AttackedEvent>(OnWearerAttacked);
+
         // #Misfits Add - broken-armor speed penalty; component lives on the WEARER.
         // Must be handled in a shared system for client-side movement prediction.
         SubscribeLocalEvent<PowerArmorBrokenComponent, ComponentStartup>(OnBrokenStartup);
@@ -140,17 +148,31 @@ public sealed class PowerArmorIntegritySystem : EntitySystem
         args.ModifySpeed(comp.SpeedModifier, comp.SpeedModifier);
     }
 
+    private void OnWearerAttacked(EntityUid uid, PowerArmorWornComponent worn, AttackedEvent args)
+    {
+        if (TryComp<MutantPhysiqueComponent>(args.User, out var physique) && physique.PowerArmorMeleeMultiplier != 1f)
+            _mutantHit = (_timing.CurTick, worn.Armor, args.User, physique.PowerArmorMeleeMultiplier);
+    }
+
     private void OnDamageModify(EntityUid uid, PowerArmorIntegrityComponent comp,
         InventoryRelayedEvent<DamageModifyEvent> args)
     {
-        var curTick = _timing.CurTick;
-        var originalTotal = args.Args.OriginalDamage.GetTotal();
+        // The wearer's hit has already spent integrity. Its limb damage still uses armour modifiers.
+        if (args.Args.ForwardedBodyDamage)
+            return;
 
-        if (_lastSplit is { } cached &&
-            cached.Tick == curTick &&
-            cached.Armor == uid &&
-            cached.Origin == args.Args.Origin &&
-            cached.OriginalTotal == originalTotal)
+        var curTick = _timing.CurTick;
+
+        // #Misfits Add - the melee note is for this damage only. It is taken here, so no early return
+        // below leaves it for later damage from the same attacker in the same tick.
+        var mutantMultiplier = 1f;
+        if (_mutantHit is { } hit && hit.Tick == curTick && hit.Armor == uid && hit.Attacker == args.Args.Origin)
+        {
+            mutantMultiplier = hit.Multiplier;
+            _mutantHit = null;
+        }
+
+        if (_lastSplit is { } cached && cached.Armor == uid && ReferenceEquals(cached.Event, args.Args))
         {
             args.Args.Damage = new DamageSpecifier(cached.WearerShare);
             return;
@@ -173,7 +195,7 @@ public sealed class PowerArmorIntegritySystem : EntitySystem
                 // Pass healing (negative values) through unchanged; only cap incoming damage.
                 brokenShare.DamageDict[type] = amount <= 0 ? amount : amount * comp.BrokenBleedthroughRatio;
             }
-            _lastSplit = (curTick, uid, args.Args.Origin, originalTotal, new DamageSpecifier(brokenShare));
+            _lastSplit = (args.Args, uid, new DamageSpecifier(brokenShare));
             args.Args.Damage = brokenShare;
             return;
         }
@@ -225,10 +247,16 @@ public sealed class PowerArmorIntegritySystem : EntitySystem
             playerShare.DamageDict[type] = toPlayer;
         }
 
-        _lastSplit = (curTick, uid, args.Args.Origin, originalTotal, new DamageSpecifier(playerShare));
+        _lastSplit = (args.Args, uid, new DamageSpecifier(playerShare));
 
         // Only the 1.5% bleedthrough reaches the wearer.
         args.Args.Damage = playerShare;
+
+        // #Misfits Add - a Super Mutant or Nightkin melee hit costs the suit more integrity.
+        // The wearer's share is already fixed above; the multiplier alone never takes the suit past what it has left.
+        var absorbed = armorShare.GetTotal().Float();
+        if (mutantMultiplier != 1f && absorbed > 0f)
+            armorShare *= MathF.Min(mutantMultiplier, MathF.Max(1f, integrity.Float() / absorbed));
 
         // Apply absorbed damage to the armor entity's own DamageableComponent.
         // Server-only to avoid prediction desync; client uses playerShare for prediction.
