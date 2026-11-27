@@ -1,0 +1,41 @@
+# #Misfits Add - The three Super Mutant and Nightkin abilities. Their settings are on the MutantAbilities component.
+- type: entity
+  id: MisfitsActionMutantRoar
+  name: WAARGH!
+  description: Roar loud enough for the whole fight to hear. You and every Super Mutant and Nightkin near you take less damage for a short while. Costs hunger.
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: InstantAction
+    useDelay: 60
+    icon: _Misfits/Interface/Actions/warcry.png
+    event: !type:MutantRoarActionEvent
+
+- type: entity
+  id: MisfitsActionMutantStance
+  name: GET 'ARD!
+  description: Brace yourself. You walk at half pace and cannot run, but take less damage and cannot be knocked down. Costs hunger to start and to keep up.
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: InstantAction
+    icon:
+      sprite: Objects/Weapons/Melee/shields.rsi
+      state: teleriot-icon
+    iconOn:
+      sprite: Objects/Weapons/Melee/shields.rsi
+      state: teleriot-on
+    event: !type:MutantStanceActionEvent
+
+- type: entity
+  id: MisfitsActionMutantHeadbutt
+  name: "'EADBUTT!"
+  description: Pick a direction, wind up, then charge head first. The first character in your way is hurt and pushed back. Miss, and you stumble. Costs hunger.
+  categories: [ HideSpawnMenu ]
+  components:
+  - type: WorldTargetAction
+    useDelay: 12
+    icon:
+      sprite: _Misfits/Interface/Actions/melee_charge.rsi
+      state: charge
+    checkCanAccess: false
+    range: 5 # how far away the direction may be picked; the charge itself is shorter
+    event: !type:MutantHeadbuttActionEvent

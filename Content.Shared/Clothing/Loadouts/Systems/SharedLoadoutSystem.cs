@@ -162,6 +162,12 @@ public sealed class SharedLoadoutSystem : EntitySystem
                         if (!clothingComp.Slots.HasFlag(curSlot.SlotFlags) || deleted)
                             continue;
 
+                        // #Misfits Fix - a slot that stays hidden until its dependency is worn (the power armour
+                        // extra back slot) takes spawn gear only once it shows. A bag forced in there was worn but unseen.
+                        if (curSlot.HideOnDepsMissing
+                            && !_inventory.CanEquip(uid, item, curSlot.Name, out _, curSlot, onSpawn: true, bypassAccessCheck: true))
+                            continue;
+
                         slot = curSlot.Name;
 
                         // If the loadout is exclusive delete the equipped item

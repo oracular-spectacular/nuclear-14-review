@@ -230,7 +230,7 @@
 
 - type: loadout
   id: MisfitsLoadoutSuperMutantCustomDuster
-  category: Outer
+  category: Neck
   cost: 0
   exclusive: true
   requirements:
@@ -243,7 +243,7 @@
 
 - type: loadout
   id: MisfitsLoadoutSuperMutantRangerGasmaskAlt
-  category: Outer
+  category: Mask # worn on the face
   cost: 0
   exclusive: true
   requirements:
@@ -499,3 +499,255 @@
         - SuperMutantFollowerDoctor
   items:
     - ClothingSuperMutantScavengedBoots
+
+# The default mutant garb, for every mutant job.
+- type: loadout
+  id: MisfitsLoadoutSuperMutantJumpsuit
+  category: Uniform
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterJobRequirement
+      jobs:
+        - SuperMutant
+        - Nightkin
+        - SuperMutantGladiator
+        - SuperMutantRanger
+        - SuperMutantTrooper
+        - SuperMutantNCRRanger
+        - SuperMutantNCRTrooper
+        - SuperMutantTribal
+        - SuperMutantFollowerDoctor
+  items:
+    - ClothingSuperMutantJumpsuit
+
+- type: loadout
+  id: MisfitsLoadoutSuperMutantOuterClothing
+  category: Outer
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterJobRequirement
+      jobs:
+        - SuperMutant
+        - Nightkin
+        - SuperMutantGladiator
+        - SuperMutantRanger
+        - SuperMutantTrooper
+        - SuperMutantNCRRanger
+        - SuperMutantNCRTrooper
+        - SuperMutantTribal
+        - SuperMutantFollowerDoctor
+  items:
+    - ClothingSuperMutantOuterClothing
+
+- type: loadout
+  id: MisfitsLoadoutSuperMutantGloves
+  category: Hands
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterJobRequirement
+      jobs:
+        - SuperMutant
+        - Nightkin
+        - SuperMutantGladiator
+        - SuperMutantRanger
+        - SuperMutantTrooper
+        - SuperMutantNCRRanger
+        - SuperMutantNCRTrooper
+        - SuperMutantTribal
+        - SuperMutantFollowerDoctor
+  items:
+    - ClothingSuperMutantGloves
+
+- type: loadout
+  id: MisfitsLoadoutSuperMutantShoes
+  category: Shoes
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterJobRequirement
+      jobs:
+        - SuperMutant
+        - Nightkin
+        - SuperMutantGladiator
+        - SuperMutantRanger
+        - SuperMutantTrooper
+        - SuperMutantNCRRanger
+        - SuperMutantNCRTrooper
+        - SuperMutantTribal
+        - SuperMutantFollowerDoctor
+  items:
+    - ClothingSuperMutantShoes
+
+- type: loadout
+  id: MisfitsLoadoutSuperMutantHead
+  category: Head
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterJobRequirement
+      jobs:
+        - SuperMutant
+        - Nightkin
+        - SuperMutantGladiator
+        - SuperMutantRanger
+        - SuperMutantTrooper
+        - SuperMutantNCRRanger
+        - SuperMutantNCRTrooper
+        - SuperMutantTribal
+        - SuperMutantFollowerDoctor
+  items:
+    - ClothingSuperMutantHead
+
+- type: loadout
+  id: MisfitsLoadoutSuperMutantMask
+  category: Mask
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterJobRequirement
+      jobs:
+        - SuperMutant
+        - Nightkin
+        - SuperMutantGladiator
+        - SuperMutantRanger
+        - SuperMutantTrooper
+        - SuperMutantNCRRanger
+        - SuperMutantNCRTrooper
+        - SuperMutantTribal
+        - SuperMutantFollowerDoctor
+  items:
+    - ClothingSuperMutantMask
+
+
+# The rest of the ranger set, for the ranger jobs.
+- type: loadout
+  id: MisfitsLoadoutSuperMutantRangerShirt
+  category: Uniform
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterJobRequirement
+      jobs:
+        - SuperMutantRanger
+        - SuperMutantNCRRanger
+  items:
+    - ClothingSuperMutantRangerShirt
+
+- type: loadout
+  id: MisfitsLoadoutSuperMutantRangerHat
+  category: Head
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterJobRequirement
+      jobs:
+        - SuperMutantRanger
+        - SuperMutantNCRRanger
+  items:
+    - ClothingSuperMutantRangerHat
+
+- type: loadout
+  id: MisfitsLoadoutSuperMutantRangerHelmet
+  category: Head
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterJobRequirement
+      jobs:
+        - SuperMutantRanger
+        - SuperMutantNCRRanger
+  items:
+    - ClothingSuperMutantRangerHelmet
+
+- type: loadout
+  id: MisfitsLoadoutSuperMutantRangerGasmask
+  category: Mask
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterJobRequirement
+      jobs:
+        - SuperMutantRanger
+        - SuperMutantNCRRanger
+  items:
+    - ClothingSuperRangerGasmask
+
+
+# The trooper helmet, for the trooper jobs.
+- type: loadout
+  id: MisfitsLoadoutSuperMutantTrooperHelmet
+  category: Head
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterJobRequirement
+      jobs:
+        - SuperMutantTrooper
+        - SuperMutantNCRTrooper
+  items:
+    - ClothingSuperMutantTrooperHelmet
+
+
+# The doctor's clothes, for the Followers doctor.
+- type: loadout
+  id: MisfitsLoadoutSuperMutantLabcoat
+  category: Uniform
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterJobRequirement
+      jobs:
+        - SuperMutantFollowerDoctor
+  items:
+    - ClothingSuperMutantLabcoat
+
+- type: loadout
+  id: MisfitsLoadoutSuperMutantArmoredLabcoat
+  category: Outer
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterJobRequirement
+      jobs:
+        - SuperMutantFollowerDoctor
+  items:
+    - MisfitsFOTASuperMutantArmoredLabcoat
+
+- type: loadout
+  id: MisfitsLoadoutSuperMutantFollowerGloves
+  category: Hands
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterJobRequirement
+      jobs:
+        - SuperMutantFollowerDoctor
+  items:
+    - SupermutantFollowerGloves
+
+- type: loadout
+  id: MisfitsLoadoutSuperMutantDoctorBeret
+  category: Head
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterJobRequirement
+      jobs:
+        - SuperMutantFollowerDoctor
+  items:
+    - ClothingSuperMutantDoctorBeret
+
+- type: loadout
+  id: MisfitsLoadoutSuperMutantSterileMask
+  category: Mask
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterJobRequirement
+      jobs:
+        - SuperMutantFollowerDoctor
+  items:
+    - ClothingSuperMutantSterileMask

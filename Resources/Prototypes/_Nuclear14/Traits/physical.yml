@@ -36,6 +36,8 @@
     - !type:CharacterSpeciesRequirement
       species:
         - Human
+        - SuperMutant # #Misfits Add - Super Mutants and Nightkin can take Iron Fists
+        - Nightkin
   functions:
     - !type:TraitModifyUnarmed
       flatDamageIncrease:

@@ -148,6 +148,13 @@
   # Misfits Change - stuns the grabbed target for 1 second on successful carry.
   - type: GrabStun
     stunTime: 1
+  # #Misfits Add - the roar, the braced stance and the headbutt, for Super Mutants and Nightkin alike.
+  - type: MutantAbilities
+  - type: ActionGrant
+    actions:
+    - MisfitsActionMutantRoar
+    - MisfitsActionMutantStance
+    - MisfitsActionMutantHeadbutt
   - type: Tag # #Misfits Add - Super Mutants cannot ride mounts (too heavy)
     tags:
     - CannotRide

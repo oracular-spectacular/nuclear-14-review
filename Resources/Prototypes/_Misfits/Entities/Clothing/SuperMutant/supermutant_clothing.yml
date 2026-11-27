@@ -19,7 +19,7 @@
 
 # --- Outer Clothing ---
 - type: entity
-  parent: ClothingOuterBase
+  parent: [ClothingOuterBase, AllowSuitStorageClothing]
   id: ClothingSuperMutantOuterClothing
   name: Large Makeshift Armored Coat
   description: A leather coat that has been reinforced by an old fridge door as a breastplate. A crude solution to the problem of life as a mutant, but better than being refined and dead.
@@ -407,7 +407,7 @@
 
 # #Misfits Add - Extra supermutant outer outfit (outfit C) — spawnable standalone wearable. (Since this item is a non-armored set of pants for now, changing the description. Feel free to change it to something else once it has proper stats and sprites.)
 - type: entity
-  parent: ClothingOuterBase
+  parent: [ClothingOuterBase, AllowSuitStorageClothing] # like the other mutant outerwear: opens suit storage
   id: ClothingSuperMutantOutfitC
   name: Super Trooper Trousers
   description: A set of large trooper trousers sewn up for a very special infantryman. Make sure not to lose them, canvas isn't a cheap material.

@@ -59,6 +59,10 @@ public abstract class SharedStealthBoySystem : EntitySystem
             return;
         }
 
+        // Something about the user may refuse the cloak, such as a braced stance.
+        if (!CanCloak(args.User))
+            return;
+
         args.Handled = true;
         Activate(ent, args.User);
     }
@@ -76,6 +80,10 @@ public abstract class SharedStealthBoySystem : EntitySystem
             return;
         }
 
+        // Something about the user may refuse the cloak, such as a braced stance.
+        if (!CanCloak(args.Performer))
+            return;
+
         args.Handled = true;
         Activate(ent, args.Performer);
     }
@@ -83,9 +91,11 @@ public abstract class SharedStealthBoySystem : EntitySystem
     protected void Activate(Entity<StealthBoyComponent> item, EntityUid user)
     {
         var now = _timing.CurTime;
+        // #Misfits Add - Stealth Boy Junkie perk: the cloak lasts longer on its user.
+        var duration = item.Comp.Duration * (CompOrNull<StealthBoyJunkieComponent>(user)?.DurationMultiplier ?? 1f);
         ActivateStealth(
             user,
-            item.Comp.Duration,
+            duration,
             item.Comp.Visibility,
             item.Comp.FadeInTime,
             item.Comp.FadeOutTime,
@@ -372,6 +382,19 @@ public abstract class SharedStealthBoySystem : EntitySystem
     /// Hook for the server to surface tier transitions to the player (popup, alert, etc.).
     /// </summary>
     protected virtual void OnTierChanged(EntityUid user, int oldTier, int newTier) { }
+
+    /// <summary>
+    /// Whether the user may start a cloak now. Tells the user when not.
+    /// </summary>
+    public bool CanCloak(EntityUid user)
+    {
+        var attempt = new StealthBoyCloakAttemptEvent();
+        RaiseLocalEvent(user, ref attempt);
+        if (attempt.Cancelled && _net.IsServer)
+            _popup.PopupEntity(Loc.GetString("stealth-boy-cloak-refused"), user, user);
+
+        return !attempt.Cancelled;
+    }
 }
 
 /// <summary>
@@ -384,3 +407,9 @@ public sealed partial class ActivateStealthBoyActionEvent : InstantActionEvent;
 /// </summary>
 [ByRefEvent]
 public readonly record struct StealthBoyCloakEndedEvent;
+
+/// <summary>
+/// Raised on the user before a cloak starts. Cancel it to refuse the cloak.
+/// </summary>
+[ByRefEvent]
+public record struct StealthBoyCloakAttemptEvent(bool Cancelled = false);
