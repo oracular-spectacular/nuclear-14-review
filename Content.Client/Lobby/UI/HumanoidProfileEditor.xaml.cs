@@ -1852,8 +1852,7 @@ namespace Content.Client.Lobby.UI
             UpdateDeathclawAppearanceFieldVisibility(); // # #Cythisiax Add: apply deathclaw appearance field locks immediately after species swap.
             UpdateRobotModelSelector(); // #Misfits Add: update model selector to match selected Protectron variant.
             IsDirty = true;
-            ReloadProfilePreview();
-            ReloadClothes(); // Species may have job-specific gear, reload the clothes
+            ReloadPreview(); // Species can use a different preview dummy.
         }
 
         // #Misfits Add: show a dedicated model picker for robot families with multiple variants.
