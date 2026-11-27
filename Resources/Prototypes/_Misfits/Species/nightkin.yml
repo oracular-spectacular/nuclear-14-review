@@ -8,6 +8,7 @@
   order: 4
   whitelistRequired: true
   restrictedCustomization: true
+  loadoutClothingTag: SuperMutantWearable
   allowedLoadoutCategories:
   - Weapons
   - Bags
@@ -21,6 +22,7 @@
   - Shoes
   - Head
   - Mask
+  - Neck
   - Accessories
   allowedTraitCategories: # #Misfits Change: allow traits via same mechanism as loadouts
   - Uncategorized

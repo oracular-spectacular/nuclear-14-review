@@ -1,0 +1,1457 @@
+- type: entity
+  parent: ClothingOuterBase
+  id: ClothingSupersizeVol1Vault13CmoThreeQuarterWeathered
+  name: supermutant vault 13 cmo coat
+  description: A faded vault coat with a medical cross on the chest and a 13 on the back.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/vault_13_cmo_three_quarter_weathered.rsi
+    state: icon
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/vault_13_cmo_three_quarter_weathered.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+- type: entity
+  parent: ClothingOuterBase
+  id: ClothingSupersizeVol1VaultThreeQuarterWeathered
+  name: supermutant vault coat
+  description: A faded overseer's coat with yellow trim down the front.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/vault_three_quarter_weathered.rsi
+    state: icon
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/vault_three_quarter_weathered.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+- type: entity
+  parent: ClothingOuterBase
+  id: ClothingSupersizeVol1Vault14GreatcoatWeathered
+  name: supermutant vault 14 coat
+  description: A long blue coat with yellow trim and a 14 on the back.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/vault_14_greatcoat_weathered.rsi
+    state: icon
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/vault_14_greatcoat_weathered.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+- type: entity
+  parent: UnsensoredClothingUniformBase
+  id: ClothingSupersizeVol1VaultSuit13Weathered
+  name: supermutant vault 13 suit
+  description: A worn blue jumpsuit with yellow trim and Vault 13's number on the back.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/vault_suit_13_weathered.rsi
+    state: icon
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/vault_suit_13_weathered.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+- type: entity
+  parent: UnsensoredClothingUniformBase
+  id: ClothingSupersizeVol1VaultSuit14Weathered
+  name: supermutant vault 14 suit
+  description: A worn blue jumpsuit with yellow trim and Vault 14's number on the back.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/vault_suit_14_weathered.rsi
+    state: icon
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/vault_suit_14_weathered.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+- type: entity
+  parent: ClothingHeadBase
+  id: ClothingSupersizeVol1CowboyHatBlack
+  name: supermutant black cowboy hat
+  description: A wide black hat with a weathered crown.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/cowboy_hat_black.rsi
+    state: icon
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/cowboy_hat_black.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+- type: entity
+  parent: ClothingHeadBase
+  id: ClothingSupersizeVol1CowboyHatBrown
+  name: supermutant brown cowboy hat
+  description: A brown cowboy hat with a broad, worn brim.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/cowboy_hat_brown.rsi
+    state: icon
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/cowboy_hat_brown.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+- type: entity
+  parent: UnsensoredClothingUniformBase
+  id: ClothingSupersizeVol1DungareesBlack
+  name: supermutant black dungarees
+  description: Black work dungarees worn pale at the knees.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/dungarees_black.rsi
+    state: icon
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/dungarees_black.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+- type: entity
+  parent: UnsensoredClothingUniformBase
+  id: ClothingSupersizeVol1DungareesBrownDuck
+  name: supermutant brown canvas dungarees
+  description: Brown duck canvas with heavy seams and broad straps.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/dungarees_brown_duck.rsi
+    state: icon
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/dungarees_brown_duck.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+- type: entity
+  parent: UnsensoredClothingUniformBase
+  id: ClothingSupersizeVol1DungareesDarkBlue
+  name: supermutant dark blue dungarees
+  description: Dark blue dungarees with worn knees and broad shoulder straps.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/dungarees_dark_blue.rsi
+    state: icon
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/dungarees_dark_blue.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+- type: entity
+  parent: UnsensoredClothingUniformBase
+  id: ClothingSupersizeVol1DungareesDenimBaggy
+  name: supermutant baggy denim dungarees
+  description: Loose denim dungarees with patches at the seams.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/dungarees_denim_baggy.rsi
+    state: icon
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/dungarees_denim_baggy.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+- type: entity
+  parent: UnsensoredClothingUniformBase
+  id: ClothingSupersizeVol1DungareesDenimOneStrapDown
+  name: supermutant one-strap dungarees
+  description: Faded denim with one strap left undone.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/dungarees_denim_one_strap_down.rsi
+    state: icon
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/dungarees_denim_one_strap_down.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+- type: entity
+  parent: UnsensoredClothingUniformBase
+  id: ClothingSupersizeVol1DungareesHickoryStripe
+  name: supermutant hickory stripe dungarees
+  description: Striped work dungarees with thick straps and worn knees.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/dungarees_hickory_stripe.rsi
+    state: icon
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/dungarees_hickory_stripe.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+- type: entity
+  parent: UnsensoredClothingUniformBase
+  id: ClothingSupersizeVol1DungareesRed
+  name: supermutant red dungarees
+  description: A pair of red dungarees with a broad bib.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/dungarees_red.rsi
+    state: icon
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/dungarees_red.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+- type: entity
+  parent: UnsensoredClothingUniformBase
+  id: ClothingSupersizeVol1MissionaryOutfit
+  name: supermutant missionary outfit
+  description: A plain shirt and patched trousers worn by a travelling missionary.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/missionary_outfit.rsi
+    state: icon
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/missionary_outfit.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+- type: entity
+  parent: ClothingOuterBase
+  id: ClothingSupersizeVol1ChestRigScrapPlate
+  name: supermutant scrap plate chest rig
+  description: Scrap plates bolted to a chest rig.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/chest_rig_scrap_plate.rsi
+    state: icon
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/chest_rig_scrap_plate.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.85
+        Slash: 0.84
+        Piercing: 0.82
+- type: entity
+  parent: ClothingOuterBase
+  id: ClothingSupersizeVol1DusterGardenerMoss
+  name: supermutant gardener moss duster
+  description: A moss-green duster with a pale collar and a long hem.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/duster_gardener_moss.rsi
+    state: icon
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/duster_gardener_moss.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSupersizeVol1FevricBoots
+  name: supermutant fevric boots
+  description: Fevric boots with soles that grip slick floors.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/fevric_boots.rsi
+    state: icon
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/fevric_boots.rsi
+    clothingVisuals:
+      shoes:
+      - state: equipped-FEET
+      - state: equipped-FEET-glow
+        shader: unshaded
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+  - type: Armor
+    modifiers:
+      coefficients:
+        Poison: 0.93
+        Radiation: 0.92
+  - type: NoSlip
+- type: entity
+  parent: ClothingHandsBase
+  id: ClothingSupersizeVol1FevricGloves
+  name: supermutant fevric gloves
+  description: Dark gloves with a bright green Fevric trim.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/fevric_gloves.rsi
+    state: icon
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/fevric_gloves.rsi
+    clothingVisuals:
+      gloves:
+      - state: equipped-HAND
+      - state: equipped-HAND-glow
+        shader: unshaded
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.99
+        Slash: 0.98
+        Piercing: 0.99
+        Poison: 0.93
+        Radiation: 0.92
+- type: entity
+  parent: ClothingOuterBase
+  id: ClothingSupersizeVol1GlowingRadsnailShellArmour
+  name: supermutant glowing radsnail armour
+  description: Pale blue streaks run through the radsnail shell plates.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/glowing_radsnail_shell_armour.rsi
+    state: icon
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/glowing_radsnail_shell_armour.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.88
+        Slash: 0.82
+        Piercing: 0.88
+        Heat: 0.9
+- type: entity
+  parent: ClothingOuterBase
+  id: ClothingSupersizeVol1HeavyRoninArmour
+  name: supermutant heavy ronin armour
+  description: Overlapping plates held in place by a central buckle.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/heavy_ronin_armour.rsi
+    state: icon
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/heavy_ronin_armour.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.81
+        Slash: 0.78
+        Piercing: 0.8
+  - type: ClothingSpeedModifier
+    walkModifier: 0.94
+    sprintModifier: 0.94
+- type: entity
+  parent: ClothingOuterBase
+  id: ClothingSupersizeVol1LightRoninArmour
+  name: supermutant light ronin armour
+  description: Light lamellar plates with a sash across the chest.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/light_ronin_armour.rsi
+    state: icon
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/light_ronin_armour.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.87
+        Slash: 0.82
+        Piercing: 0.87
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSupersizeVol1MutannedLeatherBoots
+  name: supermutant mutanned leather boots
+  description: Thick mutanned leather with soles that grip slick floors.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/mutanned_leather_boots.rsi
+    state: icon
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/mutanned_leather_boots.rsi
+    clothingVisuals:
+      shoes:
+      - state: equipped-FEET
+      - state: equipped-FEET-glow
+        shader: unshaded
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+  - type: Armor
+    modifiers:
+      coefficients:
+        Slash: 0.99
+        Poison: 0.95
+        Radiation: 0.94
+  - type: NoSlip
+- type: entity
+  parent: ClothingHandsBase
+  id: ClothingSupersizeVol1MutannedLeatherGloves
+  name: supermutant mutanned leather gloves
+  description: Short gloves cut from mutanned leather.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/mutanned_leather_gloves.rsi
+    state: icon
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/mutanned_leather_gloves.rsi
+    clothingVisuals:
+      gloves:
+      - state: equipped-HAND
+      - state: equipped-HAND-glow
+        shader: unshaded
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.99
+        Slash: 0.97
+        Piercing: 0.99
+        Poison: 0.95
+        Radiation: 0.94
+- type: entity
+  parent: ClothingOuterBase
+  id: ClothingSupersizeVol1MutantHarnessAmmo
+  name: supermutant harness
+  description: Crossed straps strung with spare rounds.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/mutant_harness_ammo.rsi
+    state: icon
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/mutant_harness_ammo.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+- type: entity
+  parent: ClothingOuterBase
+  id: ClothingSupersizeVol1MutantHarnessBlackLeathe
+  name: supermutant black leather harness
+  description: Black leather straps crossed over a small loincloth.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/mutant_harness_black_leathe.rsi
+    state: icon
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/mutant_harness_black_leathe.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+- type: entity
+  parent: ClothingOuterBase
+  id: ClothingSupersizeVol1RadscorpionArmourNativeShellCarap
+  name: supermutant chitin armour
+  description: Radscorpion chitin lashed into a chest piece.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/radscorpion_armour_native_shell_carap.rsi
+    state: icon
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/radscorpion_armour_native_shell_carap.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.88
+        Slash: 0.8
+        Piercing: 0.86
+- type: entity
+  parent: ClothingOuterBase
+  id: ClothingSupersizeVol1RadsnailShellArmour
+  name: supermutant radsnail armour
+  description: A set of plates cut from giant radsnail shells.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/radsnail_shell_armour.rsi
+    state: icon
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/radsnail_shell_armour.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.88
+        Slash: 0.84
+        Piercing: 0.9
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSupersizeVol1RadsnailShellBoots
+  name: supermutant radsnail boots
+  description: Boots pieced together from sections of radsnail shell.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/radsnail_shell_boots.rsi
+    state: icon
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/radsnail_shell_boots.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.97
+        Slash: 0.97
+        Piercing: 0.98
+- type: entity
+  parent: ClothingHandsBase
+  id: ClothingSupersizeVol1RadsnailShellGauntlets
+  name: supermutant radsnail gauntlets
+  description: Radsnail shell plates strapped over the hands.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/radsnail_shell_gauntlets.rsi
+    state: icon
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/radsnail_shell_gauntlets.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.96
+        Slash: 0.96
+        Piercing: 0.98
+- type: entity
+  parent: ClothingOuterBase
+  id: ClothingSupersizeVol1SuperT45ArmorKit
+  name: supermutant t-45 armour kit
+  description: Salvaged T-45 plates refitted as a vest.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/super_t_45_armor_kit.rsi
+    state: icon
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/super_t_45_armor_kit.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.79
+        Slash: 0.78
+        Piercing: 0.76
+        Heat: 0.92
+  - type: ClothingSpeedModifier
+    walkModifier: 0.92
+    sprintModifier: 0.92
+- type: entity
+  parent: ClothingOuterBase
+  id: ClothingSupersizeVol1BarbarianArmourMale
+  name: supermutant barbarian armour
+  description: A fur mantle held together with hide straps.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/barbarian_armour_male.rsi
+    state: icon
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/barbarian_armour_male.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.87
+        Slash: 0.88
+        Piercing: 0.94
+        Cold: 0.92
+- type: entity
+  parent: ClothingOuterBase
+  id: ClothingSupersizeVol1OutfitC
+  name: supermutant trooper armour
+  description: Trooper plates hung from a webbing harness.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/outfit_c.rsi
+    state: icon
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/outfit_c.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.82
+        Slash: 0.82
+        Piercing: 0.8
+- type: entity
+  parent: ClothingOuterBase
+  id: ClothingSupersizeVol1TribalBoneArmour
+  name: supermutant tribal bone armour
+  description: Bone plates and stakes lashed over hide.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/tribal_bone_armour.rsi
+    state: icon
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/tribal_bone_armour.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.88
+        Slash: 0.84
+        Piercing: 0.92
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSupersizeVol1WarmwoodBoots
+  name: supermutant warmwood boots
+  description: Warmwood boots with red and green trim.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/warmwood_boots.rsi
+    state: icon
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/warmwood_boots.rsi
+    clothingVisuals:
+      shoes:
+      - state: equipped-FEET
+      - state: equipped-FEET-glow
+        shader: unshaded
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+  - type: Armor
+    modifiers:
+      coefficients:
+        Slash: 0.99
+        Poison: 0.94
+        Radiation: 0.93
+- type: entity
+  parent: ClothingHandsBase
+  id: ClothingSupersizeVol1WarmwoodGloves
+  name: supermutant warmwood gauntlets
+  description: Warmwood gloves with a strip of green stitching.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/warmwood_gloves.rsi
+    state: icon
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/warmwood_gloves.rsi
+    clothingVisuals:
+      gloves:
+      - state: equipped-HAND
+      - state: equipped-HAND-glow
+        shader: unshaded
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.99
+        Slash: 0.98
+        Piercing: 0.99
+        Poison: 0.94
+        Radiation: 0.93
+- type: entity
+  parent: ClothingOuterBase
+  id: ClothingSupersizeVol1TribalBoneArmourBlackened
+  name: supermutant blackened tribal bone armour
+  description: Blackened bone plates lashed over dark red hide.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/tribal_bone_armour_blackened.rsi
+    state: icon
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/tribal_bone_armour_blackened.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.88
+        Slash: 0.84
+        Piercing: 0.92
+        Heat: 0.94
+- type: entity
+  parent: ClothingOuterBase
+  id: ClothingSuperMutantCaretakerArmor
+  name: supermutant caretaker armour
+  description: Blue plates worn over the caretaker's robe.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/caretaker_armour.rsi
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/caretaker_armour.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.87
+        Slash: 0.88
+        Piercing: 0.9
+- type: entity
+  parent: ClothingHeadBase
+  id: ClothingSuperMutantCaretakerHood
+  name: supermutant caretaker hood
+  description: A blue hood that goes with the caretaker's robe.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/caretaker_hood.rsi
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/caretaker_hood.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+- type: entity
+  parent: UnsensoredClothingUniformBase
+  id: ClothingSuperMutantCaretakerRobe
+  name: supermutant caretaker robe
+  description: A blue robe worn by the Gardeners who tend the grounds.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/caretaker_robe.rsi
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/caretaker_robe.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+- type: entity
+  parent: ClothingOuterBase
+  id: ClothingSuperMutantIntendantArmor
+  name: supermutant intendant armour
+  description: Bark-coloured plates worn over the intendant's robe.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/intendant_armour.rsi
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/intendant_armour.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.83
+        Slash: 0.83
+        Piercing: 0.85
+- type: entity
+  parent: ClothingHeadBase
+  id: ClothingSuperMutantIntendantHood
+  name: supermutant intendant hood
+  description: A green-lined hood worn by Gardener intendants.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/intendant_hood.rsi
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/intendant_hood.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+- type: entity
+  parent: UnsensoredClothingUniformBase
+  id: ClothingSuperMutantIntendantRobe
+  name: supermutant intendant robe
+  description: A pale robe with green trim for the keeper of the Gardeners' order.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/intendant_robe.rsi
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/intendant_robe.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+- type: entity
+  parent: ClothingOuterBase
+  id: ClothingSuperMutantHarrowerArmor
+  name: supermutant harrower armour
+  description: Living bark studded with green sapwood pods.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/harrower_armour.rsi
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/harrower_armour.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.81
+        Slash: 0.8
+        Piercing: 0.85
+- type: entity
+  parent: ClothingHeadBase
+  id: ClothingSuperMutantHarrowerHood
+  name: supermutant harrower hood
+  description: A bark helm with leaves and a vine thorn around the crown.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/harrower_hood.rsi
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/harrower_hood.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.93
+        Slash: 0.92
+        Piercing: 0.96
+- type: entity
+  parent: UnsensoredClothingUniformBase
+  id: ClothingSuperMutantHarrowerRobe
+  name: supermutant harrower robe
+  description: A dark brown robe cut short at the knee.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/harrower_robe.rsi
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/harrower_robe.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+- type: entity
+  parent: UnsensoredClothingUniformBase
+  id: ClothingSupersizeVol1RoninMeshUniform
+  name: supermutant mesh underarmour
+  description: Close-fitting mesh with an obi sash and a crest.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/ronin_mesh_uniform.rsi
+    state: icon
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/ronin_mesh_uniform.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.97
+        Slash: 0.97
+        Piercing: 0.98
+- type: entity
+  parent: ClothingOuterBase
+  id: ClothingSupersizeVol1TribalChieftainArmour
+  name: supermutant tribal chieftain armour
+  description: Bone slats and ochre bindings mark out the chieftain's armour.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/tribal_chieftain_armour.rsi
+    state: icon
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/tribal_chieftain_armour.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.84
+        Slash: 0.81
+        Piercing: 0.88
+- type: entity
+  parent: ClothingOuterBase
+  id: ClothingSupersizeVol1TribalWarriorArmour
+  name: supermutant tribal warrior armour
+  description: Bone plates laced together over strips of hide.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/tribal_warrior_armour.rsi
+    state: icon
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/tribal_warrior_armour.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.87
+        Slash: 0.83
+        Piercing: 0.9
+- type: entity
+  parent: ClothingShoesMilitaryBase
+  id: ClothingSupersizeVol1CombatBootsBlack
+  name: supermutant combat boots
+  description: Black lace-up boots with slip-resistant soles.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/combat_boots_black.rsi
+    state: icon
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/combat_boots_black.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+  - type: NoSlip
+- type: entity
+  parent: ClothingShoesMilitaryBase
+  id: ClothingSupersizeVol1SuperCombatBootsMk2
+  name: supermutant combat boots mk2
+  description: Combat boots with plated toes and slip-resistant soles.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/super_combat_boots_mk2.rsi
+    state: icon
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/super_combat_boots_mk2.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+  - type: NoSlip
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.96
+        Slash: 0.96
+        Piercing: 0.98
+- type: entity
+  parent: UnsensoredClothingUniformBase
+  id: ClothingSupersizeVol1GardenerRobeBuckskinFringed
+  name: supermutant fringed buckskin gardener robe
+  description: A buckskin robe with a hand-cut fringe.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/gardener_robe_buckskin_fringed.rsi
+    state: icon
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/gardener_robe_buckskin_fringed.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+- type: entity
+  parent: UnsensoredClothingUniformBase
+  id: ClothingSupersizeVol1GardenerRobeDappledBlueAndGreen
+  name: supermutant dappled blue and green gardener robe
+  description: Blue and green dye mottles the cloth like light through leaves.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/gardener_robe_dappled_blue_and_green.rsi
+    state: icon
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/gardener_robe_dappled_blue_and_green.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+- type: entity
+  parent: UnsensoredClothingUniformBase
+  id: ClothingSupersizeVol1GardenerRobeLinen
+  name: supermutant linen gardener robe
+  description: Plain linen worn in the Gardeners' fields and chapels.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/gardener_robe_linen.rsi
+    state: icon
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/gardener_robe_linen.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+- type: entity
+  parent: UnsensoredClothingUniformBase
+  id: ClothingSupersizeVol1GardenerRobeMossEmbroidered
+  name: supermutant embroidered moss gardener robe
+  description: Vines are stitched into the front of this moss-green robe.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/gardener_robe_moss_embroidered.rsi
+    state: icon
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/gardener_robe_moss_embroidered.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+- type: entity
+  parent: UnsensoredClothingUniformBase
+  id: ClothingSupersizeVol1GardenerRobeWhiteLinenFloral
+  name: supermutant white floral gardener robe
+  description: White linen with small flowers stitched along the hem.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/gardener_robe_white_linen_floral.rsi
+    state: icon
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/gardener_robe_white_linen_floral.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+- type: entity
+  parent: ClothingHeadBase
+  id: ClothingSupersizeVol1ArmyHelmet
+  name: supermutant army helmet
+  description: An olive-green army helmet with a low brim.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/army_helmet.rsi
+    state: icon
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/army_helmet.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.91
+        Slash: 0.91
+        Piercing: 0.89
+- type: entity
+  parent: ClothingHeadBase
+  id: ClothingSupersizeVol1BowlerHat
+  name: supermutant bowler hat
+  description: A dark bowler with a round crown and short brim.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/bowler_hat.rsi
+    state: icon
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/bowler_hat.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+- type: entity
+  parent: ClothingHeadBase
+  id: ClothingSupersizeVol1CampaignHat
+  name: supermutant campaign hat
+  description: A stiff campaign hat with a creased crown.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/campaign_hat.rsi
+    state: icon
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/campaign_hat.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+- type: entity
+  parent: ClothingHeadBase
+  id: ClothingSupersizeVol1CowboyHatBrownWithFlower
+  name: supermutant brown cowboy hat with flower
+  description: A flower tucked into the band of a brown cowboy hat.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/cowboy_hat_brown_with_flower.rsi
+    state: icon
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/cowboy_hat_brown_with_flower.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+- type: entity
+  parent: ClothingHeadBase
+  id: ClothingSupersizeVol1SaucepanHelmet
+  name: supermutant saucepan helmet
+  description: A saucepan with the handle still on it.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/saucepan_helmet.rsi
+    state: icon
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/saucepan_helmet.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.92
+        Slash: 0.95
+        Piercing: 0.99
+- type: entity
+  parent: ClothingHeadBase
+  id: ClothingSupersizeVol1ScrapHelmet
+  name: supermutant scrap helmet
+  description: A helmet knocked together from scrap metal.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/scrap_helmet.rsi
+    state: icon
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/scrap_helmet.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.91
+        Slash: 0.91
+        Piercing: 0.93
+- type: entity
+  parent: ClothingHeadBase
+  id: ClothingSupersizeVol1SunHatWithRibbon
+  name: supermutant sun hat with ribbon
+  description: A broad sun hat with a ribbon around the crown.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/sun_hat_with_ribbon.rsi
+    state: icon
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/sun_hat_with_ribbon.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+- type: entity
+  parent: ClothingHeadBase
+  id: ClothingSupersizeVol1TinfoilHat
+  name: supermutant foil crown
+  description: A crown folded from crumpled foil.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/tinfoil_hat.rsi
+    state: icon
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/tinfoil_hat.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+- type: entity
+  parent: ClothingHeadBase
+  id: ClothingSupersizeVol1TopHat
+  name: supermutant top hat
+  description: A tall black hat with a narrow brim.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/top_hat.rsi
+    state: icon
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/top_hat.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+- type: entity
+  parent: ClothingHeadBase
+  id: ClothingSupersizeVol1TurbanSaffron
+  name: supermutant saffron turban
+  description: Saffron cloth wrapped in tight folds.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/turban_saffron.rsi
+    state: icon
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/turban_saffron.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+- type: entity
+  parent: ClothingHeadBase
+  id: ClothingSupersizeVol1TurbanWhite
+  name: supermutant white turban
+  description: A headwrap made from a length of white cloth.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/turban_white.rsi
+    state: icon
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/turban_white.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+- type: entity
+  parent: ClothingHeadBase
+  id: ClothingSupersizeVol1ChefToque
+  name: supermutant chef toque
+  description: A white chef's hat with a gathered crown.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/chef_toque.rsi
+    state: icon
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/chef_toque.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+- type: entity
+  parent: ClothingHeadBase
+  id: ClothingSupersizeVol1Fez
+  name: supermutant fez
+  description: A red felt fez.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/fez.rsi
+    state: icon
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/fez.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+- type: entity
+  parent: ClothingHeadBase
+  id: ClothingSupersizeVol1GardenerFlowerCrown
+  name: supermutant gardener flower crown
+  description: A ring of flowers woven by the Gardeners.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/gardener_flower_crown.rsi
+    state: icon
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/gardener_flower_crown.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+- type: entity
+  parent: ClothingHeadBase
+  id: ClothingSupersizeVol1LeafCrown
+  name: supermutant leaf crown
+  description: Broad leaves bound together with vine.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/leaf_crown.rsi
+    state: icon
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/leaf_crown.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+- type: entity
+  parent: UnsensoredClothingUniformBase
+  id: ClothingSupersizeVol1SwingDressGinghamWithApron
+  name: supermutant gingham swing dress with apron
+  description: Blue gingham with a white apron over the skirt.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/swing_dress_gingham_with_apron.rsi
+    state: icon
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/swing_dress_gingham_with_apron.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+- type: entity
+  parent: UnsensoredClothingUniformBase
+  id: ClothingSupersizeVol1BallGownRose
+  name: supermutant rose ball gown
+  description: A rose-pink gown with a fitted bodice and full skirt.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/ball_gown_rose.rsi
+    state: icon
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/ball_gown_rose.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+- type: entity
+  parent: UnsensoredClothingUniformBase
+  id: ClothingSupersizeVol1SwingDressPolkaDot
+  name: supermutant polka dot swing dress
+  description: A red swing dress with white polka dots.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/swing_dress_polka_dot.rsi
+    state: icon
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/swing_dress_polka_dot.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+- type: entity
+  parent: UnsensoredClothingUniformBase
+  id: ClothingSupersizeVol1ShirtwaistDressPeterPanCollar
+  name: supermutant peter pan collar dress
+  description: A green shirtwaist dress with a rounded Peter Pan collar.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/shirtwaist_dress_peter_pan_collar.rsi
+    state: icon
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/shirtwaist_dress_peter_pan_collar.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+- type: entity
+  parent: ClothingHeadBase
+  id: ClothingSupersizeVol1RivetedSkullCapWithRedLensEyepiece
+  name: supermutant riveted eyepiece cap
+  description: A riveted skullcap with a red lens over one eye.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/riveted_skull_cap_with_red_lens_eyepiece.rsi
+    state: icon
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/riveted_skull_cap_with_red_lens_eyepiece.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.93
+        Slash: 0.92
+        Piercing: 0.95
+- type: entity
+  parent: ClothingHeadBase
+  id: ClothingSupersizeVol1LeatherSkullCapWithRedLensEyepiece
+  name: supermutant leather eyepiece cap
+  description: A leather skullcap with a red lens set into it.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/leather_skull_cap_with_red_lens_eyepiece.rsi
+    state: icon
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/leather_skull_cap_with_red_lens_eyepiece.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.96
+        Slash: 0.95
+        Piercing: 0.98
+- type: entity
+  parent: ClothingHeadBase
+  id: ClothingSupersizeVol1GarlandHat
+  name: supermutant garland hat
+  description: A narrow band woven with pale flowers.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/garland_hat.rsi
+    state: icon
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/garland_hat.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+- type: entity
+  parent: ClothingHeadBase
+  id: ClothingSupersizeVol1FirefighterHelmet
+  name: supermutant firefighter helmet
+  description: A red fire helmet with a short front brim.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/firefighter_helmet.rsi
+    state: icon
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/firefighter_helmet.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+  - type: Armor
+    modifiers:
+      coefficients:
+        Blunt: 0.94
+        Slash: 0.94
+        Piercing: 0.96
+        Heat: 0.88
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSupersizeVol1GoldChains
+  name: supermutant gold chains
+  description: Lengths of gold chain looped around the neck.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/gold_chains.rsi
+    state: icon
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/gold_chains.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSupersizeVol1SteelChainsHeavy
+  name: supermutant heavy steel chains
+  description: Heavy steel links worn in overlapping loops.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/steel_chains_heavy.rsi
+    state: icon
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/steel_chains_heavy.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSupersizeVol1BoneNecklace
+  name: supermutant bone necklace
+  description: Small bones threaded onto a cord.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/bone_necklace.rsi
+    state: icon
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/bone_necklace.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSupersizeVol1ScrapNecklace
+  name: supermutant scrap necklace
+  description: Bits of scrap hung from a string.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/scrap_necklace.rsi
+    state: icon
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/scrap_necklace.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSupersizeVol1PearlNecklace
+  name: supermutant pearl necklace
+  description: A single strand of pale pearls.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/pearl_necklace.rsi
+    state: icon
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/pearl_necklace.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSupersizeVol1FevricBloomNecklace
+  name: supermutant fevric bloom necklace
+  description: A pendant of pale blue blooms grown in FEV soil.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/fevric_bloom_necklace.rsi
+    state: icon
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/fevric_bloom_necklace.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSupersizeVol1MutantDaisyNecklace
+  name: supermutant mutant daisy necklace
+  description: A necklace woven from fresh mutant daisies.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/mutant_daisy_necklace.rsi
+    state: icon
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/mutant_daisy_necklace.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+- type: entity
+  parent: ClothingNeckBase
+  id: ClothingSupersizeVol1RoseAndThornNecklace
+  name: supermutant rose and thorn necklace
+  description: A red rose pendant on a thorny strand.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/rose_and_thorn_necklace.rsi
+    state: icon
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/rose_and_thorn_necklace.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
