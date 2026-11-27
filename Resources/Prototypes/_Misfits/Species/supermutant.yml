@@ -9,6 +9,7 @@
   order: 3 # #Misfits Change: sort after Glowing Ghoul
   whitelistRequired: true # #Misfits Change
   restrictedCustomization: true # #Misfits Change
+  loadoutClothingTag: SuperMutantWearable
   allowedLoadoutCategories: # #Misfits Change
   - Roles
   - Weapons
@@ -23,6 +24,7 @@
   - Shoes
   - Head
   - Mask
+  - Neck
   - Accessories
   allowedTraitCategories: # #Misfits Change: allow traits via same mechanism as loadouts
   - Uncategorized

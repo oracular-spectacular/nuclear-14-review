@@ -269,6 +269,21 @@ public sealed class LobbyUIController : UIController, IOnStateEntered<LobbyState
         return _prototypeManager.Index<JobPrototype>(highPriorityJob ?? SharedGameTicker.FallbackOverflowJob);
     }
 
+    // Give a mutant's loadouts a compatible job context while the job preferences are unset.
+    public JobPrototype GetLoadoutJob(HumanoidCharacterProfile profile, JobPrototype selected)
+    {
+        var species = _prototypeManager.Index<SpeciesPrototype>(profile.Species);
+        if (species.LoadoutClothingTag != null
+            && species.RestrictedJobs is { Count: > 0 } eligible
+            && !eligible.Contains(selected.ID)
+            && species.JobWhitelistUnlock is { } baseJob
+            && eligible.Contains(baseJob)
+            && _prototypeManager.TryIndex(baseJob, out var fallback))
+            return fallback;
+
+        return selected;
+    }
+
     public void RemoveDummyClothes(EntityUid dummy)
     {
         if (!_inventory.TryGetSlots(dummy, out var slots))
@@ -283,6 +298,10 @@ public sealed class LobbyUIController : UIController, IOnStateEntered<LobbyState
     public void GiveDummyJobClothes(EntityUid dummy, JobPrototype job, HumanoidCharacterProfile profile)
     {
         ApplyDummyJobPreviewComponents(dummy, job, profile);
+
+        // no gear from a job the species can never take, such as the Wastelander fallback on a Nightkin
+        if (!JobFitsSpecies(job, profile))
+            return;
 
         if (!_inventory.TryGetSlots(dummy, out var slots)
             || job.StartingGear == null)
@@ -310,7 +329,8 @@ public sealed class LobbyUIController : UIController, IOnStateEntered<LobbyState
     public void GiveDummyLoadout(EntityUid dummy, JobPrototype job, HumanoidCharacterProfile profile)
     {
         ApplyDummyJobPreviewComponents(dummy, job, profile);
-        _loadouts.ApplyCharacterLoadout(dummy, job, profile, _jobRequirements.GetRawPlayTimeTrackers(), _jobRequirements.IsWhitelisted(), out _);
+        _loadouts.ApplyCharacterLoadout(dummy, GetLoadoutJob(profile, job), profile,
+            _jobRequirements.GetRawPlayTimeTrackers(), _jobRequirements.IsWhitelisted(), out _);
     }
 
     private void ApplyDummyJobPreviewComponents(EntityUid dummy, JobPrototype job, HumanoidCharacterProfile profile)
@@ -324,9 +344,16 @@ public sealed class LobbyUIController : UIController, IOnStateEntered<LobbyState
         EntityManager.RemoveComponent<PowerArmorProficiencyComponent>(dummy);
     }
 
+    // a species with restrictedJobs can only take those jobs
+    private bool JobFitsSpecies(JobPrototype job, HumanoidCharacterProfile profile)
+    {
+        var species = _prototypeManager.Index<SpeciesPrototype>(profile.Species);
+        return species.RestrictedJobs == null || species.RestrictedJobs.Contains(job.ID);
+    }
+
     private bool JobStartingGearIncludesPowerArmor(JobPrototype job, HumanoidCharacterProfile profile)
     {
-        if (job.StartingGear == null)
+        if (job.StartingGear == null || !JobFitsSpecies(job, profile))
             return false;
 
         var gear = _prototypeManager.Index<StartingGearPrototype>(job.StartingGear);

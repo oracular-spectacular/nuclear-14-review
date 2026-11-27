@@ -3,6 +3,7 @@ using Content.Server.GameTicking;
 using Content.Server.Paint;
 using Content.Server.Players.PlayTimeTracking;
 using Content.Server.Station.Systems;
+using Content.Shared._Misfits.Clothing.Loadouts; // #Misfits Add - worn picks never stashed
 using Content.Shared.CCVar;
 using Content.Shared.Clothing.Components;
 using Content.Shared.Clothing.Loadouts.Prototypes;
@@ -118,10 +119,22 @@ public sealed class LoadoutSystem : EntitySystem
         //                 || !_storage.Insert(item.Value, loadout, out _, playSound: false))
         //             && deleteFailed)
         //             EntityManager.QueueDeleteEntity(loadout);
+        // #Misfits Add - job gear a Belt or Bags pick displaced is in failedLoadouts too, but was never
+        // spawned by the loadout: it is carried or dropped, never deleted.
+        var picked = allLoadouts.Select(l => l.Item1).ToHashSet();
         foreach (var loadout in failedLoadouts)
         {
             if (!Exists(loadout) || Deleted(loadout))
                 continue;
+
+            // #Misfits Add - a wear-slot pick that still couldn't be worn is removed, never stashed
+            // as a second outfit in the backpack or hands.
+            if (picked.Contains(loadout) && TryComp<ClothingComponent>(loadout, out var clothing)
+                && (clothing.Slots & LoadoutWearSlots.Worn) != 0)
+            {
+                QueueDel(loadout);
+                continue;
+            }
 
             if (TryStashInWornStorage(uid, loadout))
                 continue;
@@ -131,7 +144,7 @@ public sealed class LoadoutSystem : EntitySystem
 
             // All fallbacks exhausted - the entity remains on the ground at the player's spawn
             // coordinates (where SharedLoadoutSystem spawned it). Only delete if explicitly asked.
-            if (deleteFailed)
+            if (deleteFailed && picked.Contains(loadout)) // #Misfits Change - displaced job gear stays
                 EntityManager.QueueDeleteEntity(loadout);
         }
 

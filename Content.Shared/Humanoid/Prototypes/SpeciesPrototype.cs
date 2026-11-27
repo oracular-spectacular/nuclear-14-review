@@ -1,6 +1,7 @@
 using Content.Shared.Clothing.Loadouts.Prototypes; // #Misfits Change
 using Content.Shared.Roles; // #Misfits Change
 using Content.Shared.Traits; // #Misfits Change
+using Content.Shared.Tag; // #Misfits Add
 using Robust.Shared.Prototypes;
 
 namespace Content.Shared.Humanoid.Prototypes;
@@ -227,6 +228,12 @@ public sealed partial class SpeciesPrototype : IPrototype
     /// </summary>
     [DataField]
     public List<ProtoId<LoadoutCategoryPrototype>>? AllowedLoadoutCategories; // #Misfits Change
+
+    /// <summary>
+    ///     If set, the clothing tabs list only loadouts whose items all carry this tag, under the species' prefix.
+    /// </summary>
+    [DataField]
+    public ProtoId<TagPrototype>? LoadoutClothingTag;
 
     /// <summary>
     ///     If set, only traits in these categories will be shown.

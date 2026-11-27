@@ -893,3 +893,5 @@ loadout-name-LoadoutPatreonShareholderHat = shareholder hat (Patreon)
 loadout-name-LoadoutPatreonPrincipalShareholderHat = principal shareholder hat (Patreon)
 loadout-name-MisfitsLoadoutUniformHospitaller = Hospitaller habit
 loadout-name-MisfitsNeckHospitallerShemagh = Hospitaller shemagh
+
+loadout-clothing-prefix = supermutant

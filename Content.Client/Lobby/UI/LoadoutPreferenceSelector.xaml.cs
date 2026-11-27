@@ -23,7 +23,6 @@ using Robust.Client.UserInterface.XAML;
 using Robust.Shared.Configuration;
 using Robust.Shared.Map;
 using Robust.Shared.Prototypes;
-using Robust.Shared.Timing;
 using Robust.Shared.Utility;
 
 namespace Content.Client.Lobby.UI;
@@ -48,6 +47,7 @@ public sealed partial class LoadoutPreferenceSelector : Control
             _preference = value;
             NameEdit.Text = value.CustomName ?? "";
             DescriptionEdit.TextRope = new Rope.Leaf(value.CustomDescription ?? "");
+            SpecialColorTintToggle.Pressed = ColorEdit.Visible = value.CustomColorTint != null;
             ColorEdit.Color = Color.FromHex(value.CustomColorTint, Color.White);
             if (value.CustomColorTint != null)
                 UpdatePaint(new(DummyEntityUid, _entityManager.GetComponent<PaintedComponent>(DummyEntityUid)), _entityManager);
@@ -57,6 +57,8 @@ public sealed partial class LoadoutPreferenceSelector : Control
     }
 
     public bool Valid;
+    // never shown to this species, even with show-unusable on
+    public bool SpeciesHidden;
     private bool _showUnusable;
     public bool ShowUnusable
     {
@@ -64,7 +66,7 @@ public sealed partial class LoadoutPreferenceSelector : Control
         set
         {
             _showUnusable = value;
-            Visible = Valid && _wearable || _showUnusable;
+            Visible = !SpeciesHidden && (Valid && _wearable || _showUnusable);
             PreferenceButton.RemoveStyleClass(StyleBase.ButtonDanger);
             PreferenceButton.AddStyleClass(Valid ? "" : StyleBase.ButtonDanger);
         }
@@ -77,11 +79,16 @@ public sealed partial class LoadoutPreferenceSelector : Control
         set
         {
             _wearable = value;
-            Visible = Valid && _wearable || _showUnusable;
+            Visible = !SpeciesHidden && (Valid && _wearable || _showUnusable);
             PreferenceButton.RemoveStyleClass(StyleBase.ButtonCaution);
             PreferenceButton.AddStyleClass(_wearable ? "" : StyleBase.ButtonCaution);
         }
     }
+
+    // the row's name before any species prefix, and the label showing it
+    public readonly string BaseName;
+    private readonly Label _nameLabel;
+    public string RowName { set => _nameLabel.Text = value; }
 
     public event Action<LoadoutPreference>? PreferenceChanged;
 
@@ -99,41 +106,28 @@ public sealed partial class LoadoutPreferenceSelector : Control
 
         // Show/hide the special menu and items depending on what's allowed
         HeirloomButton.Visible = loadout.CanBeHeirloom;
-        SpecialMenu.Visible = Loadout.CustomName || Loadout.CustomDescription || Loadout.CustomColorTint;
+        HeadingButton.Visible = Loadout.CustomName || Loadout.CustomDescription || Loadout.CustomColorTint;
+        HeadingButton.OnToggled += args => CustomizationPanel.Visible = args.Pressed;
         SpecialName.Visible = Loadout.CustomName;
         SpecialDescription.Visible = Loadout.CustomDescription;
         SpecialColorTintToggle.Visible = Loadout.CustomColorTint;
 
 
-        SpriteView previewLoadout;
         if (!entities.TryGetValue(loadout.ID + 0, out var dummyLoadoutItem))
         {
-            // Get the first item in the loadout to be the preview
             dummyLoadoutItem = entityManager.SpawnEntity(loadout.Items.First(), MapCoordinates.Nullspace);
             entities.Add(loadout.ID + 0, dummyLoadoutItem);
+        }
 
-            // Create a sprite preview of the loadout item
-            previewLoadout = new SpriteView
-            {
-                Scale = new Vector2(1, 1),
-                OverrideDirection = Direction.South,
-                VerticalAlignment = VAlignment.Center,
-                SizeFlagsStretchRatio = 1,
-            };
-            previewLoadout.SetEntity(dummyLoadoutItem);
-        }
-        else
+        // Keep sprite bounds from changing the height or spacing of the picker rows.
+        var previewLoadout = new SpriteView
         {
-            // Create a sprite preview of the loadout item
-            previewLoadout = new SpriteView
-            {
-                Scale = new Vector2(1, 1),
-                OverrideDirection = Direction.South,
-                VerticalAlignment = VAlignment.Center,
-                SizeFlagsStretchRatio = 1,
-            };
-            previewLoadout.SetEntity(dummyLoadoutItem);
-        }
+            SetWidth = 24,
+            SetHeight = 24,
+            OverrideDirection = Direction.South,
+            VerticalAlignment = VAlignment.Center,
+        };
+        previewLoadout.SetEntity(dummyLoadoutItem);
         DummyEntityUid = dummyLoadoutItem;
 
         entityManager.EnsureComponent<AppearanceComponent>(dummyLoadoutItem);
@@ -161,6 +155,8 @@ public sealed partial class LoadoutPreferenceSelector : Control
         // Manage the info button
         // #Misfits Change - Guidebook button hidden in round-start loadout panel; use escape menu Wiki button instead
         GuidebookButton.Visible = false;
+        ButtonGroup.UpdateStyles();
+        ColorEdit.Visible = false;
         // void UpdateGuidebook() => GuidebookButton.Visible =
         //     prototypeManager.HasIndex<GuideEntryPrototype>(loadout.GuideEntry);
         // UpdateGuidebook();
@@ -178,6 +174,9 @@ public sealed partial class LoadoutPreferenceSelector : Control
         //         includeChildren: true,
         //         selected: loadout.GuideEntry);
         // };
+
+        BaseName = loadoutName; // #Misfits Add
+        _nameLabel = new Label { Text = loadoutName, Margin = new Thickness(8, 0, 0, 0) }; // #Misfits Add
 
         // Create a checkbox to get the loadout
         PreferenceButton.AddChild(new BoxContainer
@@ -201,11 +200,7 @@ public sealed partial class LoadoutPreferenceSelector : Control
                         previewLoadout,
                     },
                 },
-                new Label
-                {
-                    Text = loadoutName,
-                    Margin = new Thickness(8, 0, 0, 0),
-                },
+                _nameLabel, // #Misfits Change
             },
         });
         PreferenceButton.OnToggled += args =>
@@ -274,27 +269,6 @@ public sealed partial class LoadoutPreferenceSelector : Control
             PreferenceButton.TooltipSupplier = _ => formattedTooltip;
         }
     }
-
-    private bool _initialized;
-    protected override void FrameUpdate(FrameEventArgs args)
-    {
-        if (_initialized || SpecialMenu.Heading == null)
-            return;
-
-        // Move the special editor
-        var heading = SpecialMenu.Heading;
-        heading.Orphan();
-        ButtonGroup.AddChild(heading);
-        GuidebookButton.Orphan();
-        ButtonGroup.AddChild(GuidebookButton);
-
-        // These guys are here too for reasons
-        HeadingButton.SetHeight = HeirloomButton.SetHeight = GuidebookButton.SetHeight = PreferenceButton.Size.Y;
-        SpecialColorTintToggle.Pressed = ColorEdit.Visible = _preference.CustomColorTint != null;
-
-        _initialized = true;
-    }
-
 
     private void UpdatePaint(Entity<PaintedComponent> entity, IEntityManager entityManager)
     {

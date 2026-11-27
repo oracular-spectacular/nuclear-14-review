@@ -1,0 +1,779 @@
+- type: loadout
+  id: MisfitsLoadoutSupersizeVol1Vault13CmoThreeQuarterWeathered
+  category: Outer
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterSpeciesRequirement
+      species: [SuperMutant, Nightkin]
+  items: [ClothingSupersizeVol1Vault13CmoThreeQuarterWeathered]
+
+- type: loadout
+  id: MisfitsLoadoutSupersizeVol1VaultThreeQuarterWeathered
+  category: Outer
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterSpeciesRequirement
+      species: [SuperMutant, Nightkin]
+  items: [ClothingSupersizeVol1VaultThreeQuarterWeathered]
+
+- type: loadout
+  id: MisfitsLoadoutSupersizeVol1Vault14GreatcoatWeathered
+  category: Outer
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterSpeciesRequirement
+      species: [SuperMutant, Nightkin]
+  items: [ClothingSupersizeVol1Vault14GreatcoatWeathered]
+
+- type: loadout
+  id: MisfitsLoadoutSupersizeVol1VaultSuit13Weathered
+  category: Uniform
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterSpeciesRequirement
+      species: [SuperMutant, Nightkin]
+  items: [ClothingSupersizeVol1VaultSuit13Weathered]
+
+- type: loadout
+  id: MisfitsLoadoutSupersizeVol1VaultSuit14Weathered
+  category: Uniform
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterSpeciesRequirement
+      species: [SuperMutant, Nightkin]
+  items: [ClothingSupersizeVol1VaultSuit14Weathered]
+
+- type: loadout
+  id: MisfitsLoadoutSupersizeVol1CowboyHatBlack
+  category: Head
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterSpeciesRequirement
+      species: [SuperMutant, Nightkin]
+  items: [ClothingSupersizeVol1CowboyHatBlack]
+
+- type: loadout
+  id: MisfitsLoadoutSupersizeVol1CowboyHatBrown
+  category: Head
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterSpeciesRequirement
+      species: [SuperMutant, Nightkin]
+  items: [ClothingSupersizeVol1CowboyHatBrown]
+
+- type: loadout
+  id: MisfitsLoadoutSupersizeVol1DungareesBlack
+  category: Uniform
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterSpeciesRequirement
+      species: [SuperMutant, Nightkin]
+  items: [ClothingSupersizeVol1DungareesBlack]
+
+- type: loadout
+  id: MisfitsLoadoutSupersizeVol1DungareesBrownDuck
+  category: Uniform
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterSpeciesRequirement
+      species: [SuperMutant, Nightkin]
+  items: [ClothingSupersizeVol1DungareesBrownDuck]
+
+- type: loadout
+  id: MisfitsLoadoutSupersizeVol1DungareesDarkBlue
+  category: Uniform
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterSpeciesRequirement
+      species: [SuperMutant, Nightkin]
+  items: [ClothingSupersizeVol1DungareesDarkBlue]
+
+- type: loadout
+  id: MisfitsLoadoutSupersizeVol1DungareesDenimBaggy
+  category: Uniform
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterSpeciesRequirement
+      species: [SuperMutant, Nightkin]
+  items: [ClothingSupersizeVol1DungareesDenimBaggy]
+
+- type: loadout
+  id: MisfitsLoadoutSupersizeVol1DungareesDenimOneStrapDown
+  category: Uniform
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterSpeciesRequirement
+      species: [SuperMutant, Nightkin]
+  items: [ClothingSupersizeVol1DungareesDenimOneStrapDown]
+
+- type: loadout
+  id: MisfitsLoadoutSupersizeVol1DungareesHickoryStripe
+  category: Uniform
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterSpeciesRequirement
+      species: [SuperMutant, Nightkin]
+  items: [ClothingSupersizeVol1DungareesHickoryStripe]
+
+- type: loadout
+  id: MisfitsLoadoutSupersizeVol1DungareesRed
+  category: Uniform
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterSpeciesRequirement
+      species: [SuperMutant, Nightkin]
+  items: [ClothingSupersizeVol1DungareesRed]
+
+- type: loadout
+  id: MisfitsLoadoutSupersizeVol1MissionaryOutfit
+  category: Uniform
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterSpeciesRequirement
+      species: [SuperMutant, Nightkin]
+  items: [ClothingSupersizeVol1MissionaryOutfit]
+
+- type: loadout
+  id: MisfitsLoadoutSupersizeVol1ChestRigScrapPlate
+  category: Outer
+  cost: 3
+  exclusive: true
+  requirements:
+    - !type:CharacterSpeciesRequirement
+      species: [SuperMutant, Nightkin]
+  items: [ClothingSupersizeVol1ChestRigScrapPlate]
+
+- type: loadout
+  id: MisfitsLoadoutSupersizeVol1DusterGardenerMoss
+  category: Outer
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterSpeciesRequirement
+      species: [SuperMutant, Nightkin]
+  items: [ClothingSupersizeVol1DusterGardenerMoss]
+
+- type: loadout
+  id: MisfitsLoadoutSupersizeVol1FevricBoots
+  category: Shoes
+  cost: 5
+  exclusive: true
+  requirements:
+    - !type:CharacterSpeciesRequirement
+      species: [SuperMutant, Nightkin]
+  items: [ClothingSupersizeVol1FevricBoots]
+
+- type: loadout
+  id: MisfitsLoadoutSupersizeVol1FevricGloves
+  category: Hands
+  cost: 2
+  exclusive: true
+  requirements:
+    - !type:CharacterSpeciesRequirement
+      species: [SuperMutant, Nightkin]
+  items: [ClothingSupersizeVol1FevricGloves]
+
+- type: loadout
+  id: MisfitsLoadoutSupersizeVol1GlowingRadsnailShellArmour
+  category: Outer
+  cost: 3
+  exclusive: true
+  requirements:
+    - !type:CharacterSpeciesRequirement
+      species: [SuperMutant, Nightkin]
+  items: [ClothingSupersizeVol1GlowingRadsnailShellArmour]
+
+- type: loadout
+  id: MisfitsLoadoutSupersizeVol1HeavyRoninArmour
+  category: Outer
+  cost: 5
+  exclusive: true
+  requirements:
+    - !type:CharacterSpeciesRequirement
+      species: [SuperMutant, Nightkin]
+  items: [ClothingSupersizeVol1HeavyRoninArmour]
+
+- type: loadout
+  id: MisfitsLoadoutSupersizeVol1LightRoninArmour
+  category: Outer
+  cost: 3
+  exclusive: true
+  requirements:
+    - !type:CharacterSpeciesRequirement
+      species: [SuperMutant, Nightkin]
+  items: [ClothingSupersizeVol1LightRoninArmour]
+
+- type: loadout
+  id: MisfitsLoadoutSupersizeVol1MutannedLeatherBoots
+  category: Shoes
+  cost: 5
+  exclusive: true
+  requirements:
+    - !type:CharacterSpeciesRequirement
+      species: [SuperMutant, Nightkin]
+  items: [ClothingSupersizeVol1MutannedLeatherBoots]
+
+- type: loadout
+  id: MisfitsLoadoutSupersizeVol1MutannedLeatherGloves
+  category: Hands
+  cost: 2
+  exclusive: true
+  requirements:
+    - !type:CharacterSpeciesRequirement
+      species: [SuperMutant, Nightkin]
+  items: [ClothingSupersizeVol1MutannedLeatherGloves]
+
+- type: loadout
+  id: MisfitsLoadoutSupersizeVol1MutantHarnessAmmo
+  category: Outer
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterSpeciesRequirement
+      species: [SuperMutant, Nightkin]
+  items: [ClothingSupersizeVol1MutantHarnessAmmo]
+
+- type: loadout
+  id: MisfitsLoadoutSupersizeVol1MutantHarnessBlackLeathe
+  category: Outer
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterSpeciesRequirement
+      species: [SuperMutant, Nightkin]
+  items: [ClothingSupersizeVol1MutantHarnessBlackLeathe]
+
+- type: loadout
+  id: MisfitsLoadoutSupersizeVol1RadscorpionArmourNativeShellCarap
+  category: Outer
+  cost: 3
+  exclusive: true
+  requirements:
+    - !type:CharacterSpeciesRequirement
+      species: [SuperMutant, Nightkin]
+  items: [ClothingSupersizeVol1RadscorpionArmourNativeShellCarap]
+
+- type: loadout
+  id: MisfitsLoadoutSupersizeVol1RadsnailShellArmour
+  category: Outer
+  cost: 2
+  exclusive: true
+  requirements:
+    - !type:CharacterSpeciesRequirement
+      species: [SuperMutant, Nightkin]
+  items: [ClothingSupersizeVol1RadsnailShellArmour]
+
+- type: loadout
+  id: MisfitsLoadoutSupersizeVol1RadsnailShellBoots
+  category: Shoes
+  cost: 2
+  exclusive: true
+  requirements:
+    - !type:CharacterSpeciesRequirement
+      species: [SuperMutant, Nightkin]
+  items: [ClothingSupersizeVol1RadsnailShellBoots]
+
+- type: loadout
+  id: MisfitsLoadoutSupersizeVol1RadsnailShellGauntlets
+  category: Hands
+  cost: 2
+  exclusive: true
+  requirements:
+    - !type:CharacterSpeciesRequirement
+      species: [SuperMutant, Nightkin]
+  items: [ClothingSupersizeVol1RadsnailShellGauntlets]
+
+- type: loadout
+  id: MisfitsLoadoutSupersizeVol1SuperT45ArmorKit
+  category: Outer
+  cost: 6
+  exclusive: true
+  requirements:
+    - !type:CharacterSpeciesRequirement
+      species: [SuperMutant, Nightkin]
+  items: [ClothingSupersizeVol1SuperT45ArmorKit]
+
+- type: loadout
+  id: MisfitsLoadoutSupersizeVol1BarbarianArmourMale
+  category: Outer
+  cost: 2
+  exclusive: true
+  requirements:
+    - !type:CharacterSpeciesRequirement
+      species: [SuperMutant, Nightkin]
+  items: [ClothingSupersizeVol1BarbarianArmourMale]
+
+- type: loadout
+  id: MisfitsLoadoutSupersizeVol1OutfitC
+  category: Outer
+  cost: 4
+  exclusive: true
+  requirements:
+    - !type:CharacterSpeciesRequirement
+      species: [SuperMutant, Nightkin]
+  items: [ClothingSupersizeVol1OutfitC]
+
+- type: loadout
+  id: MisfitsLoadoutSupersizeVol1TribalBoneArmour
+  category: Outer
+  cost: 2
+  exclusive: true
+  requirements:
+    - !type:CharacterSpeciesRequirement
+      species: [SuperMutant, Nightkin]
+  items: [ClothingSupersizeVol1TribalBoneArmour]
+
+- type: loadout
+  id: MisfitsLoadoutSupersizeVol1WarmwoodBoots
+  category: Shoes
+  cost: 2
+  exclusive: true
+  requirements:
+    - !type:CharacterSpeciesRequirement
+      species: [SuperMutant, Nightkin]
+  items: [ClothingSupersizeVol1WarmwoodBoots]
+
+- type: loadout
+  id: MisfitsLoadoutSupersizeVol1WarmwoodGloves
+  category: Hands
+  cost: 2
+  exclusive: true
+  requirements:
+    - !type:CharacterSpeciesRequirement
+      species: [SuperMutant, Nightkin]
+  items: [ClothingSupersizeVol1WarmwoodGloves]
+
+- type: loadout
+  id: MisfitsLoadoutSupersizeVol1TribalBoneArmourBlackened
+  category: Outer
+  cost: 2
+  exclusive: true
+  requirements:
+    - !type:CharacterSpeciesRequirement
+      species: [SuperMutant, Nightkin]
+  items: [ClothingSupersizeVol1TribalBoneArmourBlackened]
+
+- type: loadout
+  id: MisfitsLoadoutSupersizeVol1RoninMeshUniform
+  category: Uniform
+  cost: 2
+  exclusive: true
+  requirements:
+    - !type:CharacterSpeciesRequirement
+      species: [SuperMutant, Nightkin]
+  items: [ClothingSupersizeVol1RoninMeshUniform]
+
+- type: loadout
+  id: MisfitsLoadoutSupersizeVol1TribalChieftainArmour
+  category: Outer
+  cost: 3
+  exclusive: true
+  requirements:
+    - !type:CharacterSpeciesRequirement
+      species: [SuperMutant, Nightkin]
+  items: [ClothingSupersizeVol1TribalChieftainArmour]
+
+- type: loadout
+  id: MisfitsLoadoutSupersizeVol1TribalWarriorArmour
+  category: Outer
+  cost: 2
+  exclusive: true
+  requirements:
+    - !type:CharacterSpeciesRequirement
+      species: [SuperMutant, Nightkin]
+  items: [ClothingSupersizeVol1TribalWarriorArmour]
+
+- type: loadout
+  id: MisfitsLoadoutSupersizeVol1CombatBootsBlack
+  category: Shoes
+  cost: 4
+  exclusive: true
+  requirements:
+    - !type:CharacterSpeciesRequirement
+      species: [SuperMutant, Nightkin]
+  items: [ClothingSupersizeVol1CombatBootsBlack]
+
+- type: loadout
+  id: MisfitsLoadoutSupersizeVol1SuperCombatBootsMk2
+  category: Shoes
+  cost: 5
+  exclusive: true
+  requirements:
+    - !type:CharacterSpeciesRequirement
+      species: [SuperMutant, Nightkin]
+  items: [ClothingSupersizeVol1SuperCombatBootsMk2]
+
+- type: loadout
+  id: MisfitsLoadoutSupersizeVol1GardenerRobeBuckskinFringed
+  category: Uniform
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterSpeciesRequirement
+      species: [SuperMutant, Nightkin]
+  items: [ClothingSupersizeVol1GardenerRobeBuckskinFringed]
+
+- type: loadout
+  id: MisfitsLoadoutSupersizeVol1GardenerRobeDappledBlueAndGreen
+  category: Uniform
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterSpeciesRequirement
+      species: [SuperMutant, Nightkin]
+  items: [ClothingSupersizeVol1GardenerRobeDappledBlueAndGreen]
+
+- type: loadout
+  id: MisfitsLoadoutSupersizeVol1GardenerRobeLinen
+  category: Uniform
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterSpeciesRequirement
+      species: [SuperMutant, Nightkin]
+  items: [ClothingSupersizeVol1GardenerRobeLinen]
+
+- type: loadout
+  id: MisfitsLoadoutSupersizeVol1GardenerRobeMossEmbroidered
+  category: Uniform
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterSpeciesRequirement
+      species: [SuperMutant, Nightkin]
+  items: [ClothingSupersizeVol1GardenerRobeMossEmbroidered]
+
+- type: loadout
+  id: MisfitsLoadoutSupersizeVol1GardenerRobeWhiteLinenFloral
+  category: Uniform
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterSpeciesRequirement
+      species: [SuperMutant, Nightkin]
+  items: [ClothingSupersizeVol1GardenerRobeWhiteLinenFloral]
+
+- type: loadout
+  id: MisfitsLoadoutSupersizeVol1ArmyHelmet
+  category: Head
+  cost: 2
+  exclusive: true
+  requirements:
+    - !type:CharacterSpeciesRequirement
+      species: [SuperMutant, Nightkin]
+  items: [ClothingSupersizeVol1ArmyHelmet]
+
+- type: loadout
+  id: MisfitsLoadoutSupersizeVol1BowlerHat
+  category: Head
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterSpeciesRequirement
+      species: [SuperMutant, Nightkin]
+  items: [ClothingSupersizeVol1BowlerHat]
+
+- type: loadout
+  id: MisfitsLoadoutSupersizeVol1CampaignHat
+  category: Head
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterSpeciesRequirement
+      species: [SuperMutant, Nightkin]
+  items: [ClothingSupersizeVol1CampaignHat]
+
+- type: loadout
+  id: MisfitsLoadoutSupersizeVol1CowboyHatBrownWithFlower
+  category: Head
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterSpeciesRequirement
+      species: [SuperMutant, Nightkin]
+  items: [ClothingSupersizeVol1CowboyHatBrownWithFlower]
+
+- type: loadout
+  id: MisfitsLoadoutSupersizeVol1SaucepanHelmet
+  category: Head
+  cost: 1
+  exclusive: true
+  requirements:
+    - !type:CharacterSpeciesRequirement
+      species: [SuperMutant, Nightkin]
+  items: [ClothingSupersizeVol1SaucepanHelmet]
+
+- type: loadout
+  id: MisfitsLoadoutSupersizeVol1ScrapHelmet
+  category: Head
+  cost: 2
+  exclusive: true
+  requirements:
+    - !type:CharacterSpeciesRequirement
+      species: [SuperMutant, Nightkin]
+  items: [ClothingSupersizeVol1ScrapHelmet]
+
+- type: loadout
+  id: MisfitsLoadoutSupersizeVol1SunHatWithRibbon
+  category: Head
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterSpeciesRequirement
+      species: [SuperMutant, Nightkin]
+  items: [ClothingSupersizeVol1SunHatWithRibbon]
+
+- type: loadout
+  id: MisfitsLoadoutSupersizeVol1TinfoilHat
+  category: Head
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterSpeciesRequirement
+      species: [SuperMutant, Nightkin]
+  items: [ClothingSupersizeVol1TinfoilHat]
+
+- type: loadout
+  id: MisfitsLoadoutSupersizeVol1TopHat
+  category: Head
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterSpeciesRequirement
+      species: [SuperMutant, Nightkin]
+  items: [ClothingSupersizeVol1TopHat]
+
+- type: loadout
+  id: MisfitsLoadoutSupersizeVol1TurbanSaffron
+  category: Head
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterSpeciesRequirement
+      species: [SuperMutant, Nightkin]
+  items: [ClothingSupersizeVol1TurbanSaffron]
+
+- type: loadout
+  id: MisfitsLoadoutSupersizeVol1TurbanWhite
+  category: Head
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterSpeciesRequirement
+      species: [SuperMutant, Nightkin]
+  items: [ClothingSupersizeVol1TurbanWhite]
+
+- type: loadout
+  id: MisfitsLoadoutSupersizeVol1ChefToque
+  category: Head
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterSpeciesRequirement
+      species: [SuperMutant, Nightkin]
+  items: [ClothingSupersizeVol1ChefToque]
+
+- type: loadout
+  id: MisfitsLoadoutSupersizeVol1Fez
+  category: Head
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterSpeciesRequirement
+      species: [SuperMutant, Nightkin]
+  items: [ClothingSupersizeVol1Fez]
+
+- type: loadout
+  id: MisfitsLoadoutSupersizeVol1GardenerFlowerCrown
+  category: Head
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterSpeciesRequirement
+      species: [SuperMutant, Nightkin]
+  items: [ClothingSupersizeVol1GardenerFlowerCrown]
+
+- type: loadout
+  id: MisfitsLoadoutSupersizeVol1LeafCrown
+  category: Head
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterSpeciesRequirement
+      species: [SuperMutant, Nightkin]
+  items: [ClothingSupersizeVol1LeafCrown]
+
+- type: loadout
+  id: MisfitsLoadoutSupersizeVol1SwingDressGinghamWithApron
+  category: Uniform
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterSpeciesRequirement
+      species: [SuperMutant, Nightkin]
+  items: [ClothingSupersizeVol1SwingDressGinghamWithApron]
+
+- type: loadout
+  id: MisfitsLoadoutSupersizeVol1BallGownRose
+  category: Uniform
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterSpeciesRequirement
+      species: [SuperMutant, Nightkin]
+  items: [ClothingSupersizeVol1BallGownRose]
+
+- type: loadout
+  id: MisfitsLoadoutSupersizeVol1SwingDressPolkaDot
+  category: Uniform
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterSpeciesRequirement
+      species: [SuperMutant, Nightkin]
+  items: [ClothingSupersizeVol1SwingDressPolkaDot]
+
+- type: loadout
+  id: MisfitsLoadoutSupersizeVol1ShirtwaistDressPeterPanCollar
+  category: Uniform
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterSpeciesRequirement
+      species: [SuperMutant, Nightkin]
+  items: [ClothingSupersizeVol1ShirtwaistDressPeterPanCollar]
+
+- type: loadout
+  id: MisfitsLoadoutSupersizeVol1RivetedSkullCapWithRedLensEyepiece
+  category: Head
+  cost: 2
+  exclusive: true
+  requirements:
+    - !type:CharacterSpeciesRequirement
+      species: [SuperMutant, Nightkin]
+  items: [ClothingSupersizeVol1RivetedSkullCapWithRedLensEyepiece]
+
+- type: loadout
+  id: MisfitsLoadoutSupersizeVol1LeatherSkullCapWithRedLensEyepiece
+  category: Head
+  cost: 1
+  exclusive: true
+  requirements:
+    - !type:CharacterSpeciesRequirement
+      species: [SuperMutant, Nightkin]
+  items: [ClothingSupersizeVol1LeatherSkullCapWithRedLensEyepiece]
+
+- type: loadout
+  id: MisfitsLoadoutSupersizeVol1GarlandHat
+  category: Head
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterSpeciesRequirement
+      species: [SuperMutant, Nightkin]
+  items: [ClothingSupersizeVol1GarlandHat]
+
+- type: loadout
+  id: MisfitsLoadoutSupersizeVol1FirefighterHelmet
+  category: Head
+  cost: 2
+  exclusive: true
+  requirements:
+    - !type:CharacterSpeciesRequirement
+      species: [SuperMutant, Nightkin]
+  items: [ClothingSupersizeVol1FirefighterHelmet]
+
+- type: loadout
+  id: MisfitsLoadoutSupersizeVol1GoldChains
+  category: Neck
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterSpeciesRequirement
+      species: [SuperMutant, Nightkin]
+  items: [ClothingSupersizeVol1GoldChains]
+
+- type: loadout
+  id: MisfitsLoadoutSupersizeVol1SteelChainsHeavy
+  category: Neck
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterSpeciesRequirement
+      species: [SuperMutant, Nightkin]
+  items: [ClothingSupersizeVol1SteelChainsHeavy]
+
+- type: loadout
+  id: MisfitsLoadoutSupersizeVol1BoneNecklace
+  category: Neck
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterSpeciesRequirement
+      species: [SuperMutant, Nightkin]
+  items: [ClothingSupersizeVol1BoneNecklace]
+
+- type: loadout
+  id: MisfitsLoadoutSupersizeVol1ScrapNecklace
+  category: Neck
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterSpeciesRequirement
+      species: [SuperMutant, Nightkin]
+  items: [ClothingSupersizeVol1ScrapNecklace]
+
+- type: loadout
+  id: MisfitsLoadoutSupersizeVol1PearlNecklace
+  category: Neck
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterSpeciesRequirement
+      species: [SuperMutant, Nightkin]
+  items: [ClothingSupersizeVol1PearlNecklace]
+
+- type: loadout
+  id: MisfitsLoadoutSupersizeVol1FevricBloomNecklace
+  category: Neck
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterSpeciesRequirement
+      species: [SuperMutant, Nightkin]
+  items: [ClothingSupersizeVol1FevricBloomNecklace]
+
+- type: loadout
+  id: MisfitsLoadoutSupersizeVol1MutantDaisyNecklace
+  category: Neck
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterSpeciesRequirement
+      species: [SuperMutant, Nightkin]
+  items: [ClothingSupersizeVol1MutantDaisyNecklace]
+
+- type: loadout
+  id: MisfitsLoadoutSupersizeVol1RoseAndThornNecklace
+  category: Neck
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterSpeciesRequirement
+      species: [SuperMutant, Nightkin]
+  items: [ClothingSupersizeVol1RoseAndThornNecklace]

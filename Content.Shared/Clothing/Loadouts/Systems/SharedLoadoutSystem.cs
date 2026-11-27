@@ -1,4 +1,5 @@
 using System.Linq;
+using Content.Shared._Misfits.Clothing.Loadouts; // #Misfits Add - one pick per wear slot
 using Content.Shared._Misfits.Special;
 using Content.Shared._Misfits.Supporter; // #Cythisiax Add - Patreon supporter loadouts
 using Content.Shared._NC.Sponsor; // Forge-Change
@@ -33,6 +34,7 @@ public sealed class SharedLoadoutSystem : EntitySystem
     [Dependency] private readonly ILogManager _log = default!;
     [Dependency] private readonly ISharedSponsorManager _sponsorManager = default!; // Forge-Change
     [Dependency] private readonly ISharedSupporterManager _supporterManager = default!; // #Cythisiax Add - Patreon supporter loadouts
+    [Dependency] private readonly IComponentFactory _componentFactory = default!; // #Misfits Add - one pick per wear slot
 
     private ISawmill _sawmill = default!;
 
@@ -98,6 +100,9 @@ public sealed class SharedLoadoutSystem : EntitySystem
         var remainingPoints = Math.Max(0, _configuration.GetCVar(CCVars.GameLoadoutsPoints)
             + SharedSpecialSystem.GetCharismaLoadoutPointModifier(SpecialProfile.EnsureValid(profile.Special).Charisma));
 
+        var takenWearSlots = SlotFlags.NONE; // #Misfits Add - one pick per wear slot
+        var takenTabGroups = new HashSet<int>(); // one pick per Belt and Bags tab
+
         foreach (var loadout in profile.LoadoutPreferences)
         {
             if (!loadout.Selected)
@@ -121,16 +126,28 @@ public sealed class SharedLoadoutSystem : EntitySystem
                 }
             }
 
+            // #Misfits Change - checked as if this pick had swapped out its rivals: two saved picks in a one-item
+            // group each saw the other as over the limit, so neither was worn.
             if (!_characterRequirements.CheckRequirementsValid(
-                loadoutProto.Requirements, job, profile, playTimes, whitelisted, loadoutProto,
+                loadoutProto.Requirements, job, LoadoutWearSlots.DeselectClashing(profile, loadoutProto.ID, _prototype, _componentFactory, out _), playTimes, whitelisted, loadoutProto,
                 EntityManager, _prototype, _configuration, _sponsorManager, // Forge-Change
                 out _))
+                continue;
+
+            // #Misfits Add - one pick per wear slot: a pick for a slot another pick already took is
+            // skipped and not charged (an edited profile, or one saved before the lobby enforced it).
+            var wearSlots = LoadoutWearSlots.Of(loadoutProto, _prototype, _componentFactory);
+            var tabGroup = LoadoutWearSlots.TabGroup(loadoutProto);
+            if ((wearSlots & takenWearSlots) != 0 || tabGroup >= 0 && takenTabGroups.Contains(tabGroup))
                 continue;
 
             if (loadoutProto.Cost > remainingPoints)
                 continue;
 
             remainingPoints -= loadoutProto.Cost;
+            takenWearSlots |= wearSlots; // #Misfits Add
+            if (tabGroup >= 0) // #Misfits Add
+                takenTabGroups.Add(tabGroup);
 
             // Spawn the loadout items
             var spawned = EntityManager.SpawnEntities(
@@ -156,19 +173,39 @@ public sealed class SharedLoadoutSystem : EntitySystem
                     && _inventory.TryGetSlots(uid, out var slotDefinitions))
                 {
                     var deleted = false;
+                    var tabSlot = LoadoutWearSlots.TabSlot(loadoutProto); // #Misfits Add
                     foreach (var curSlot in slotDefinitions)
                     {
                         // If the loadout can't equip here or we've already deleted an item from this slot, skip it
                         if (!clothingComp.Slots.HasFlag(curSlot.SlotFlags) || deleted)
                             continue;
 
+                        // #Misfits Add - a Belt or Bags tab pick takes its tab's slot and no other. The job's item
+                        // there is carried instead (the server stashes it in worn storage or a hand), never deleted,
+                        // so a job belt or bag keeps its contents.
+                        if (tabSlot != SlotFlags.NONE)
+                        {
+                            if ((curSlot.SlotFlags & tabSlot) == 0)
+                                continue;
+
+                            slot = curSlot.Name;
+                            if (_inventory.TryGetSlotEntity(uid, curSlot.Name, out var jobItem)
+                                && !spawned.Contains(jobItem.Value)
+                                && _inventory.TryUnequip(uid, curSlot.Name, out var removed, silent: true, force: true))
+                                failedLoadouts.Add(removed.Value);
+                            break;
+                        }
+
                         slot = curSlot.Name;
 
                         // If the loadout is exclusive delete the equipped item
-                        if (loadoutProto.Exclusive)
+                        // #Misfits Change - a wear-slot pick always replaces the job's item there
+                        if (loadoutProto.Exclusive || (curSlot.SlotFlags & LoadoutWearSlots.Worn) != 0)
                         {
                             // Get the item in the slot
-                            if (!_inventory.TryGetSlotEntity(uid, curSlot.Name, out var slotItem))
+                            // #Misfits Change - never delete an item this same loadout just equipped
+                            if (!_inventory.TryGetSlotEntity(uid, curSlot.Name, out var slotItem)
+                                || spawned.Contains(slotItem.Value))
                                 continue;
 
                             EntityManager.DeleteEntity(slotItem.Value);

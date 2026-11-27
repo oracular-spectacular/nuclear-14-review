@@ -150,8 +150,8 @@
 - type: entity
   parent: ClothingShoesBase
   id: ClothingSuperMutantGladiatorBoots
-  name: Samnis Boots
-  description: Arena boots made to outlast you, make them outlast your opponent first.
+  name: supermutant samnis boots
+  description: "Arena boots built for long fights on hard ground."
   components:
   - type: Sprite
     sprite: _Misfits/Clothing/SuperMutant/gladiator_boots.rsi
@@ -165,8 +165,8 @@
 - type: entity
   parent: ClothingHeadBase
   id: ClothingSuperMutantGladiatorHelmet
-  name: Samnis Helmet
-  description: A brutal steel helm forged for the star of the arena, meant to take direct hits to the head and keep the fight from ending too fast. Give the people a good show, in both the fight pit and the battlefield.
+  name: supermutant samnis helmet
+  description: "A steel helm worn by fighters in the Samnis arena."
   components:
   - type: Sprite
     sprite: _Misfits/Clothing/SuperMutant/gladiator_helmet.rsi
@@ -275,8 +275,8 @@
 - type: entity
   parent: ClothingShoesBase
   id: ClothingSuperMutantLeatherBoots
-  name: Great Leather Boots
-  description: These boots were made for walking, and they'll walk right over anyone who stands in your way.
+  name: supermutant leather boots
+  description: "A pair of sturdy leather boots."
   components:
   - type: Sprite
     sprite: _Misfits/Clothing/SuperMutant/leatherboots.rsi
@@ -424,13 +424,13 @@
 - type: entity
   parent: ClothingNeckBase
   id: ClothingSuperMutantNeckTrinket
-  name: Large Skull Necklace
-  description: Various skulls threaded through a rope necklace, they clatter hauntingly with each step taken.
+  name: supermutant large skull necklace
+  description: Small skulls strung on a length of rope.
   components:
   - type: Sprite
-    sprite: _Misfits/Clothing/SuperMutant/supermutant_neck_trinket.rsi
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/supermutant_neck_trinket.rsi
   - type: Clothing
-    sprite: _Misfits/Clothing/SuperMutant/supermutant_neck_trinket.rsi
+    sprite: _Misfits/Clothing/SuperMutant/Vol1/supermutant_neck_trinket.rsi
   - type: Tag
     tags:
     - SuperMutantWearable
@@ -680,8 +680,8 @@
 - type: entity
   parent: ClothingShoesBase
   id: ClothingSuperMutantScavengedBoots
-  name: Super T-45 Armor Boots
-  description: Boots salvaged from a ruined T-45 Power Armor suit, they aren't very protective anymore but they'll still keep your feet clear of broken glass and rusty nails.
+  name: supermutant scavenged t-45 boots
+  description: "Cast-off T-45 boots stripped down and refitted."
   components:
   - type: Sprite
     sprite: _Misfits/Clothing/SuperMutant/scavenged_boots.rsi

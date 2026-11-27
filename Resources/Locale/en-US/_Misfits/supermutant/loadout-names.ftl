@@ -1,14 +1,14 @@
 loadout-name-MisfitsLoadoutSuperMutantGladiatorLoincloth = supermutant gladiator loincloth
 loadout-name-MisfitsLoadoutSuperMutantGladiatorArmor = supermutant gladiator armor
-loadout-name-MisfitsLoadoutSuperMutantGladiatorBoots = supermutant gladiator boots
-loadout-name-MisfitsLoadoutSuperMutantGladiatorHelmet = supermutant gladiator helmet
+loadout-name-MisfitsLoadoutSuperMutantGladiatorBoots = supermutant samnis boots
+loadout-name-MisfitsLoadoutSuperMutantGladiatorHelmet = supermutant samnis helmet
 loadout-name-MisfitsLoadoutSuperMutantRangerArmor = supermutant ranger duster
 loadout-name-MisfitsLoadoutSuperMutantTrooperArmor = supermutant trooper armor
 loadout-name-MisfitsLoadoutSuperMutantOutfitC = supermutant battle wrap
 loadout-name-MisfitsLoadoutSuperMutantVaultSuit = supermutant vault suit
 loadout-name-MisfitsLoadoutSuperMutantTribalLoincloth = supermutant tribal loincloth
 loadout-name-MisfitsLoadoutSuperMutantNeckGuard = supermutant neck guard
-loadout-name-MisfitsLoadoutSuperMutantNeckTrinket = supermutant skull necklace
+loadout-name-MisfitsLoadoutSuperMutantNeckTrinket = supermutant large skull necklace
 loadout-name-MisfitsLoadoutSuperMutantNeckCapeTribal = supermutant tribal neck cape
 loadout-name-ClothingSuperMutantSkullHelmetTribal = super mutant muffolo skull
 loadout-name-ClothingSuperMutantTribalGloves = supermutant tribal gloves
@@ -24,6 +24,6 @@ loadout-name-MisfitsLoadoutSuperMutantRangerGasmaskAlt = supermutant ranger gasm
 
 # Misfits Add - Scavenged super mutant loadout names
 loadout-name-MisfitsLoadoutSuperMutantScavengedGloves = super mutant scavenged gloves
-loadout-name-MisfitsLoadoutSuperMutantScavengedBoots = super mutant scavenged boots
+loadout-name-MisfitsLoadoutSuperMutantScavengedBoots = supermutant scavenged t-45 boots
 loadout-name-MisfitsLoadoutSuperMutantScavengedArmor = super mutant scavenged armor
 loadout-name-MisfitsLoadoutSuperMutantScavengedHelmet = super mutant scavenged helmet
