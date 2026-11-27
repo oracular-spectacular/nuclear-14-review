@@ -10,6 +10,7 @@
   whitelistRequired: true # #Misfits Change
   restrictedCustomization: true # #Misfits Change
   allowedLoadoutCategories: # #Misfits Change
+  - Roles
   - Weapons
   - Bags
   - Backpacks
@@ -71,7 +72,6 @@
   sprites:
     Head: MobSuperMutantHead
     Chest: MobSuperMutantTorso
-    Eyes: MobSuperMutantEyes
     LArm: MobSuperMutantLArm
     RArm: MobSuperMutantRArm
     LHand: MobSuperMutantLHand
@@ -198,10 +198,3 @@
   baseSprite:
     sprite: _Misfits/Mobs/Species/SuperMutant/parts.rsi
     state: r_foot
-
-# 96x96 eye face, drawn at 1/3 scale on the Eyes layer of the super mutant and nightkin mobs. Greyscale, so eye colour tints it.
-- type: humanoidBaseSprite
-  id: MobSuperMutantEyes
-  baseSprite:
-    sprite: _Misfits/Mobs/Customization/SuperMutant/eyes_96.rsi
-    state: neutral
