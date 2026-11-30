@@ -725,3 +725,339 @@
     tags:
     - SuperMutantWearable
 
+# --- Work clothes and cowboy hats ---
+- type: entity
+  parent: UnsensoredClothingUniformBase
+  id: ClothingSuperMutantDungareesDenimBaggy
+  name: supermutant baggy denim dungarees
+  description: A baggy pair of denim dungarees with loose legs and patched seams, leaving plenty of room for hard work. Sized for a super mutant.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/dungarees_denim_baggy.rsi
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/dungarees_denim_baggy.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+
+- type: entity
+  parent: UnsensoredClothingUniformBase
+  id: ClothingSuperMutantDungareesDenimOneStrap
+  name: supermutant denim dungarees, one strap down
+  description: Worn denim dungarees with a strap hanging loose, dressed for work with a little room left for indifference. Sized for a super mutant.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/dungarees_denim_one_strap_down.rsi
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/dungarees_denim_one_strap_down.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+
+- type: entity
+  parent: UnsensoredClothingUniformBase
+  id: ClothingSuperMutantDungareesDarkBlue
+  name: supermutant dark blue dungarees
+  description: Dark blue dungarees with broad shoulder straps and worn knees, carrying the dust of unfinished work. Sized for a super mutant.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/dungarees_dark_blue.rsi
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/dungarees_dark_blue.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+
+- type: entity
+  parent: UnsensoredClothingUniformBase
+  id: ClothingSuperMutantDungareesHickoryStripe
+  name: supermutant hickory stripe dungarees
+  description: Hickory stripe dungarees with stout straps and worn knees, carrying on a working tradition long after the factories went quiet. Sized for a super mutant.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/dungarees_hickory_stripe.rsi
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/dungarees_hickory_stripe.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+
+- type: entity
+  parent: UnsensoredClothingUniformBase
+  id: ClothingSuperMutantDungareesBrownDuck
+  name: supermutant brown duck dungarees
+  description: Brown duck cloth dungarees with heavy seams and broad straps, made for work that doesn't end at sundown. Sized for a super mutant.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/dungarees_brown_duck.rsi
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/dungarees_brown_duck.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+
+- type: entity
+  parent: UnsensoredClothingUniformBase
+  id: ClothingSuperMutantDungareesRed
+  name: supermutant red dungarees
+  description: A pair of red dungarees with a broad bib and stout straps, their faded cloth still hard to overlook. Sized for a super mutant.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/dungarees_red.rsi
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/dungarees_red.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+
+- type: entity
+  parent: UnsensoredClothingUniformBase
+  id: ClothingSuperMutantDungareesBlack
+  name: supermutant black dungarees
+  description: Plain black dungarees, faded at the knees and cut wide enough for a super mutant.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/dungarees_black.rsi
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/dungarees_black.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+
+- type: entity
+  parent: UnsensoredClothingUniformBase
+  id: ClothingSuperMutantMissionaryOutfit
+  name: supermutant missionary outfit
+  description: A missionary's outfit of plain shirt and sturdy trousers, patched for long walks between settlements. Sized for a super mutant.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/missionary_outfit.rsi
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/missionary_outfit.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+
+- type: entity
+  parent: ClothingHeadBase
+  id: ClothingSuperMutantCowboyHatBlack
+  name: supermutant black cowboy hat
+  description: A black cowboy hat with a broad brim and weathered crown, made for long days under a merciless sun. Sized for a super mutant.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/cowboy_hat_black.rsi
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/cowboy_hat_black.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+
+- type: entity
+  parent: ClothingHeadBase
+  id: ClothingSuperMutantCowboyHatBrown
+  name: supermutant brown cowboy hat
+  description: A brown cowboy hat with a broad, weathered brim, keeping a little shade for the next long walk. Sized for a super mutant.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/cowboy_hat_brown.rsi
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/cowboy_hat_brown.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+
+- type: entity
+  parent: ClothingOuterBase
+  id: ClothingSuperMutantVaultCmoThreeQuarterWeathered
+  name: supermutant vault 13 CMO greatcoat
+  description: A faded three-quarter greatcoat with a yellow wrap-front trim, a medical cross on the chest and a 13 on the back, worn soft by years of use. Sized for a super mutant.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/vault_13_cmo_three_quarter_weathered.rsi
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/vault_13_cmo_three_quarter_weathered.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+
+- type: entity
+  parent: ClothingOuterBase
+  id: ClothingSuperMutantVaultThreeQuarterWeathered
+  name: supermutant vault greatcoat
+  description: A faded three-quarter greatcoat with a yellow wrap-front trim, worn soft by years of use. Sized for a super mutant.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/vault_three_quarter_weathered.rsi
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/vault_three_quarter_weathered.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+
+- type: entity
+  parent: ClothingOuterBase
+  id: ClothingSuperMutantVault14GreatcoatWeathered
+  name: supermutant vault 14 greatcoat
+  description: A long faded greatcoat with a yellow wrap-front trim and a 14 on the back, worn soft by years of use. Sized for a super mutant.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/vault_14_greatcoat_weathered.rsi
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/vault_14_greatcoat_weathered.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+
+- type: entity
+  parent: UnsensoredClothingUniformBase
+  id: ClothingSuperMutantVaultSuitWeathered
+  name: supermutant weathered vault suit
+  description: A faded blue vault jumpsuit with yellow trim, worn soft by years of use. Sized for a super mutant.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/vault_suit_weathered.rsi
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/vault_suit_weathered.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+
+- type: entity
+  parent: UnsensoredClothingUniformBase
+  id: ClothingSuperMutantVaultSuit13Weathered
+  name: supermutant vault 13 suit
+  description: A faded blue vault jumpsuit with yellow trim and a 13 on the back, worn soft by years of use. Sized for a super mutant.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/vault_suit_13_weathered.rsi
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/vault_suit_13_weathered.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+
+- type: entity
+  parent: UnsensoredClothingUniformBase
+  id: ClothingSuperMutantVaultSuit14Weathered
+  name: supermutant vault 14 suit
+  description: A faded blue vault jumpsuit with yellow trim and a 14 on the back, worn soft by years of use. Sized for a super mutant.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/vault_suit_14_weathered.rsi
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/vault_suit_14_weathered.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSuperMutantCombatBoots
+  name: supermutant combat boots
+  description: Heavy military combat boots with thick soles and steel toes. Sized for a super mutant.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/combat_boots.rsi
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/combat_boots.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+
+- type: entity
+  parent: ClothingShoesBase
+  id: ClothingSuperMutantCombatBootsMk2
+  name: supermutant combat boots mk2
+  description: Reinforced mark II combat boots with armored shins and heavy treads. Sized for a super mutant.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/combat_boots_mk2.rsi
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/combat_boots_mk2.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+
+- type: entity
+  parent: ClothingOuterBase
+  id: ClothingSuperMutantTribalWarriorArmor
+  name: supermutant tribal warrior armor
+  description: Armour of hide, bone and scrap plates, lashed together for a tribal warrior. Sized for a super mutant.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/tribal_warrior_armour.rsi
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/tribal_warrior_armour.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+
+- type: entity
+  parent: ClothingOuterBase
+  id: ClothingSuperMutantTribalChieftainArmor
+  name: supermutant tribal chieftain armor
+  description: Armour of hide and bone, hung with the trophies that mark a tribal chieftain. Sized for a super mutant.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/tribal_chieftain_armour.rsi
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/tribal_chieftain_armour.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+
+- type: entity
+  parent: UnsensoredClothingUniformBase
+  id: ClothingSuperMutantIntendantRobe
+  name: supermutant intendant robe
+  description: An intendant's robe, worn by those who keep the Gardeners' order. Sized for a super mutant.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/intendant_robe.rsi
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/intendant_robe.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+
+- type: entity
+  parent: ClothingOuterBase
+  id: ClothingSuperMutantIntendantArmor
+  name: supermutant intendant armor
+  description: An intendant's armor, worn over the robe when order must be kept by force. Sized for a super mutant.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/intendant_armour.rsi
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/intendant_armour.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+
+- type: entity
+  parent: UnsensoredClothingUniformBase
+  id: ClothingSuperMutantCaretakerRobe
+  name: supermutant caretaker robe
+  description: A caretaker's robe, worn by those who tend the Gardeners' grounds. Sized for a super mutant.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/caretaker_robe.rsi
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/caretaker_robe.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+
+- type: entity
+  parent: ClothingOuterBase
+  id: ClothingSuperMutantCaretakerArmor
+  name: supermutant caretaker armor
+  description: A caretaker's armor, worn over the robe for work beyond the walls. Sized for a super mutant.
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/SuperMutant/caretaker_armour.rsi
+  - type: Clothing
+    sprite: _Misfits/Clothing/SuperMutant/caretaker_armour.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable

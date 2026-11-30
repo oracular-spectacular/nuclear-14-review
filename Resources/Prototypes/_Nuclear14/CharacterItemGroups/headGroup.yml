@@ -165,3 +165,10 @@
       id: MisfitsLoadoutHeadKhanFurHelmet
     - type: loadout
       id: MisfitsLoadoutHeadKhanFullHelmet
+    - type: loadout # #Misfits Add - Gardener clothing
+      id: MisfitsLoadoutSuperMutantHeadGardenerFlowerCrown
+    - type: loadout # #Misfits Add - Gardener clothing
+      id: MisfitsLoadoutSuperMutantHeadGardenerLeafCrown
+    # #Misfits Add - Gardener clothing
+    - type: loadout
+      id: MisfitsLoadoutSuperMutantHeadGardenerFoilCrown

@@ -1,0 +1,648 @@
+# #Misfits Add - Free lobby picks for the Gardener clothing, one per slot through the upstream item groups.
+
+- type: loadout
+  id: MisfitsLoadoutOuterGardenerBrownShaded
+  category: Outer
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: N14LoadoutOuter
+    - !type:CharacterSpeciesRequirement
+      inverted: true
+      species:
+        - SuperMutant
+        - Nightkin
+  items:
+    - MisfitsClothingOuterGardenerBrownShaded
+
+- type: loadout
+  id: MisfitsLoadoutSuperMutantOuterGardenerBrownShaded
+  category: Outer
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: N14LoadoutOuter
+    - !type:CharacterSpeciesRequirement
+      species:
+        - SuperMutant
+        - Nightkin
+  items:
+    - MisfitsClothingSuperMutantOuterGardenerBrownShaded
+
+- type: loadout
+  id: MisfitsLoadoutOuterGardenerBuddhistRedWhite
+  category: Outer
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: N14LoadoutOuter
+    - !type:CharacterSpeciesRequirement
+      inverted: true
+      species:
+        - SuperMutant
+        - Nightkin
+  items:
+    - MisfitsClothingOuterGardenerBuddhistRedWhite
+
+- type: loadout
+  id: MisfitsLoadoutSuperMutantOuterGardenerBuddhistRedWhite
+  category: Outer
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: N14LoadoutOuter
+    - !type:CharacterSpeciesRequirement
+      species:
+        - SuperMutant
+        - Nightkin
+  items:
+    - MisfitsClothingSuperMutantOuterGardenerBuddhistRedWhite
+
+- type: loadout
+  id: MisfitsLoadoutOuterGardenerBuddhistSaffron
+  category: Outer
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: N14LoadoutOuter
+    - !type:CharacterSpeciesRequirement
+      inverted: true
+      species:
+        - SuperMutant
+        - Nightkin
+  items:
+    - MisfitsClothingOuterGardenerBuddhistSaffron
+
+- type: loadout
+  id: MisfitsLoadoutSuperMutantOuterGardenerBuddhistSaffron
+  category: Outer
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: N14LoadoutOuter
+    - !type:CharacterSpeciesRequirement
+      species:
+        - SuperMutant
+        - Nightkin
+  items:
+    - MisfitsClothingSuperMutantOuterGardenerBuddhistSaffron
+
+- type: loadout
+  id: MisfitsLoadoutOuterGardenerEastern
+  category: Outer
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: N14LoadoutOuter
+    - !type:CharacterSpeciesRequirement
+      inverted: true
+      species:
+        - SuperMutant
+        - Nightkin
+  items:
+    - MisfitsClothingOuterGardenerEastern
+
+- type: loadout
+  id: MisfitsLoadoutSuperMutantOuterGardenerEastern
+  category: Outer
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: N14LoadoutOuter
+    - !type:CharacterSpeciesRequirement
+      species:
+        - SuperMutant
+        - Nightkin
+  items:
+    - MisfitsClothingSuperMutantOuterGardenerEastern
+
+- type: loadout
+  id: MisfitsLoadoutOuterGardenerBuckskin
+  category: Outer
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: N14LoadoutOuter
+    - !type:CharacterSpeciesRequirement
+      inverted: true
+      species:
+        - SuperMutant
+        - Nightkin
+  items:
+    - MisfitsClothingOuterGardenerBuckskin
+
+- type: loadout
+  id: MisfitsLoadoutSuperMutantOuterGardenerBuckskin
+  category: Outer
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: N14LoadoutOuter
+    - !type:CharacterSpeciesRequirement
+      species:
+        - SuperMutant
+        - Nightkin
+  items:
+    - MisfitsClothingSuperMutantOuterGardenerBuckskin
+
+- type: loadout
+  id: MisfitsLoadoutOuterGardenerDappledBlueGreen
+  category: Outer
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: N14LoadoutOuter
+    - !type:CharacterSpeciesRequirement
+      inverted: true
+      species:
+        - SuperMutant
+        - Nightkin
+  items:
+    - MisfitsClothingOuterGardenerDappledBlueGreen
+
+- type: loadout
+  id: MisfitsLoadoutSuperMutantOuterGardenerDappledBlueGreen
+  category: Outer
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: N14LoadoutOuter
+    - !type:CharacterSpeciesRequirement
+      species:
+        - SuperMutant
+        - Nightkin
+  items:
+    - MisfitsClothingSuperMutantOuterGardenerDappledBlueGreen
+
+- type: loadout
+  id: MisfitsLoadoutOuterGardenerDappledGreenBlue
+  category: Outer
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: N14LoadoutOuter
+    - !type:CharacterSpeciesRequirement
+      inverted: true
+      species:
+        - SuperMutant
+        - Nightkin
+  items:
+    - MisfitsClothingOuterGardenerDappledGreenBlue
+
+- type: loadout
+  id: MisfitsLoadoutSuperMutantOuterGardenerDappledGreenBlue
+  category: Outer
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: N14LoadoutOuter
+    - !type:CharacterSpeciesRequirement
+      species:
+        - SuperMutant
+        - Nightkin
+  items:
+    - MisfitsClothingSuperMutantOuterGardenerDappledGreenBlue
+
+- type: loadout
+  id: MisfitsLoadoutSuperMutantOuterGardenerLinen
+  category: Outer
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: N14LoadoutOuter
+    - !type:CharacterSpeciesRequirement
+      species:
+        - SuperMutant
+        - Nightkin
+  items:
+    - MisfitsClothingSuperMutantOuterGardenerLinen
+
+- type: loadout
+  id: MisfitsLoadoutOuterGardenerLinenEmbroidered
+  category: Outer
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: N14LoadoutOuter
+    - !type:CharacterSpeciesRequirement
+      inverted: true
+      species:
+        - SuperMutant
+        - Nightkin
+  items:
+    - MisfitsClothingOuterGardenerLinenEmbroidered
+
+- type: loadout
+  id: MisfitsLoadoutSuperMutantOuterGardenerLinenEmbroidered
+  category: Outer
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: N14LoadoutOuter
+    - !type:CharacterSpeciesRequirement
+      species:
+        - SuperMutant
+        - Nightkin
+  items:
+    - MisfitsClothingSuperMutantOuterGardenerLinenEmbroidered
+
+- type: loadout
+  id: MisfitsLoadoutOuterGardenerLinenShaded
+  category: Outer
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: N14LoadoutOuter
+    - !type:CharacterSpeciesRequirement
+      inverted: true
+      species:
+        - SuperMutant
+        - Nightkin
+  items:
+    - MisfitsClothingOuterGardenerLinenShaded
+
+- type: loadout
+  id: MisfitsLoadoutSuperMutantOuterGardenerLinenShaded
+  category: Outer
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: N14LoadoutOuter
+    - !type:CharacterSpeciesRequirement
+      species:
+        - SuperMutant
+        - Nightkin
+  items:
+    - MisfitsClothingSuperMutantOuterGardenerLinenShaded
+
+- type: loadout
+  id: MisfitsLoadoutSuperMutantOuterGardenerMoss
+  category: Outer
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: N14LoadoutOuter
+    - !type:CharacterSpeciesRequirement
+      species:
+        - SuperMutant
+        - Nightkin
+  items:
+    - MisfitsClothingSuperMutantOuterGardenerMoss
+
+- type: loadout
+  id: MisfitsLoadoutOuterGardenerMossEmbroidered
+  category: Outer
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: N14LoadoutOuter
+    - !type:CharacterSpeciesRequirement
+      inverted: true
+      species:
+        - SuperMutant
+        - Nightkin
+  items:
+    - MisfitsClothingOuterGardenerMossEmbroidered
+
+- type: loadout
+  id: MisfitsLoadoutSuperMutantOuterGardenerMossEmbroidered
+  category: Outer
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: N14LoadoutOuter
+    - !type:CharacterSpeciesRequirement
+      species:
+        - SuperMutant
+        - Nightkin
+  items:
+    - MisfitsClothingSuperMutantOuterGardenerMossEmbroidered
+
+- type: loadout
+  id: MisfitsLoadoutSuperMutantOuterGardenerMossThreaded
+  category: Outer
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: N14LoadoutOuter
+    - !type:CharacterSpeciesRequirement
+      species:
+        - SuperMutant
+        - Nightkin
+  items:
+    - MisfitsClothingSuperMutantOuterGardenerMossThreaded
+
+- type: loadout
+  id: MisfitsLoadoutOuterGardenerTeal
+  category: Outer
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: N14LoadoutOuter
+    - !type:CharacterSpeciesRequirement
+      inverted: true
+      species:
+        - SuperMutant
+        - Nightkin
+  items:
+    - MisfitsClothingOuterGardenerTeal
+
+- type: loadout
+  id: MisfitsLoadoutSuperMutantOuterGardenerTeal
+  category: Outer
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: N14LoadoutOuter
+    - !type:CharacterSpeciesRequirement
+      species:
+        - SuperMutant
+        - Nightkin
+  items:
+    - MisfitsClothingSuperMutantOuterGardenerTeal
+
+- type: loadout
+  id: MisfitsLoadoutOuterGardenerWhiteFloral
+  category: Outer
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: N14LoadoutOuter
+    - !type:CharacterSpeciesRequirement
+      inverted: true
+      species:
+        - SuperMutant
+        - Nightkin
+  items:
+    - MisfitsClothingOuterGardenerWhiteFloral
+
+- type: loadout
+  id: MisfitsLoadoutSuperMutantOuterGardenerWhiteFloral
+  category: Outer
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: N14LoadoutOuter
+    - !type:CharacterSpeciesRequirement
+      species:
+        - SuperMutant
+        - Nightkin
+  items:
+    - MisfitsClothingSuperMutantOuterGardenerWhiteFloral
+
+- type: loadout
+  id: MisfitsLoadoutSuperMutantOuterGardenerHigh
+  category: Outer
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: N14LoadoutOuter
+    - !type:CharacterSpeciesRequirement
+      species:
+        - SuperMutant
+        - Nightkin
+  items:
+    - MisfitsClothingSuperMutantOuterGardenerHigh
+
+- type: loadout
+  id: MisfitsLoadoutOuterGardenerHighMoss
+  category: Outer
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: N14LoadoutOuter
+    - !type:CharacterSpeciesRequirement
+      inverted: true
+      species:
+        - SuperMutant
+        - Nightkin
+  items:
+    - MisfitsClothingOuterGardenerHighMoss
+
+- type: loadout
+  id: MisfitsLoadoutSuperMutantOuterGardenerHighMoss
+  category: Outer
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: N14LoadoutOuter
+    - !type:CharacterSpeciesRequirement
+      species:
+        - SuperMutant
+        - Nightkin
+  items:
+    - MisfitsClothingSuperMutantOuterGardenerHighMoss
+
+- type: loadout
+  id: MisfitsLoadoutSuperMutantOuterGardenerHighThreaded
+  category: Outer
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: N14LoadoutOuter
+    - !type:CharacterSpeciesRequirement
+      species:
+        - SuperMutant
+        - Nightkin
+  items:
+    - MisfitsClothingSuperMutantOuterGardenerHighThreaded
+
+- type: loadout
+  id: MisfitsLoadoutOuterGardenerWhiteShaded
+  category: Outer
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: N14LoadoutOuter
+    - !type:CharacterSpeciesRequirement
+      inverted: true
+      species:
+        - SuperMutant
+        - Nightkin
+  items:
+    - MisfitsClothingOuterGardenerWhiteShaded
+
+- type: loadout
+  id: MisfitsLoadoutSuperMutantOuterGardenerWhiteShaded
+  category: Outer
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: N14LoadoutOuter
+    - !type:CharacterSpeciesRequirement
+      species:
+        - SuperMutant
+        - Nightkin
+  items:
+    - MisfitsClothingSuperMutantOuterGardenerWhiteShaded
+
+- type: loadout
+  id: MisfitsLoadoutNeckGardenerFevricBloom
+  category: Neck
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: N14LoadoutNeck
+    - !type:CharacterSpeciesRequirement
+      inverted: true
+      species:
+        - SuperMutant
+        - Nightkin
+  items:
+    - MisfitsClothingNeckGardenerFevricBloom
+
+- type: loadout
+  id: MisfitsLoadoutSuperMutantNeckGardenerFevricBloom
+  category: Accessories
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: N14LoadoutNeck
+    - !type:CharacterSpeciesRequirement
+      species:
+        - SuperMutant
+        - Nightkin
+  items:
+    - MisfitsClothingSuperMutantNeckGardenerFevricBloom
+
+- type: loadout
+  id: MisfitsLoadoutNeckGardenerMutantDaisy
+  category: Neck
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: N14LoadoutNeck
+    - !type:CharacterSpeciesRequirement
+      inverted: true
+      species:
+        - SuperMutant
+        - Nightkin
+  items:
+    - MisfitsClothingNeckGardenerMutantDaisy
+
+- type: loadout
+  id: MisfitsLoadoutSuperMutantNeckGardenerMutantDaisy
+  category: Accessories
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: N14LoadoutNeck
+    - !type:CharacterSpeciesRequirement
+      species:
+        - SuperMutant
+        - Nightkin
+  items:
+    - MisfitsClothingSuperMutantNeckGardenerMutantDaisy
+
+- type: loadout
+  id: MisfitsLoadoutNeckGardenerRoseThorn
+  category: Neck
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: N14LoadoutNeck
+    - !type:CharacterSpeciesRequirement
+      inverted: true
+      species:
+        - SuperMutant
+        - Nightkin
+  items:
+    - MisfitsClothingNeckGardenerRoseThorn
+
+- type: loadout
+  id: MisfitsLoadoutSuperMutantNeckGardenerRoseThorn
+  category: Accessories
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: N14LoadoutNeck
+    - !type:CharacterSpeciesRequirement
+      species:
+        - SuperMutant
+        - Nightkin
+  items:
+    - MisfitsClothingSuperMutantNeckGardenerRoseThorn
+
+- type: loadout
+  id: MisfitsLoadoutSuperMutantHeadGardenerFlowerCrown
+  category: Head
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: N14LoadoutHead
+    - !type:CharacterSpeciesRequirement
+      species:
+        - SuperMutant
+        - Nightkin
+  items:
+    - MisfitsClothingSuperMutantHeadGardenerFlowerCrown
+
+- type: loadout
+  id: MisfitsLoadoutSuperMutantHeadGardenerLeafCrown
+  category: Head
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: N14LoadoutHead
+    - !type:CharacterSpeciesRequirement
+      species:
+        - SuperMutant
+        - Nightkin
+  items:
+    - MisfitsClothingSuperMutantHeadGardenerLeafCrown
+
+- type: loadout
+  id: MisfitsLoadoutSuperMutantHeadGardenerFoilCrown
+  category: Head
+  cost: 0
+  exclusive: true
+  requirements:
+    - !type:CharacterItemGroupRequirement
+      group: N14LoadoutHead
+    - !type:CharacterSpeciesRequirement
+      species:
+        - SuperMutant
+        - Nightkin
+  items:
+    - MisfitsClothingSuperMutantHeadGardenerFoilCrown

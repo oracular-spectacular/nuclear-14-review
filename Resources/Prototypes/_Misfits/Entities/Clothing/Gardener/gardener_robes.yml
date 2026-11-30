@@ -1,0 +1,855 @@
+# #Misfits Add - Gardener clothing: robes with hoods, necklaces and crowns, for humans and super mutants.
+
+- type: entity
+  parent: N14ClothingHeadHatHoodBlackRobe
+  id: MisfitsClothingHeadGardenerBrownShadedHood
+  name: "shaded brown robe hood"
+  description: "The matching hood for the shaded brown robe. Covers the face and the hair."
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/Gardener/Human/hood_brown_shaded.rsi
+  - type: Clothing
+    sprite: _Misfits/Clothing/Gardener/Human/hood_brown_shaded.rsi
+
+- type: entity
+  parent: N14ClothingOuterBase
+  id: MisfitsClothingOuterGardenerBrownShaded
+  name: "shaded brown robe"
+  description: "Coarse brown homespun, shaded by years of sun and dirt. It has seen a lot of hoeing."
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/Gardener/Human/robe_brown_shaded.rsi
+  - type: Clothing
+    sprite: _Misfits/Clothing/Gardener/Human/robe_brown_shaded.rsi
+  - type: ToggleableClothing
+    clothingPrototype: MisfitsClothingHeadGardenerBrownShadedHood
+    slot: head
+
+- type: entity
+  parent: N14ClothingHeadHatHoodBlackRobe
+  id: MisfitsClothingSuperMutantHeadGardenerBrownShadedHood
+  name: "shaded brown robe hood"
+  description: "The matching hood for the shaded brown robe. Covers the face and the hair."
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/Gardener/SuperMutant/hood_brown_shaded.rsi
+  - type: Clothing
+    sprite: _Misfits/Clothing/Gardener/SuperMutant/hood_brown_shaded.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+
+- type: entity
+  parent: N14ClothingOuterBase
+  id: MisfitsClothingSuperMutantOuterGardenerBrownShaded
+  name: "shaded brown robe"
+  description: "Coarse brown homespun, shaded by years of sun and dirt. It has seen a lot of hoeing."
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/Gardener/SuperMutant/robe_brown_shaded.rsi
+  - type: Clothing
+    sprite: _Misfits/Clothing/Gardener/SuperMutant/robe_brown_shaded.rsi
+  - type: ToggleableClothing
+    clothingPrototype: MisfitsClothingSuperMutantHeadGardenerBrownShadedHood
+    slot: head
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+
+- type: entity
+  parent: N14ClothingHeadHatHoodBlackRobe
+  id: MisfitsClothingHeadGardenerBuddhistRedWhiteHood
+  name: "red and white Buddhist robe hood"
+  description: "The matching hood for the red and white Buddhist robe. Covers the face and the hair."
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/Gardener/Human/hood_buddhist_red_white.rsi
+  - type: Clothing
+    sprite: _Misfits/Clothing/Gardener/Human/hood_buddhist_red_white.rsi
+
+- type: entity
+  parent: N14ClothingOuterBase
+  id: MisfitsClothingOuterGardenerBuddhistRedWhite
+  name: "red and white Buddhist robe"
+  description: "A white robe crossed by a red sash, in the style of the old monks. Somebody kept it clean through the end of the world."
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/Gardener/Human/robe_buddhist_red_white.rsi
+  - type: Clothing
+    sprite: _Misfits/Clothing/Gardener/Human/robe_buddhist_red_white.rsi
+  - type: ToggleableClothing
+    clothingPrototype: MisfitsClothingHeadGardenerBuddhistRedWhiteHood
+    slot: head
+
+- type: entity
+  parent: N14ClothingHeadHatHoodBlackRobe
+  id: MisfitsClothingSuperMutantHeadGardenerBuddhistRedWhiteHood
+  name: "red and white Buddhist robe hood"
+  description: "The matching hood for the red and white Buddhist robe. Covers the face and the hair."
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/Gardener/SuperMutant/hood_buddhist_red_white.rsi
+  - type: Clothing
+    sprite: _Misfits/Clothing/Gardener/SuperMutant/hood_buddhist_red_white.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+
+- type: entity
+  parent: N14ClothingOuterBase
+  id: MisfitsClothingSuperMutantOuterGardenerBuddhistRedWhite
+  name: "red and white Buddhist robe"
+  description: "A white robe crossed by a red sash, in the style of the old monks. Somebody kept it clean through the end of the world."
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/Gardener/SuperMutant/robe_buddhist_red_white.rsi
+  - type: Clothing
+    sprite: _Misfits/Clothing/Gardener/SuperMutant/robe_buddhist_red_white.rsi
+  - type: ToggleableClothing
+    clothingPrototype: MisfitsClothingSuperMutantHeadGardenerBuddhistRedWhiteHood
+    slot: head
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+
+- type: entity
+  parent: N14ClothingHeadHatHoodBlackRobe
+  id: MisfitsClothingHeadGardenerBuddhistSaffronHood
+  name: "saffron Buddhist robe hood"
+  description: "The matching hood for the saffron Buddhist robe. Covers the face and the hair."
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/Gardener/Human/hood_buddhist_saffron.rsi
+  - type: Clothing
+    sprite: _Misfits/Clothing/Gardener/Human/hood_buddhist_saffron.rsi
+
+- type: entity
+  parent: N14ClothingOuterBase
+  id: MisfitsClothingOuterGardenerBuddhistSaffron
+  name: "saffron Buddhist robe"
+  description: "A saffron-dyed wrap in the old monks' style. The dye came from a root nobody remembers how to grow."
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/Gardener/Human/robe_buddhist_saffron.rsi
+  - type: Clothing
+    sprite: _Misfits/Clothing/Gardener/Human/robe_buddhist_saffron.rsi
+  - type: ToggleableClothing
+    clothingPrototype: MisfitsClothingHeadGardenerBuddhistSaffronHood
+    slot: head
+
+- type: entity
+  parent: N14ClothingHeadHatHoodBlackRobe
+  id: MisfitsClothingSuperMutantHeadGardenerBuddhistSaffronHood
+  name: "saffron Buddhist robe hood"
+  description: "The matching hood for the saffron Buddhist robe. Covers the face and the hair."
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/Gardener/SuperMutant/hood_buddhist_saffron.rsi
+  - type: Clothing
+    sprite: _Misfits/Clothing/Gardener/SuperMutant/hood_buddhist_saffron.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+
+- type: entity
+  parent: N14ClothingOuterBase
+  id: MisfitsClothingSuperMutantOuterGardenerBuddhistSaffron
+  name: "saffron Buddhist robe"
+  description: "A saffron-dyed wrap in the old monks' style. The dye came from a root nobody remembers how to grow."
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/Gardener/SuperMutant/robe_buddhist_saffron.rsi
+  - type: Clothing
+    sprite: _Misfits/Clothing/Gardener/SuperMutant/robe_buddhist_saffron.rsi
+  - type: ToggleableClothing
+    clothingPrototype: MisfitsClothingSuperMutantHeadGardenerBuddhistSaffronHood
+    slot: head
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+
+- type: entity
+  parent: N14ClothingHeadHatHoodBlackRobe
+  id: MisfitsClothingHeadGardenerEasternHood
+  name: "eastern Gardener robe hood"
+  description: "The matching hood for the eastern Gardener robe. Covers the face and the hair."
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/Gardener/Human/hood_eastern.rsi
+  - type: Clothing
+    sprite: _Misfits/Clothing/Gardener/Human/hood_eastern.rsi
+
+- type: entity
+  parent: N14ClothingOuterBase
+  id: MisfitsClothingOuterGardenerEastern
+  name: "eastern Gardener robe"
+  description: "A pale robe with a green sash, cut in an old eastern style. The Gardeners say it breathes better in the heat."
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/Gardener/Human/robe_eastern.rsi
+  - type: Clothing
+    sprite: _Misfits/Clothing/Gardener/Human/robe_eastern.rsi
+  - type: ToggleableClothing
+    clothingPrototype: MisfitsClothingHeadGardenerEasternHood
+    slot: head
+
+- type: entity
+  parent: N14ClothingHeadHatHoodBlackRobe
+  id: MisfitsClothingSuperMutantHeadGardenerEasternHood
+  name: "eastern Gardener robe hood"
+  description: "The matching hood for the eastern Gardener robe. Covers the face and the hair."
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/Gardener/SuperMutant/hood_eastern.rsi
+  - type: Clothing
+    sprite: _Misfits/Clothing/Gardener/SuperMutant/hood_eastern.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+
+- type: entity
+  parent: N14ClothingOuterBase
+  id: MisfitsClothingSuperMutantOuterGardenerEastern
+  name: "eastern Gardener robe"
+  description: "A pale robe with a green sash, cut in an old eastern style. The Gardeners say it breathes better in the heat."
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/Gardener/SuperMutant/robe_eastern.rsi
+  - type: Clothing
+    sprite: _Misfits/Clothing/Gardener/SuperMutant/robe_eastern.rsi
+  - type: ToggleableClothing
+    clothingPrototype: MisfitsClothingSuperMutantHeadGardenerEasternHood
+    slot: head
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+
+- type: entity
+  parent: N14ClothingHeadHatHoodBlackRobe
+  id: MisfitsClothingHeadGardenerBuckskinHood
+  name: "fringed buckskin Gardener robe hood"
+  description: "The matching hood for the fringed buckskin Gardener robe. Covers the face and the hair."
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/Gardener/Human/hood_buckskin.rsi
+  - type: Clothing
+    sprite: _Misfits/Clothing/Gardener/Human/hood_buckskin.rsi
+
+- type: entity
+  parent: N14ClothingOuterBase
+  id: MisfitsClothingOuterGardenerBuckskin
+  name: "fringed buckskin Gardener robe"
+  description: "Buckskin cut into a robe, the hem left fringed. It smells faintly of smoke and sage."
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/Gardener/Human/robe_buckskin.rsi
+  - type: Clothing
+    sprite: _Misfits/Clothing/Gardener/Human/robe_buckskin.rsi
+  - type: ToggleableClothing
+    clothingPrototype: MisfitsClothingHeadGardenerBuckskinHood
+    slot: head
+
+- type: entity
+  parent: N14ClothingHeadHatHoodBlackRobe
+  id: MisfitsClothingSuperMutantHeadGardenerBuckskinHood
+  name: "fringed buckskin Gardener robe hood"
+  description: "The matching hood for the fringed buckskin Gardener robe. Covers the face and the hair."
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/Gardener/SuperMutant/hood_buckskin.rsi
+  - type: Clothing
+    sprite: _Misfits/Clothing/Gardener/SuperMutant/hood_buckskin.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+
+- type: entity
+  parent: N14ClothingOuterBase
+  id: MisfitsClothingSuperMutantOuterGardenerBuckskin
+  name: "fringed buckskin Gardener robe"
+  description: "Buckskin cut into a robe, the hem left fringed. It smells faintly of smoke and sage."
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/Gardener/SuperMutant/robe_buckskin.rsi
+  - type: Clothing
+    sprite: _Misfits/Clothing/Gardener/SuperMutant/robe_buckskin.rsi
+  - type: ToggleableClothing
+    clothingPrototype: MisfitsClothingSuperMutantHeadGardenerBuckskinHood
+    slot: head
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+
+- type: entity
+  parent: N14ClothingHeadHatHoodBlackRobe
+  id: MisfitsClothingHeadGardenerDappledBlueGreenHood
+  name: "dappled blue and green Gardener robe hood"
+  description: "The matching hood for the dappled blue and green Gardener robe. Covers the face and the hair."
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/Gardener/Human/hood_dappled_blue_green.rsi
+  - type: Clothing
+    sprite: _Misfits/Clothing/Gardener/Human/hood_dappled_blue_green.rsi
+
+- type: entity
+  parent: N14ClothingOuterBase
+  id: MisfitsClothingOuterGardenerDappledBlueGreen
+  name: "dappled blue and green Gardener robe"
+  description: "A robe dyed in dappled blues and greens, like light through leaves. The dye is already running at the hem."
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/Gardener/Human/robe_dappled_blue_green.rsi
+  - type: Clothing
+    sprite: _Misfits/Clothing/Gardener/Human/robe_dappled_blue_green.rsi
+  - type: ToggleableClothing
+    clothingPrototype: MisfitsClothingHeadGardenerDappledBlueGreenHood
+    slot: head
+
+- type: entity
+  parent: N14ClothingHeadHatHoodBlackRobe
+  id: MisfitsClothingSuperMutantHeadGardenerDappledBlueGreenHood
+  name: "dappled blue and green Gardener robe hood"
+  description: "The matching hood for the dappled blue and green Gardener robe. Covers the face and the hair."
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/Gardener/SuperMutant/hood_dappled_blue_green.rsi
+  - type: Clothing
+    sprite: _Misfits/Clothing/Gardener/SuperMutant/hood_dappled_blue_green.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+
+- type: entity
+  parent: N14ClothingOuterBase
+  id: MisfitsClothingSuperMutantOuterGardenerDappledBlueGreen
+  name: "dappled blue and green Gardener robe"
+  description: "A robe dyed in dappled blues and greens, like light through leaves. The dye is already running at the hem."
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/Gardener/SuperMutant/robe_dappled_blue_green.rsi
+  - type: Clothing
+    sprite: _Misfits/Clothing/Gardener/SuperMutant/robe_dappled_blue_green.rsi
+  - type: ToggleableClothing
+    clothingPrototype: MisfitsClothingSuperMutantHeadGardenerDappledBlueGreenHood
+    slot: head
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+
+- type: entity
+  parent: N14ClothingHeadHatHoodBlackRobe
+  id: MisfitsClothingHeadGardenerDappledGreenBlueHood
+  name: "dappled green and blue Gardener robe hood"
+  description: "The matching hood for the dappled green and blue Gardener robe. Covers the face and the hair."
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/Gardener/Human/hood_dappled_green_blue.rsi
+  - type: Clothing
+    sprite: _Misfits/Clothing/Gardener/Human/hood_dappled_green_blue.rsi
+
+- type: entity
+  parent: N14ClothingOuterBase
+  id: MisfitsClothingOuterGardenerDappledGreenBlue
+  name: "dappled green and blue Gardener robe"
+  description: "A robe dyed in dappled greens and blues, like sunlight on pond water. Nobody can say which colour it started as."
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/Gardener/Human/robe_dappled_green_blue.rsi
+  - type: Clothing
+    sprite: _Misfits/Clothing/Gardener/Human/robe_dappled_green_blue.rsi
+  - type: ToggleableClothing
+    clothingPrototype: MisfitsClothingHeadGardenerDappledGreenBlueHood
+    slot: head
+
+- type: entity
+  parent: N14ClothingHeadHatHoodBlackRobe
+  id: MisfitsClothingSuperMutantHeadGardenerDappledGreenBlueHood
+  name: "dappled green and blue Gardener robe hood"
+  description: "The matching hood for the dappled green and blue Gardener robe. Covers the face and the hair."
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/Gardener/SuperMutant/hood_dappled_green_blue.rsi
+  - type: Clothing
+    sprite: _Misfits/Clothing/Gardener/SuperMutant/hood_dappled_green_blue.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+
+- type: entity
+  parent: N14ClothingOuterBase
+  id: MisfitsClothingSuperMutantOuterGardenerDappledGreenBlue
+  name: "dappled green and blue Gardener robe"
+  description: "A robe dyed in dappled greens and blues, like sunlight on pond water. Nobody can say which colour it started as."
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/Gardener/SuperMutant/robe_dappled_green_blue.rsi
+  - type: Clothing
+    sprite: _Misfits/Clothing/Gardener/SuperMutant/robe_dappled_green_blue.rsi
+  - type: ToggleableClothing
+    clothingPrototype: MisfitsClothingSuperMutantHeadGardenerDappledGreenBlueHood
+    slot: head
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+
+- type: entity
+  parent: N14ClothingOuterBase
+  id: MisfitsClothingSuperMutantOuterGardenerLinen
+  name: "linen Gardener robe"
+  description: "A plain linen robe worn by the Gardeners at chapel and field alike."
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/Gardener/SuperMutant/robe_linen.rsi
+  - type: Clothing
+    sprite: _Misfits/Clothing/Gardener/SuperMutant/robe_linen.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+
+- type: entity
+  parent: N14ClothingHeadHatHoodBlackRobe
+  id: MisfitsClothingHeadGardenerLinenEmbroideredHood
+  name: "embroidered linen Gardener robe hood"
+  description: "The matching hood for the embroidered linen Gardener robe. Covers the face and the hair."
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/Gardener/Human/hood_linen_embroidered.rsi
+  - type: Clothing
+    sprite: _Misfits/Clothing/Gardener/Human/hood_linen_embroidered.rsi
+
+- type: entity
+  parent: N14ClothingOuterBase
+  id: MisfitsClothingOuterGardenerLinenEmbroidered
+  name: "embroidered linen Gardener robe"
+  description: "A linen robe with leaf and stem patterns stitched along the edges. Someone spent a winter on the needlework."
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/Gardener/Human/robe_linen_embroidered.rsi
+  - type: Clothing
+    sprite: _Misfits/Clothing/Gardener/Human/robe_linen_embroidered.rsi
+  - type: ToggleableClothing
+    clothingPrototype: MisfitsClothingHeadGardenerLinenEmbroideredHood
+    slot: head
+
+- type: entity
+  parent: N14ClothingHeadHatHoodBlackRobe
+  id: MisfitsClothingSuperMutantHeadGardenerLinenEmbroideredHood
+  name: "embroidered linen Gardener robe hood"
+  description: "The matching hood for the embroidered linen Gardener robe. Covers the face and the hair."
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/Gardener/SuperMutant/hood_linen_embroidered.rsi
+  - type: Clothing
+    sprite: _Misfits/Clothing/Gardener/SuperMutant/hood_linen_embroidered.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+
+- type: entity
+  parent: N14ClothingOuterBase
+  id: MisfitsClothingSuperMutantOuterGardenerLinenEmbroidered
+  name: "embroidered linen Gardener robe"
+  description: "A linen robe with leaf and stem patterns stitched along the edges. Someone spent a winter on the needlework."
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/Gardener/SuperMutant/robe_linen_embroidered.rsi
+  - type: Clothing
+    sprite: _Misfits/Clothing/Gardener/SuperMutant/robe_linen_embroidered.rsi
+  - type: ToggleableClothing
+    clothingPrototype: MisfitsClothingSuperMutantHeadGardenerLinenEmbroideredHood
+    slot: head
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+
+- type: entity
+  parent: N14ClothingHeadHatHoodBlackRobe
+  id: MisfitsClothingHeadGardenerLinenShadedHood
+  name: "shaded linen Gardener robe hood"
+  description: "The matching hood for the shaded linen Gardener robe. Covers the face and the hair."
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/Gardener/Human/hood_linen_shaded.rsi
+  - type: Clothing
+    sprite: _Misfits/Clothing/Gardener/Human/hood_linen_shaded.rsi
+
+- type: entity
+  parent: N14ClothingOuterBase
+  id: MisfitsClothingOuterGardenerLinenShaded
+  name: "shaded linen Gardener robe"
+  description: "A linen robe gone soft and shaded from many washings in irrigation water."
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/Gardener/Human/robe_linen_shaded.rsi
+  - type: Clothing
+    sprite: _Misfits/Clothing/Gardener/Human/robe_linen_shaded.rsi
+  - type: ToggleableClothing
+    clothingPrototype: MisfitsClothingHeadGardenerLinenShadedHood
+    slot: head
+
+- type: entity
+  parent: N14ClothingHeadHatHoodBlackRobe
+  id: MisfitsClothingSuperMutantHeadGardenerLinenShadedHood
+  name: "shaded linen Gardener robe hood"
+  description: "The matching hood for the shaded linen Gardener robe. Covers the face and the hair."
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/Gardener/SuperMutant/hood_linen_shaded.rsi
+  - type: Clothing
+    sprite: _Misfits/Clothing/Gardener/SuperMutant/hood_linen_shaded.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+
+- type: entity
+  parent: N14ClothingOuterBase
+  id: MisfitsClothingSuperMutantOuterGardenerLinenShaded
+  name: "shaded linen Gardener robe"
+  description: "A linen robe gone soft and shaded from many washings in irrigation water."
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/Gardener/SuperMutant/robe_linen_shaded.rsi
+  - type: Clothing
+    sprite: _Misfits/Clothing/Gardener/SuperMutant/robe_linen_shaded.rsi
+  - type: ToggleableClothing
+    clothingPrototype: MisfitsClothingSuperMutantHeadGardenerLinenShadedHood
+    slot: head
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+
+- type: entity
+  parent: N14ClothingOuterBase
+  id: MisfitsClothingSuperMutantOuterGardenerMoss
+  name: "moss Gardener robe"
+  description: "A robe dyed moss green, the colour of the Gardeners' faith."
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/Gardener/SuperMutant/robe_moss.rsi
+  - type: Clothing
+    sprite: _Misfits/Clothing/Gardener/SuperMutant/robe_moss.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+
+- type: entity
+  parent: N14ClothingHeadHatHoodBlackRobe
+  id: MisfitsClothingHeadGardenerMossEmbroideredHood
+  name: "embroidered moss Gardener robe hood"
+  description: "The matching hood for the embroidered moss Gardener robe. Covers the face and the hair."
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/Gardener/Human/hood_moss_embroidered.rsi
+  - type: Clothing
+    sprite: _Misfits/Clothing/Gardener/Human/hood_moss_embroidered.rsi
+
+- type: entity
+  parent: N14ClothingOuterBase
+  id: MisfitsClothingOuterGardenerMossEmbroidered
+  name: "embroidered moss Gardener robe"
+  description: "A moss green Gardener robe with vines stitched up the front. Worn by those who tend the oldest plots."
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/Gardener/Human/robe_moss_embroidered.rsi
+  - type: Clothing
+    sprite: _Misfits/Clothing/Gardener/Human/robe_moss_embroidered.rsi
+  - type: ToggleableClothing
+    clothingPrototype: MisfitsClothingHeadGardenerMossEmbroideredHood
+    slot: head
+
+- type: entity
+  parent: N14ClothingHeadHatHoodBlackRobe
+  id: MisfitsClothingSuperMutantHeadGardenerMossEmbroideredHood
+  name: "embroidered moss Gardener robe hood"
+  description: "The matching hood for the embroidered moss Gardener robe. Covers the face and the hair."
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/Gardener/SuperMutant/hood_moss_embroidered.rsi
+  - type: Clothing
+    sprite: _Misfits/Clothing/Gardener/SuperMutant/hood_moss_embroidered.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+
+- type: entity
+  parent: N14ClothingOuterBase
+  id: MisfitsClothingSuperMutantOuterGardenerMossEmbroidered
+  name: "embroidered moss Gardener robe"
+  description: "A moss green Gardener robe with vines stitched up the front. Worn by those who tend the oldest plots."
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/Gardener/SuperMutant/robe_moss_embroidered.rsi
+  - type: Clothing
+    sprite: _Misfits/Clothing/Gardener/SuperMutant/robe_moss_embroidered.rsi
+  - type: ToggleableClothing
+    clothingPrototype: MisfitsClothingSuperMutantHeadGardenerMossEmbroideredHood
+    slot: head
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+
+- type: entity
+  parent: N14ClothingOuterBase
+  id: MisfitsClothingSuperMutantOuterGardenerMossThreaded
+  name: "threaded moss Gardener robe"
+  description: "A moss green Gardener robe stitched with gold thread, earned through long service."
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/Gardener/SuperMutant/robe_moss_threaded.rsi
+  - type: Clothing
+    sprite: _Misfits/Clothing/Gardener/SuperMutant/robe_moss_threaded.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+
+- type: entity
+  parent: N14ClothingHeadHatHoodBlackRobe
+  id: MisfitsClothingHeadGardenerTealHood
+  name: "teal Gardener robe hood"
+  description: "The matching hood for the teal Gardener robe. Covers the face and the hair."
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/Gardener/Human/hood_teal.rsi
+  - type: Clothing
+    sprite: _Misfits/Clothing/Gardener/Human/hood_teal.rsi
+
+- type: entity
+  parent: N14ClothingOuterBase
+  id: MisfitsClothingOuterGardenerTeal
+  name: "teal Gardener robe"
+  description: "A teal robe, dyed with something that grew in the FEV vats. It faintly smells of ozone."
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/Gardener/Human/robe_teal.rsi
+  - type: Clothing
+    sprite: _Misfits/Clothing/Gardener/Human/robe_teal.rsi
+  - type: ToggleableClothing
+    clothingPrototype: MisfitsClothingHeadGardenerTealHood
+    slot: head
+
+- type: entity
+  parent: N14ClothingHeadHatHoodBlackRobe
+  id: MisfitsClothingSuperMutantHeadGardenerTealHood
+  name: "teal Gardener robe hood"
+  description: "The matching hood for the teal Gardener robe. Covers the face and the hair."
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/Gardener/SuperMutant/hood_teal.rsi
+  - type: Clothing
+    sprite: _Misfits/Clothing/Gardener/SuperMutant/hood_teal.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+
+- type: entity
+  parent: N14ClothingOuterBase
+  id: MisfitsClothingSuperMutantOuterGardenerTeal
+  name: "teal Gardener robe"
+  description: "A teal robe, dyed with something that grew in the FEV vats. It faintly smells of ozone."
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/Gardener/SuperMutant/robe_teal.rsi
+  - type: Clothing
+    sprite: _Misfits/Clothing/Gardener/SuperMutant/robe_teal.rsi
+  - type: ToggleableClothing
+    clothingPrototype: MisfitsClothingSuperMutantHeadGardenerTealHood
+    slot: head
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+
+- type: entity
+  parent: N14ClothingHeadHatHoodBlackRobe
+  id: MisfitsClothingHeadGardenerWhiteFloralHood
+  name: "white floral Gardener robe hood"
+  description: "The matching hood for the white floral Gardener robe. Covers the face and the hair."
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/Gardener/Human/hood_white_floral.rsi
+  - type: Clothing
+    sprite: _Misfits/Clothing/Gardener/Human/hood_white_floral.rsi
+
+- type: entity
+  parent: N14ClothingOuterBase
+  id: MisfitsClothingOuterGardenerWhiteFloral
+  name: "white floral Gardener robe"
+  description: "A white linen robe with small flowers stitched along the hem. Hard to keep clean in a garden."
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/Gardener/Human/robe_white_floral.rsi
+  - type: Clothing
+    sprite: _Misfits/Clothing/Gardener/Human/robe_white_floral.rsi
+  - type: ToggleableClothing
+    clothingPrototype: MisfitsClothingHeadGardenerWhiteFloralHood
+    slot: head
+
+- type: entity
+  parent: N14ClothingHeadHatHoodBlackRobe
+  id: MisfitsClothingSuperMutantHeadGardenerWhiteFloralHood
+  name: "white floral Gardener robe hood"
+  description: "The matching hood for the white floral Gardener robe. Covers the face and the hair."
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/Gardener/SuperMutant/hood_white_floral.rsi
+  - type: Clothing
+    sprite: _Misfits/Clothing/Gardener/SuperMutant/hood_white_floral.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+
+- type: entity
+  parent: N14ClothingOuterBase
+  id: MisfitsClothingSuperMutantOuterGardenerWhiteFloral
+  name: "white floral Gardener robe"
+  description: "A white linen robe with small flowers stitched along the hem. Hard to keep clean in a garden."
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/Gardener/SuperMutant/robe_white_floral.rsi
+  - type: Clothing
+    sprite: _Misfits/Clothing/Gardener/SuperMutant/robe_white_floral.rsi
+  - type: ToggleableClothing
+    clothingPrototype: MisfitsClothingSuperMutantHeadGardenerWhiteFloralHood
+    slot: head
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+
+- type: entity
+  parent: N14ClothingOuterBase
+  id: MisfitsClothingSuperMutantOuterGardenerHigh
+  name: "High Gardener robe"
+  description: "The robe of a High Gardener. Heavy green cloth, cut long, worn by those who answer for the whole garden."
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/Gardener/SuperMutant/robe_high.rsi
+  - type: Clothing
+    sprite: _Misfits/Clothing/Gardener/SuperMutant/robe_high.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+
+- type: entity
+  parent: N14ClothingHeadHatHoodBlackRobe
+  id: MisfitsClothingHeadGardenerHighMossHood
+  name: "moss High Gardener robe hood"
+  description: "The matching hood for the moss High Gardener robe. Covers the face and the hair."
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/Gardener/Human/hood_high_moss.rsi
+  - type: Clothing
+    sprite: _Misfits/Clothing/Gardener/Human/hood_high_moss.rsi
+
+- type: entity
+  parent: N14ClothingOuterBase
+  id: MisfitsClothingOuterGardenerHighMoss
+  name: "moss High Gardener robe"
+  description: "A moss green High Gardener robe, long and heavy. It commands respect in the rows, or at least silence."
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/Gardener/Human/robe_high_moss.rsi
+  - type: Clothing
+    sprite: _Misfits/Clothing/Gardener/Human/robe_high_moss.rsi
+  - type: ToggleableClothing
+    clothingPrototype: MisfitsClothingHeadGardenerHighMossHood
+    slot: head
+
+- type: entity
+  parent: N14ClothingHeadHatHoodBlackRobe
+  id: MisfitsClothingSuperMutantHeadGardenerHighMossHood
+  name: "moss High Gardener robe hood"
+  description: "The matching hood for the moss High Gardener robe. Covers the face and the hair."
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/Gardener/SuperMutant/hood_high_moss.rsi
+  - type: Clothing
+    sprite: _Misfits/Clothing/Gardener/SuperMutant/hood_high_moss.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+
+- type: entity
+  parent: N14ClothingOuterBase
+  id: MisfitsClothingSuperMutantOuterGardenerHighMoss
+  name: "moss High Gardener robe"
+  description: "A moss green High Gardener robe, long and heavy. It commands respect in the rows, or at least silence."
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/Gardener/SuperMutant/robe_high_moss.rsi
+  - type: Clothing
+    sprite: _Misfits/Clothing/Gardener/SuperMutant/robe_high_moss.rsi
+  - type: ToggleableClothing
+    clothingPrototype: MisfitsClothingSuperMutantHeadGardenerHighMossHood
+    slot: head
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+
+- type: entity
+  parent: N14ClothingOuterBase
+  id: MisfitsClothingSuperMutantOuterGardenerHighThreaded
+  name: "threaded High Gardener robe"
+  description: "A High Gardener robe stitched with gold thread along every seam. The thread alone could feed a family for a month."
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/Gardener/SuperMutant/robe_high_threaded.rsi
+  - type: Clothing
+    sprite: _Misfits/Clothing/Gardener/SuperMutant/robe_high_threaded.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+
+- type: entity
+  parent: N14ClothingHeadHatHoodBlackRobe
+  id: MisfitsClothingHeadGardenerWhiteShadedHood
+  name: "shaded white robe hood"
+  description: "The matching hood for the shaded white robe. Covers the face and the hair."
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/Gardener/Human/hood_white_shaded.rsi
+  - type: Clothing
+    sprite: _Misfits/Clothing/Gardener/Human/hood_white_shaded.rsi
+
+- type: entity
+  parent: N14ClothingOuterBase
+  id: MisfitsClothingOuterGardenerWhiteShaded
+  name: "shaded white robe"
+  description: "A plain white robe, shaded grey with dust and honest work."
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/Gardener/Human/robe_white_shaded.rsi
+  - type: Clothing
+    sprite: _Misfits/Clothing/Gardener/Human/robe_white_shaded.rsi
+  - type: ToggleableClothing
+    clothingPrototype: MisfitsClothingHeadGardenerWhiteShadedHood
+    slot: head
+
+- type: entity
+  parent: N14ClothingHeadHatHoodBlackRobe
+  id: MisfitsClothingSuperMutantHeadGardenerWhiteShadedHood
+  name: "shaded white robe hood"
+  description: "The matching hood for the shaded white robe. Covers the face and the hair."
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/Gardener/SuperMutant/hood_white_shaded.rsi
+  - type: Clothing
+    sprite: _Misfits/Clothing/Gardener/SuperMutant/hood_white_shaded.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+
+- type: entity
+  parent: N14ClothingOuterBase
+  id: MisfitsClothingSuperMutantOuterGardenerWhiteShaded
+  name: "shaded white robe"
+  description: "A plain white robe, shaded grey with dust and honest work."
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/Gardener/SuperMutant/robe_white_shaded.rsi
+  - type: Clothing
+    sprite: _Misfits/Clothing/Gardener/SuperMutant/robe_white_shaded.rsi
+  - type: ToggleableClothing
+    clothingPrototype: MisfitsClothingSuperMutantHeadGardenerWhiteShadedHood
+    slot: head
+  - type: Tag
+    tags:
+    - SuperMutantWearable

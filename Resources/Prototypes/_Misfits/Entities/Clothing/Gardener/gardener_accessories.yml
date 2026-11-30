@@ -1,0 +1,118 @@
+# #Misfits Add - Gardener clothing: robes with hoods, necklaces and crowns, for humans and super mutants.
+
+- type: entity
+  parent: ClothingNeckBase
+  id: MisfitsClothingNeckGardenerFevricBloom
+  name: "Fevric bloom necklace"
+  description: "A pendant of pale blue blooms grown in FEV soil. The Gardeners swear it is safe to wear."
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/Gardener/Human/necklace_fevric_bloom.rsi
+  - type: Clothing
+    sprite: _Misfits/Clothing/Gardener/Human/necklace_fevric_bloom.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: MisfitsClothingSuperMutantNeckGardenerFevricBloom
+  name: "Fevric bloom necklace"
+  description: "A pendant of pale blue blooms grown in FEV soil. The Gardeners swear it is safe to wear."
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/Gardener/SuperMutant/necklace_fevric_bloom.rsi
+  - type: Clothing
+    sprite: _Misfits/Clothing/Gardener/SuperMutant/necklace_fevric_bloom.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+
+- type: entity
+  parent: ClothingNeckBase
+  id: MisfitsClothingNeckGardenerMutantDaisy
+  name: "mutant daisy necklace"
+  description: "A string of mutant daisies, still green. Every flower has two petals too many."
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/Gardener/Human/necklace_mutant_daisy.rsi
+  - type: Clothing
+    sprite: _Misfits/Clothing/Gardener/Human/necklace_mutant_daisy.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: MisfitsClothingSuperMutantNeckGardenerMutantDaisy
+  name: "mutant daisy necklace"
+  description: "A string of mutant daisies, still green. Every flower has two petals too many."
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/Gardener/SuperMutant/necklace_mutant_daisy.rsi
+  - type: Clothing
+    sprite: _Misfits/Clothing/Gardener/SuperMutant/necklace_mutant_daisy.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+
+- type: entity
+  parent: ClothingNeckBase
+  id: MisfitsClothingNeckGardenerRoseThorn
+  name: "rose-and-thorn necklace"
+  description: "A red rose pendant bound in thorn wire. It bites back if you grab it carelessly."
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/Gardener/Human/necklace_rose_thorn.rsi
+  - type: Clothing
+    sprite: _Misfits/Clothing/Gardener/Human/necklace_rose_thorn.rsi
+
+- type: entity
+  parent: ClothingNeckBase
+  id: MisfitsClothingSuperMutantNeckGardenerRoseThorn
+  name: "rose-and-thorn necklace"
+  description: "A red rose pendant bound in thorn wire. It bites back if you grab it carelessly."
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/Gardener/SuperMutant/necklace_rose_thorn.rsi
+  - type: Clothing
+    sprite: _Misfits/Clothing/Gardener/SuperMutant/necklace_rose_thorn.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+
+- type: entity
+  parent: ClothingHeadBase
+  id: MisfitsClothingSuperMutantHeadGardenerFlowerCrown
+  name: "Gardener flower crown"
+  description: "A ring of wildflowers woven by Gardener hands. It wilts slower than it should."
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/Gardener/SuperMutant/crown_flower_crown.rsi
+  - type: Clothing
+    sprite: _Misfits/Clothing/Gardener/SuperMutant/crown_flower_crown.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+
+- type: entity
+  parent: ClothingHeadBase
+  id: MisfitsClothingSuperMutantHeadGardenerLeafCrown
+  name: "leaf crown"
+  description: "A circlet of broad green leaves bound with vine. Fresh enough to eat, if you were desperate."
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/Gardener/SuperMutant/crown_leaf_crown.rsi
+  - type: Clothing
+    sprite: _Misfits/Clothing/Gardener/SuperMutant/crown_leaf_crown.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable
+
+- type: entity
+  parent: ClothingHeadBase
+  id: MisfitsClothingSuperMutantHeadGardenerFoilCrown
+  name: "foil crown"
+  description: "Crumpled foil moulded into a crown. It keeps the signals out, or so the Gardener says."
+  components:
+  - type: Sprite
+    sprite: _Misfits/Clothing/Gardener/SuperMutant/crown_foil_crown.rsi
+  - type: Clothing
+    sprite: _Misfits/Clothing/Gardener/SuperMutant/crown_foil_crown.rsi
+  - type: Tag
+    tags:
+    - SuperMutantWearable

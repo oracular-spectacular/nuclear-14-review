@@ -1,19 +1,18 @@
 {
-    "version": 1,
-    "license": "CC-BY-SA-3.0",
-    "copyright": "Pinky109",
-    "size": {
-        "x": 32,
-        "y": 32
+  "version": 1,
+  "size": {
+    "x": 32,
+    "y": 32
+  },
+  "license": "CC-BY-SA-3.0",
+  "copyright": "Pinky109, redrawn by Shwiwwi",
+  "states": [
+    {
+      "name": "icon"
     },
-    "states": [
-        {
-            "name": "icon",
-            "directions": 4
-        },
-        {
-            "name": "equipped-FEET",
-            "directions": 4
-        }
-    ]
+    {
+      "name": "equipped-FEET",
+      "directions": 4
+    }
+  ]
 }
