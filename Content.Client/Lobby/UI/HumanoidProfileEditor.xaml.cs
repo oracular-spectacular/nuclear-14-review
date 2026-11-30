@@ -1055,11 +1055,6 @@ namespace Content.Client.Lobby.UI
             _controller.RemoveDummyClothes(PreviewDummy);
             var job = _controller.GetPreferredJob(Profile);
 
-            // #Misfits Change: skip clothes if species is restricted to specific jobs and the preferred job isn't one of them
-            var species = _prototypeManager.Index<SpeciesPrototype>(Profile.Species);
-            if (species.RestrictedJobs != null && !species.RestrictedJobs.Contains(job.ID))
-                return;
-
             if (ShowClothes.Pressed)
                 _controller.GiveDummyJobClothes(PreviewDummy, job, Profile);
             if (ShowLoadouts.Pressed)
@@ -1852,8 +1847,7 @@ namespace Content.Client.Lobby.UI
             UpdateDeathclawAppearanceFieldVisibility(); // # #Cythisiax Add: apply deathclaw appearance field locks immediately after species swap.
             UpdateRobotModelSelector(); // #Misfits Add: update model selector to match selected Protectron variant.
             IsDirty = true;
-            ReloadProfilePreview();
-            ReloadClothes(); // Species may have job-specific gear, reload the clothes
+            ReloadPreview(); // Species can use a different preview dummy.
         }
 
         // #Misfits Add: show a dedicated model picker for robot families with multiple variants.
